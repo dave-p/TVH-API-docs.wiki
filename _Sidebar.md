@@ -1,3 +1,4 @@
 - [**Home**](Home)
 - [**Examples**](examples)
-- [**API-Description**](API-Description)
+- [**API Description**](API-Description)
+  - [**Grid Parameters**](Grid-Parameters)
