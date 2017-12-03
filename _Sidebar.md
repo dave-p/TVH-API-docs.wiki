@@ -5,3 +5,4 @@
   - [**Access**](Access)
   - [**Bouquet**](Bouquet)
   - [**Caclient**](Caclient)
+  - [**Channel**](Channel)
