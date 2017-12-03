@@ -1,9 +1,7 @@
 # API Description
 TVHeadend provides the API using the HTTP protocol, by default via port 9981 though this can be changed in the TVH config. Both the GET and POST methods may be used.
 
-Access permission is required to carry out the requested task. Permission may be IP-based or a username and password may be supplied as part of the URL.
-
-If TVHeadend has been started with the '--http_root' qualifier, the HTTP root must be included in the URL, thus eg
+Access permission is required to carry out the requested task. If TVHeadend has been started with the '--http_root' qualifier, the HTTP root must be included in the URL, thus eg
 
 `http://admin:admin@192.168.3.45:9981/myHttpRoot/api/...`
 
