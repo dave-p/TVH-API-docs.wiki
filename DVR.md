@@ -1,4 +1,3 @@
-# DVR
 This section includes functions to manipulate recorder objects; timers, autorecs and recordings.
 
 ## dvr/config/class
