@@ -1,5 +1,3 @@
-# profile
-
 ## profile/list
 Lists the available stream profiles (visible in the GUI at Configuration -> Stream -> Stream Profiles) together with their uuids.
 - `all` A user with ADMIN privilege can use this parameter to see details of every profile even if they do not have access to them.
