@@ -1,4 +1,3 @@
-## Examples
 ### curl
 Parameters passed to TVH using the GET method must be URI-encoded:
 
