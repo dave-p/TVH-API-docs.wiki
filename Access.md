@@ -3,7 +3,7 @@ Functions to list and manipulate access controls. With the exception of access/e
 ## passwd/entry/class
 Lists the text strings, options and defaults used when configuring access controls within the TVH GUI (ie Configuration -> Users -> Passwords).
 ## passwd/entry/grid
-Lists passwords for users. Note that "password" is in clear-text while "password2" is base64-encoded with a static prefix. See [Grid Parameters](Grid-Parameters#grid-parameters) for details of selection parameters.
+Lists passwords for users. Note that "password" is in clear-text while "password2" is base64-encoded with a static prefix. See [Common Parameters](Common-Parameters#grid-parameters) for details of selection parameters.
 ```
 {
    "total" : 1,
@@ -23,7 +23,7 @@ Creates a new password record.
 ## ipblock/entry/class
 Lists the text strings, options and defaults used when configuring access controls within the TVH GUI (ie Configuration -> Users -> IP Blocking Records).
 ## ipblock/entry/grid
-Lists IP-block records. See [Grid Parameters](Grid-Parameters#grid-parameters) for details of selection parameters.
+Lists IP-block records. See [Common Parameters](Common-Parameters#grid-parameters) for details of selection parameters.
 ```
 {
    "entries" : [
@@ -45,7 +45,7 @@ Lists the text strings, options and defaults used when configuring access contro
 ## access/entry/userlist
 TODO.
 ## access/entry/grid
-Lists users and their privileges. See [Grid Parameters](Grid-Parameters#grid-parameters) for details of selection parameters.
+Lists users and their privileges. See [Common Parameters](Common-Parameters#grid-parameters) for details of selection parameters.
 ```
 {
    "total" : 2,
