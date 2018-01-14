@@ -1,4 +1,3 @@
-# input
 List details of input devices.
 ## hardware/tree
 ???
