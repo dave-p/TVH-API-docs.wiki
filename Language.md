@@ -1,4 +1,3 @@
-# language
 ## language/list
 Produces a list of all known languages (hard-coded within the TVH source)
 ```
