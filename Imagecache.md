@@ -1,4 +1,3 @@
-# imagecache
 Functions controlling the configuration of the Image Cache.
 
 These functions are only available if Image Cache support was included at compile time.
