@@ -1,5 +1,3 @@
-# mpegts
-
 ## mpegts/input/network_list
 
 ## mpegts/network/grid
