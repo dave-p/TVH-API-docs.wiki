@@ -13,17 +13,17 @@
 ]
 ```
 ## config/load
-Lists the details, descriptions, defaults and current values of the items in the GUI screen Configuration -> General -> Base.
+Lists the details, descriptions, defaults and current values of the items in the GUI screen Configuration -> General -> Base. See [Common-Parameters](common-parameters) for details of selection parameters.
 ## config/save
 **Untested.** Presumably updates the server from an object in the format produced by config/load.
 ## tvhlog/config/load
-Lists the details, descriptions, defaults and current values of the items in the GUI screen Configuration -> Debugging -> Configuration -> Settings.
+Lists the details, descriptions, defaults and current values of the items in the GUI screen Configuration -> Debugging -> Configuration -> Settings. See [Common-Parameters](common-parameters) for details of selection parameters.
 ## tvhlog/config/save
 **Untested.** Presumably updates the server from an object in the format produced by tvhlog/config/load.
 ## memoryinfo/class
 Lists the details and descriptions of items in the TVH GUI screen Configuration -> Debugging -> Memory Information Entries.
 ## memoryinfo/grid
-Lists details of in-memory objects. See [Grid-Parameters](grid-parameters) for details of selection parameters.
+Lists details of in-memory objects. See [Common-Parameters](common-parameters) for details of selection parameters.
 ```
 {
    "entries" : [
