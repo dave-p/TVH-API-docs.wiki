@@ -6,7 +6,7 @@ A TVH user can only see via the API those channels which have been enabled and t
 ## channel/class
 Lists the text strings, options and defaults used when configuring channels within TVH (ie Configuration -> Channel/EPG -> Channel -> Add).
 ## channel/grid
-Lists details of channels. For details of the parameters and selection criteria which can be applied, see [Grid Parameters](Grid-Parameters#grid-parameters).
+Lists details of channels. For details of the parameters and selection criteria which can be applied, see [Grid Parameters](Common-Parameters#grid-parameters).
 ```
 {
    "entries" : [
@@ -64,7 +64,7 @@ Renames a channel. Only available from version 4.3.652.
 ## channeltag/class
 Lists the text strings, options and defaults used when configuring channels within TVH (ie Configuration -> Channel/EPG -> Channel Tags -> Add).
 ## channeltag/grid
-Lists details of channel tags. For details of the parameters and selection criteria which can be applied, see [Grid Parameters](Grid-Parameters#grid-parameters).
+Lists details of channel tags. For details of the parameters and selection criteria which can be applied, see [Grid Parameters](Common-Parameters#grid-parameters).
 ```
 {
    "total" : 5,
