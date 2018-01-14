@@ -1,5 +1,3 @@
-# epggrab
-
 ## epggrab/channel/list
 **Untested** Lists the EPG grabber channels, ie those appearing in Configuration -> Channel / EPG -> EPG Grabber Channels.
 ## epggrab/channel/class
