@@ -1,5 +1,3 @@
-# bouquet
-
 ## bouquet/list
 Lists names and bouquets. The list excerpted below is coded into tvheadend.
 ```
