@@ -1,7 +1,7 @@
 - [**Home**](Home)
 - [**Examples**](examples)
 - [**API Description**](API-Description)
-  - [**Grid Parameters**](Grid-Parameters)
+  - [**Common Parameters**](Common-Parameters)
   - [**Access**](Access)
   - [**Bouquet**](Bouquet)
   - [**Caclient**](Caclient)
