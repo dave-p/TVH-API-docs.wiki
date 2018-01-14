@@ -10,7 +10,7 @@
   - [**Config**](Config)
   - [**DVR**](Dvr)
   - [**EPG**](Epg)
-  - [**Epggrab**](Epggrab)
+  - [**EPGgrab**](Epggrab)
   - [**Esfilter**](esfilter)
   - [**Idnode**](idnode)
   - [**Imagecache**](imagecache)
