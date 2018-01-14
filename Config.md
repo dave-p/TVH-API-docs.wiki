@@ -1,5 +1,3 @@
-# config
-
 ## config/capabilities
 (Purpose unknown.)
 ```
@@ -13,17 +11,17 @@
 ]
 ```
 ## config/load
-Lists the details, descriptions, defaults and current values of the items in the GUI screen Configuration -> General -> Base. See [Common-Parameters](common-parameters) for details of selection parameters.
+Lists the details, descriptions, defaults and current values of the items in the GUI screen Configuration -> General -> Base. See [Common Parameters](common-parameters) for details of selection parameters.
 ## config/save
 **Untested.** Presumably updates the server from an object in the format produced by config/load.
 ## tvhlog/config/load
-Lists the details, descriptions, defaults and current values of the items in the GUI screen Configuration -> Debugging -> Configuration -> Settings. See [Common-Parameters](common-parameters) for details of selection parameters.
+Lists the details, descriptions, defaults and current values of the items in the GUI screen Configuration -> Debugging -> Configuration -> Settings. See [Common Parameters](common-parameters) for details of selection parameters.
 ## tvhlog/config/save
 **Untested.** Presumably updates the server from an object in the format produced by tvhlog/config/load.
 ## memoryinfo/class
 Lists the details and descriptions of items in the TVH GUI screen Configuration -> Debugging -> Memory Information Entries.
 ## memoryinfo/grid
-Lists details of in-memory objects. See [Common-Parameters](common-parameters) for details of selection parameters.
+Lists details of in-memory objects. See [Common Parameters](common-parameters) for details of selection parameters.
 ```
 {
    "entries" : [
@@ -54,4 +52,30 @@ Lists details of in-memory objects. See [Common-Parameters](common-parameters) f
    ],
    "total" : 19
 }
+```
+## serverinfo
+Lists information about the server including the software version number.
+```
+{
+   "api_version" : 19,
+   "webroot" : "/testserver",
+   "name" : "Tvheadend",
+   "capabilities" : [
+      "caclient",
+      "tvadapters",
+      "trace",
+      "libav"
+   ],
+   "sw_version" : "4.3-943~g9b85e7b7c-dirty"
+}
+```
+## pathlist
+Lists all of the api functions supported by the server.
+```
+[
+   "access/entry/class",
+   "access/entry/create",
+   "access/entry/grid",
+   "access/entry/userlist", ...
+]
 ```
