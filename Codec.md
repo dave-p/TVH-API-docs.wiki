@@ -1,5 +1,3 @@
-# codec
-
 ## codec/list
 Lists available codecs and their properties. This is a very verbose list.
 ## codec_profile/list
