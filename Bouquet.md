@@ -15,7 +15,7 @@ Lists names and bouquets. The list excerpted below is coded into tvheadend.
 ## bouquet/class
 Lists the text strings, options and defaults used when configuring bouquets within TVH (ie Configuration -> Channel/EPG -> Bouquets).
 ## bouquet/grid
-Lists details of bouquets. For details of the parameters and selection criteria which can be applied, see [Grid Parameters](Grid-Parameters#grid-parameters).
+Lists details of bouquets. For details of the parameters and selection criteria which can be applied, see [Commmon Parameters](Common-Parameters#grid-parameters).
 ```
 {
    "entries" : [
