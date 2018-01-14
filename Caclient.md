@@ -1,4 +1,3 @@
-# caclient
 API calls related to Conditional Access.
 ## caclient/list
 List CA clients
