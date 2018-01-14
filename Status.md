@@ -1,4 +1,3 @@
-# status
 Lists statistics of input sources and connections.
 ## status/connections
 Lists currently-connected client devices.
