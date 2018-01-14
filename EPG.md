@@ -1,4 +1,3 @@
-# epg
 Functions to query the Electronic Program(me) Guide.
 ## epg/events/grid
 Query the EPG and optionally apply filters.
