@@ -23,7 +23,20 @@ Creates a new password record.
 ## ipblock/entry/class
 Lists the text strings, options and defaults used when configuring access controls within the TVH GUI (ie Configuration -> Users -> IP Blocking Records).
 ## ipblock/entry/grid
-TODO. See [Grid Parameters](Grid-Parameters#grid-parameters) for details of selection parameters.
+Lists IP-block records. See [Grid Parameters](Grid-Parameters#grid-parameters) for details of selection parameters.
+```
+{
+   "entries" : [
+      {
+         "prefix" : "10.0.0.0/8",
+         "enabled" : true,
+         "comment" : "Don't allow guests",
+         "uuid" : "95a81ed085a1d1a9d8647400a878594d"
+      }
+   ],
+   "total" : 1
+}
+```
 ## ipblock/entry/create
 Creates a new IP-based access record.
 - `conf` The JSON object describing the access record.
