@@ -8,4 +8,5 @@
   - [**Channel**](Channel)
   - [**Codec**](Codec)
   - [**Config**](Config)
-  - [**Dvr**](Dvr)
+  - [**DVR**](Dvr)
+  - [**EPG**](Epg)
