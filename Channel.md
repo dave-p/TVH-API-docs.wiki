@@ -1,4 +1,3 @@
-# channel
 Functions to query and manipulate the list of channels.
 
 A TVH user can only see via the API those channels which have been enabled and to which access has been allowed. However a user with ADMIN privilege can use the parameter `all=1` to see details of every channel, channeltag and category even if they do not have access to them.
