@@ -3,7 +3,7 @@
 ## epggrab/channel/class
 Lists the parameters, descriptions, options and defaults for the GUI screen Configuration -> Channel/EPG -> EPG Grabber Channels.
 ## epggrab/channel/grid
-**Untested** Gives details of the EPG grabber channels, ie from Configuration -> Channel / EPG -> EPG Grabber Channels.
+**Untested** Gives details of the EPG grabber channels, ie from Configuration -> Channel / EPG -> EPG Grabber Channels. See [Grid Parameters](common-parameters#grid-parameters) for parameter details.
 ## epggrab/module/list
 List EPG Grabber Modules, as shown in the GUI screen Configuration -> Channel/EPG -> EPG Grabber Modules.
 ```
@@ -18,7 +18,7 @@ List EPG Grabber Modules, as shown in the GUI screen Configuration -> Channel/EP
 }
 ```
 ## epggrab/config/load
-Lists the parameters, options, defaults and current settings for the EPG grabber, ie Configuration -> Channel / EPG -> EPG Grabber.
+Lists the parameters, options, defaults and current settings for the EPG grabber, ie Configuration -> Channel / EPG -> EPG Grabber. See [Load Parameters](common-parameters#load-parameters) for parameter details.
 ## epggrab/config/save
 **Untested** Updates the EPG Grabber configuration from an object in the same format as provided by epggrab/config/load.
 ## epggrab/ota/trigger
