@@ -63,6 +63,8 @@ This function does not work on TVH versions older than 4.2.4-5 or 4.3-589.
 ## epg/events/load
 Lists details of specific event(s).
 - `eventId` Identifier of the event, or a JSON array of event Ids.
+
+The common parameters which apply to other 'load' functions do not work here.
 ```
 {
    "entries" : [
