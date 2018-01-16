@@ -149,3 +149,17 @@ Lists orbital positions and the satellites occupying them. The list is distribut
 }
 ```
 ## dvb/scanfile/list
+Lists the available frequency scan tables.
+- `type` One of 'dvb-s', 'dvb-t', 'dvb-c', 'atsc-t', 'atsc-c', 'isdb-t'.
+- `satpos` For dvb-s, the satellite position in degrees **multiplied by 10** with East positive (so 28.2E is written as 282).
+```
+{
+   "entries" : [
+      {
+         "val" : "> 28.2E:Astra",
+         "key" : "dvb-s/geo/dvb-s_> 28.2E:Astra"
+      }
+   ]
+}
+```
+
