@@ -133,9 +133,24 @@ Lists the text strings, options and defaults used when configuring the DVB capab
 ## mpegts/mux_sched/class
 Lists the text strings, options and defaults used when configuring the DVB capability within TVH (ie Configuration -> DVB Inputs -> Mux Schedulers).
 ## mpegts/mux_sched/grid
-
+List the entries as found under Configuration -> DVB Inputs -> Mux Schedulers. The standard parameters listed in [Grid Parameters](Common-parameters#grid-parameters) may be used.
+```
+{
+   "entries" : [
+      {
+         "mux" : "93b544d663e5313b12991fe9926ae4af",
+         "restart" : false,
+         "enabled" : true,
+         "uuid" : "feab6167cd0596388382441987f33678",
+         "timeout" : 600,
+         "cron" : "30 3 * * *"
+      }
+   ],
+   "total" : 1
+}
+```
 ## mpegts/mux_sched/create
-
+**Untested.** Create a mux schedule, presumably from a structure similar to that from mpegts/mux_sched/grid.
 ## dvb/orbitalpos/list
 Lists orbital positions and the satellites occupying them. The list is distributed with tvheadend; satellite reception is not necessary to use this API.
 ```
