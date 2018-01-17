@@ -1,7 +1,8 @@
 ## service/mapper/load
-
+Lists the descriptions, options, current values and defaults of the GUI screen Configuration -> DVB Inputs -> Services -> Map Services.
 ## service/mapper/save
-
+**Untested.** Set the Service Mapper options.
+- `node` Unknown, possibly the value of `class`.
 ## service/mapper/stop
 Stops a running service mapper operation.
 ## service/mapper/status
