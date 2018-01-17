@@ -48,7 +48,8 @@ Lists the text strings, options and defaults used when configuring the DVB capab
 ## mpegts/network/create
 
 ## mpegts/network/mux_class
-
+Lists the text strings, options and defaults used when editing a multiplex using Configuration -> DVB Inputs -> Muxes -> Edit.
+- `uuid` The value of `network_uuid` from a call to `mpegts/mux/grid`.
 ## mpegts/network/mux_create
 
 ## mpegts/network/scan
