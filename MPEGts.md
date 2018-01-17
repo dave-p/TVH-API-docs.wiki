@@ -1,5 +1,18 @@
 ## mpegts/input/network_list
+Lists the network(s) associated with a given input device.
+- `uuid` The uuid of the specific hardware device.
 
+To find the input device uuid, use `hardware/tree?uuid=root`, then take the `id` value from the output and use it as the value of `uuid` in another call to `hardware/tree`. From the output of this function select the `id` corresponding to the specific front-end device required.
+```
+{
+   "entries" : [
+      {
+         "key" : "c70bb0e55db15cf44c72a8acb49d5ed7",
+         "val" : "Sandy"
+      }
+   ]
+}
+```
 ## mpegts/network/grid
 Lists available networks. The standard parameters listed in [Grid Parameters](Common-parameters#grid-parameters) may be used.
 ```
