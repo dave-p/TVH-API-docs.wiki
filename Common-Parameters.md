@@ -22,4 +22,5 @@ The "comparison" field is only used with numeric data; booleans must match exact
 ## Load parameters
 API calls which end in `/load` have a common set of parameters:
 
-- `meta` If > 0 a more complex data structure is output, mostly related to the format of the GUI screen where the information is presented. Default is 0.
+- `meta` If > 0 an extra data structure is output, mostly related to the format of the GUI screen where the information is presented. Default is 0.
+- `list` Allows the output to be filtered. Not understood.
