@@ -4,7 +4,7 @@ The URL must include a username and password with access permissions to carry ou
 
 `http://admin:admin@192.168.3.45:9981/myHttpRoot/api/serverinfo`
 
-The server does not check that all parameters are valid in the context of the request; unexpected items are ignored.
+The server does not check that all parameters supplied are valid in the context of the request; unexpected items are ignored.
 
 The response from TVH follows the HTTP protocol and includes an HTTP/1.1 header with status code. If an error occurs the response is in HTML, for example:
 ```
@@ -15,4 +15,6 @@ The response from TVH follows the HTTP protocol and includes an HTTP/1.1 header 
 <H1>404 Not Found</H1>
 </BODY></HTML>
 ```
+The error returned is generic and does not indicate the source of the problem. Authentication or privilege failures will give "401 Unauthorized", non-existent API functions "404 Not Found", incorrect or missing parameters generally "400 Bad Request".
+
 Data is usually returned as JSON, without any CR or LF characters - the examples given have been 'prettified' using json_pp to make them easier to read. Functions which perform an action rather than return data will return an empty JSON object on successful completion.
