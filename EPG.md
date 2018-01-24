@@ -51,13 +51,17 @@ EPG sources differ in the information which they provide. Any items which have n
 ## epg/events/alternative
 Lists alternative broadcasts of the same event.
 - `eventId` Identifier of the event, eg taken from `epg/events/grid`.
-The function appears to rely on the EPG provider giving details such as episode number. It does not work on UK DVB-T.
+- `lang` ?
+
+The function looks for broadcasts having the same eventId, rather than using event CRIDs. It does not work on UK DVB-T.
 
 This function does not work on TVH versions older than 4.2.4-5 or 4.3-589.
 ## epg/events/related
 Lists alternative broadcasts of the same event.
 - `eventId` Identifier of the event, eg taken from `epg/events/grid`.
-The function appears to rely on the EPG provider giving details such as episode number. It does not work on UK DVB-T.
+- `lang` ?
+
+The function looks for events having the same 'brand', or the same 'season' but different 'episode'. It therefore relies on the EPG provider filling in these details. It does not use the TV-Anytime 'suggestion' concept and does not work on UK DVB-T.
 
 This function does not work on TVH versions older than 4.2.4-5 or 4.3-589.
 ## epg/events/load
