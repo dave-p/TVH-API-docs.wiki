@@ -64,6 +64,9 @@ Lists all of the recordings that TVH knows about, ie it combines the output of `
 See [Grid Parameters](Common-Parameters#grid-parameters) for parameter details.
 ## dvr/entry/grid_upcoming
 Lists all of the currently-scheduled recordings. See [Grid Parameters](Common-Parameters#grid-parameters) for parameter details.
+
+From version 4.3.1013 an extra item "disp_extratext" is included, to deal with the inconsistent use of "subtitle" and "summary" fields by broadcasters.
+
 ```
 {
    "total" : 6,
