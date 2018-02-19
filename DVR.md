@@ -61,9 +61,9 @@ Lists the text strings, options and defaults used when editing an upcoming recor
 ## dvr/entry/grid
 Lists all of the recordings that TVH knows about, ie it combines the output of `grid_upcoming`, `grid_finished`, `grid_failed` and `grid_removed`. Use the `status` parameter to tell them apart.
 
-See [Grid Parameters](Common-Parameters#grid-parameters) for parameter details.
+See [Grid Parameters](Common-Parameters#grid-parameters) for parameter details, and note the default is to return only the first 50 items.
 ## dvr/entry/grid_upcoming
-Lists all of the currently-scheduled recordings. See [Grid Parameters](Common-Parameters#grid-parameters) for parameter details.
+Lists all of the currently-scheduled recordings. See [Grid Parameters](Common-Parameters#grid-parameters) for parameter details, and note the default is to return only the first 50 items.
 
 From version 4.3.1013 an extra item "disp_extratext" is included, to deal with the inconsistent use of "subtitle" and "summary" fields by broadcasters.
 
@@ -131,7 +131,7 @@ From version 4.3.1013 an extra item "disp_extratext" is included, to deal with t
 }
 ```
 ## dvr/entry/grid_finished
-Lists recordings which have completed and which are still in the TVH logs. See [Grid Parameters](Common-Parameters#grid-parameters) for parameter details.
+Lists recordings which have completed and which are still in the TVH logs. See [Grid Parameters](Common-Parameters#grid-parameters) for parameter details, and note the default is to return only the first 50 items.
 ```
 {
    "total" : 37,
