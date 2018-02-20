@@ -100,6 +100,8 @@ The common parameters which apply to other 'load' functions do not work here.
 ```
 ## epg/brand/list
 A 'Brand' is a commonly-available show, eg "Eastenders". What constitutes a 'Brand' is up to the EPG provider.
+
+**This function was removed in version 4.3.1059.**
 ## epg/content_type/list
 Lists the Content Type IDs extracted from ETSI EN 300 468 together with their descriptions. The Content Type ID appears in the output of `epg/grid` as "Genre". IDs described as 'Reserved' or 'User Defined' in the specification are given the description of the previous ID instead.
 - `full` If set to 0 (the default) only the broad categories defined by `content_nibble_level_1` in the specification are listed. If set to 1 all categories are listed.
