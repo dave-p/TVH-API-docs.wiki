@@ -17,7 +17,7 @@ filter=[
              }, ...
         ]
 ```
-The "comparison" field is only used with numeric data; booleans must match exactly while for strings a (case-insensitive) regular expression match is used.
+The "comparison" field is only used with numeric data. Boolean values must be specified as "0" or "1" (NOT "true" or "false"). A (case-insensitive) regular expression match is used for strings.
 
 ## Load parameters
 API calls which end in `/load` have a common set of parameters:
