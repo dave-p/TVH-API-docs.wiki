@@ -10,14 +10,14 @@ A filter can be applied to the output using a JSON object. The syntax is:
 ```
 filter=[
             {
-                "field" : "<fieldname>"
-                "type"  : "string|numeric|boolean"
-                "value" : "<value>"
+                "field" : "<fieldname>",
+                "type"  : "string|numeric|boolean",
+                "value" : "<value>",
                 "comparison" : "gt|lt|eq"
              }, ...
         ]
 ```
-The "comparison" field is only used with numeric data; booleans must match exactly while for strings a regular expression match is used.
+The "comparison" field is only used with numeric data; booleans must match exactly while for strings a (case-insensitive) regular expression match is used.
 
 ## Load parameters
 API calls which end in `/load` have a common set of parameters:
