@@ -410,6 +410,32 @@ Creates a new series timer using CRIDs. Input parameters are:
 Lists the text strings, options and defaults used when creating or editing a time-based recording.
 ## dvr/timerec/grid
 Lists time-based recordings. See [Grid Parameters](Common-Parameters#grid-parameters) for parameter details.
+```
+{
+   "total" : 1,
+   "entries" : [
+      {
+         "name" : "My Timerec",
+         "title" : "Time-%F_%R",
+         "enabled" : true,
+         "channel" : "7bd448424af369b19f22511b1ece023c",
+         "retention" : 0,
+         "config_name" : "ffb7136480e16dac47c8e71bd7686537",
+         "creator" : "xxxxxx",
+         "uuid" : "458251fe1963a9967e5b83e8f2a680e6",
+         "weekdays" : [
+            2,
+            4
+         ],
+         "pri" : 6,
+         "owner" : "xxxxxx",
+         "stop" : "19:30",
+         "start" : "19:00",
+         "removal" : 0
+      }
+   ]
+}
+```
 ## dvr/timerec/create
 Create a new time-based timer.
 - `conf` A JSON object specifying the selection parameters for the timer.
