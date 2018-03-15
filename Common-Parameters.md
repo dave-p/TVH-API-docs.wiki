@@ -13,11 +13,14 @@ filter=[
                 "field" : "<fieldname>",
                 "type"  : "string|numeric|boolean",
                 "value" : "<value>",
-                "comparison" : "gt|lt|eq"
+                "comparison" : "gt|lt|eq",
+                "intsplit" : <intsplit>
              }, ...
         ]
 ```
 The "comparison" field is only used with numeric data. Boolean values must be specified as "0" or "1" (NOT "true" or "false"). A (case-insensitive) regular expression match is used for strings.
+
+The "intsplit" field is used for integer variables which are used to store a quotient and remainder, and defines how the bits of the variable are allocated.
 
 ## Load parameters
 API calls which end in `/load` have a common set of parameters:
