@@ -272,7 +272,9 @@ If you merge the 'failed' and 'completed' recordings into a single list, the onl
 ## dvr/entry/grid_removed
 Lists removed recordings. See [Grid Parameters](Common-Parameters#grid-parameters) for parameter details.
 
-If TVH is configured to delete the log record when a recording is deleted this function will always return nothing.
+Under some circumstances an unsuccessful recording may appear here rather than under failed recordings. For example when EIT-based accurate recording is being used and the 'running' status is never received.
+
+If TVH is configured to delete the log record when a recording is deleted this function will not return them.
 ## dvr/entry/create
 Creates a new epg-derived timer from a JSON object.
 
