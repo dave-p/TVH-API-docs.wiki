@@ -24,4 +24,4 @@
   - [**Service**](service)
   - [**Status**](status)
   - [**Timeshift**](timeshift)
-- [**Other Functions**](Other Functions)
+- [**Other Functions**](Other-Functions)
