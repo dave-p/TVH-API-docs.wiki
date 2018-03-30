@@ -9,15 +9,24 @@ http://192.168.0.1:9981/stream/channelid/1596302224?ticket=8849d82e41bf5ba9661a7
 http://192.168.0.1:9981/stream/channelid/271797700?ticket=1378d6c1e96c330dd0c758daf3feb906c078b099&profile=pass
 ```
 The `ticket` parameter is part of the TVHeadend authentication system; it is only valid for 5 minutes and should be removed from the URL. This will force the server to re-authenticate the request.
-## xmltv/channels
-Outputs the EPG in XML format. These filters are available:
-`channelid`
-`channelnumber`
-`channelname`
-`channel`
-`tagid`
-`tagname`
-`tag`.
+## xmltv/xxx/yyy
+Outputs the EPG in XML format. The value of 'xxx' may be one of the following:
+
+`channelid` - 'yyy' is the channel id, given as part of the URL in `playlist/channels`
+
+`channelnumber` - 'yyy' is the LCN of the channel
+
+`channelname` - 'yyy' is the name of the channel (exact, case-sensitive match)
+
+`channel` - 'yyy' is the uuid of the channel
+
+`tagid` - 'yyy' is the tag id
+
+`tagname` - 'yyy' is the name of the tag (exact, case-sensitive match)
+
+`tag` - 'yyy' is the uuid of the tag
+
+`channels` - List the entire EPG; 'yyy' is not used.
 ```
 <programme start="20180406230000 +0100" stop="20180406233000 +0100" channel="52d1287e4ee8b546e191db94684434a2">
   <title lang="eng">ITV News at Ten</title>
