@@ -1,4 +1,12 @@
-This page describes other functions which can be accessed via HTTP. They are not part of the HTTP API and so do not need to be preceded by 'api'.
+This page describes other functions which can be accessed via HTTP. They are not part of the HTTP API and so are not preceded by 'api'.
+
+## dvrfile
+
+## imagecache
+
+## markdown
+
+## play
 
 ## playlist/channels
 Outputs a list of channels available from the server, in m3u format (as produced by IPTV devices).
@@ -9,8 +17,9 @@ http://192.168.0.1:9981/stream/channelid/1596302224?ticket=8849d82e41bf5ba9661a7
 http://192.168.0.1:9981/stream/channelid/271797700?ticket=1378d6c1e96c330dd0c758daf3feb906c078b099&profile=pass
 ```
 The `ticket` parameter is part of the TVHeadend authentication system; it is only valid for 5 minutes and should be removed from the URL. This will force the server to re-authenticate the request.
+## stream
 ## xmltv/xxx/yyy
-Outputs the EPG in XML format. The value of 'xxx' may be one of the following:
+Outputs the EPG in XML format. The value of 'xxx' is used to filter the output and may be one of the following:
 
 `channelid` - 'yyy' is the channel id, given as part of the URL in `playlist/channels`
 
@@ -32,4 +41,5 @@ Outputs the EPG in XML format. The value of 'xxx' may be one of the following:
   <title lang="eng">ITV News at Ten</title>
   <desc lang="eng">ITV News at Ten provides a fresh perspective on the major stories of the day with national and international news with reports and analysis from ITV&apos;s Correspondents. [S]</desc>
 </programme>
+...
 ```
