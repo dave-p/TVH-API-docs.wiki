@@ -1,0 +1,1 @@
+This page describes other functions which can be accessed via HTTP. They are not part of the HTTP API and so do not need to be preceded by 'api'.
