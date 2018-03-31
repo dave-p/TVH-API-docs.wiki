@@ -38,17 +38,39 @@ The value of \<x\> in the URL specifies the format of the output. The options ar
 
 See below for sample outputs and notes.
 ### Notes
-The list of recordings includes all entries in the DVR logs, including failed and missed recordings and recordings to be made in the future.
+The list of recordings includes all entries in the DVR logs, including failed and missed recordings and recordings to be made in the future. Unplayable recordings have 'bandwidth=0' in the output.
 
 Some URLs returned in channel lists include a `ticket` parameter. This is part of the TVHeadend authentication system; it is only valid for 5 minutes and should be removed from the URL. The server will then re-authenticate the request.
 ### Sample outputs
 ```
 $ curl  http://192.168.0.1:9981/playlist/channels
-
 #EXTINF:-1 tvg-id="90a325df8d683eb014cf0abf56943e8d" tvg-chno="1005",CNN
 http://192.168.0.1:9981/stream/channelid/1596302224?ticket=8849d82e41bf5ba9661a7077d70616450fce5239&profile=pass
 #EXTINF:-1 tvg-id="c44d3390a7b5ecb59a074fff73a6b532" tvg-chno="2000",BBC R4 FM
 http://192.168.0.1:9981/stream/channelid/271797700?ticket=1378d6c1e96c330dd0c758daf3feb906c078b099&profile=pass
+...
+
+$ curl  http://192.168.0.1:9981/playlist/e2/channelname/QUEST
+#NAME QUEST
+#SERVICE 1:0:0:0:0:0:0:0:0:0:http://192.168.1.1:9981/vdradmin2/stream/channelid/344789476&profile=pass:QUEST
+#DESCRIPTION QUEST
+
+$ curl  http://192.168.0.1:9981/playlist/satip/channelname/QUEST
+#EXTINF:-1,QUEST
+http://192.168.1.1:9981/vdradmin2/stream/channelid/344789476?profile=pass
+
+$ curl  http://192.168.1.0:9981/playlist/recordings
+#EXTM3U
+#EXTINF:1800,The Repair Shop
+#EXT-X-TARGETDURATION:1800
+#EXT-X-STREAM-INF:PROGRAM-ID=da01a7de69dfd8d09241c045d6fbaeb6,BANDWIDTH=5115
+#EXT-X-PROGRAM-DATE-TIME:2018-03-23T18:30:00+0000
+http://192.168.0.1:9981/dvrfile/da01a7de69dfd8d09241c045d6fbaeb6?ticket=0b9bdcdec9f7f95392bf82f34d9908a6e99697af
+#EXTINF:1800,The Hitchhiker's Guide to the...
+#EXT-X-TARGETDURATION:1800
+#EXT-X-STREAM-INF:PROGRAM-ID=74cb4b64f55afca54725d8ab0a3d3e00,BANDWIDTH=0
+#EXT-X-PROGRAM-DATE-TIME:2018-04-05T18:30:00+0100
+http://192.168.0.1:9981/dvrfile/74cb4b64f55afca54725d8ab0a3d3e00?ticket=4a692cb4a1ba15881adde7fa88e7a73b7ba9b260
 ```
 ## state
 Outputs the TVHeadend version number and a (text) list of channels. This function requires Admin privilege.
