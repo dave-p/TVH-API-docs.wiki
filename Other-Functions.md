@@ -10,7 +10,10 @@ http://192.168.0.1:9981/dvrfile/968ecf2073e4ec2e45c0ad534acdd4bf
 ## favicon.ico
 Downloads an icon file. The filename is hard-coded in the source; on installation it is usually placed at `/usr/share/tvheadend/src/webui/static/img/logo.png`.
 ## imagecache
-
+Outputs an image from the image cache. Requires streaming, recording or web interface privilege.
+```
+$ curl  http://192.168.0.1:9981/imagecache/<image-number>
+```
 ## markdown
 Used to download help files.
 ## play
@@ -78,6 +81,11 @@ http://192.168.0.1:9981/dvrfile/da01a7de69dfd8d09241c045d6fbaeb6?ticket=0b9bdcde
 http://192.168.0.1:9981/dvrfile/74cb4b64f55afca54725d8ab0a3d3e00?ticket=4a692cb4a1ba15881adde7fa88e7a73b7ba9b260
 ```
 ## satip_server
+Outputs one of two files describing the SAT>IP server and the services available from it.
+```
+$ curl  http://192.168.0.1:9981/satip_server/desc.xml
+$ curl  http://192.168.1.1:9981/vdradmin2/satip_server/satip.m3u
+```
 ## state
 Outputs the TVHeadend version number and a (text) list of channels. This function requires Admin privilege.
 
