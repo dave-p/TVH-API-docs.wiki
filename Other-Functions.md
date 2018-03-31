@@ -23,25 +23,24 @@ The value of \<x\> in the URL specifies the format of the output. The options ar
 
 See below for sample outputs and notes.
 ### List filtered channels or recordings
+```
+$ curl http://192.168.0.1:9981/playlist/x/channelid/<channelid>
+$ curl http://192.168.0.1:9981/playlist/x/channelnumber/<channelnumber>
+$ curl http://192.168.0.1:9981/playlist/x/channelname/<channelname>
+$ curl http://192.168.0.1:9981/playlist/x/channel/<channelUUID>
+$ curl http://192.168.0.1:9981/playlist/x/tagid/<tagid>
+$ curl http://192.168.0.1:9981/playlist/x/tagname/<tagname>
+$ curl http://192.168.0.1:9981/playlist/x/tag/<tagUUID>
 
-`channelid`
+$ curl http://192.168.0.1:9981/playlist/dvrid/<dvr_id>
+```
+The value of \<x\> in the URL specifies the format of the output. The options are `e2`, `m3u` or `satip`, with `m3u` the default if the item is omitted. For recordings only `m3u` is available.
 
-`channelnumber`
-
-`channelname`
-
-`channel`
-
-`tagid`
-
-`tagname`
-
-`tag`
-
-`dvrid`
-
+See below for sample outputs and notes.
 ### Notes
+The list of recordings includes all entries in the DVR logs, including failed and missed recordings and recordings to be made in the future.
 
+Some URLs returned in channel lists include a `ticket` parameter. This is part of the TVHeadend authentication system; it is only valid for 5 minutes and should be removed from the URL. The server will then re-authenticate the request.
 ### Sample outputs
 ```
 $ curl  http://192.168.0.1:9981/playlist/channels
@@ -51,7 +50,6 @@ http://192.168.0.1:9981/stream/channelid/1596302224?ticket=8849d82e41bf5ba9661a7
 #EXTINF:-1 tvg-id="c44d3390a7b5ecb59a074fff73a6b532" tvg-chno="2000",BBC R4 FM
 http://192.168.0.1:9981/stream/channelid/271797700?ticket=1378d6c1e96c330dd0c758daf3feb906c078b099&profile=pass
 ```
-The `ticket` parameter is part of the TVHeadend authentication system; it is only valid for 5 minutes and should be removed from the URL. This will force the server to re-authenticate the request.
 ## state
 Outputs the TVHeadend version number and a (text) list of channels. This function requires Admin privilege.
 
