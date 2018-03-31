@@ -10,30 +10,19 @@ Unless otherwise stated no special privilege is needed to use these functions.
 
 ## play
 
-## playlist/\<format\>/\<source\>/\<filter type\>/\<filter value\>
-This is a complex function which outputs lists of content available from the server, in various formats and filtered in several ways.
-### playlist format
-The value of \<format\> in the URL specifies the format of the output. The options are:
+## playlist
+This is a complex function which outputs lists of content available from the server, in various formats and filtered in several ways. The syntax for invoking the function depends on the required output and not all combinations of inputs are valid.
 
-`e2`
+### List all channels, tags or recordings
+```
+$ curl http://192.168.0.1:9981/playlist/x/channels
+$ curl http://192.168.0.1:9981/playlist/x/tags
+$ curl http://192.168.0.1:9981/playlist/recordings
+```
+The value of \<x\> in the URL specifies the format of the output. The options are `e2`, `m3u` or `satip`, with `m3u` the default if the item is omitted. For recordings only `m3u` is available.
 
-`m3u`
-
-`m3u8`
-
-`satip`
-
-If the format is omitted then m3u is assumed.
-### playlist source
-The value of \<source\> specifies the type of information to be supplied. The options are:
-
-`channels`
-
-`recordings`
-
-`tags`
-### playlist filter
-The values of \<filter type\> and \<filter value\> allow the output to be filtered. The options are:
+See below for sample outputs and notes.
+### List filtered channels or recordings
 
 `channelid`
 
@@ -50,6 +39,10 @@ The values of \<filter type\> and \<filter value\> allow the output to be filter
 `tag`
 
 `dvrid`
+
+### Notes
+
+### Sample outputs
 ```
 $ curl  http://192.168.0.1:9981/playlist/channels
 
@@ -59,10 +52,6 @@ http://192.168.0.1:9981/stream/channelid/1596302224?ticket=8849d82e41bf5ba9661a7
 http://192.168.0.1:9981/stream/channelid/271797700?ticket=1378d6c1e96c330dd0c758daf3feb906c078b099&profile=pass
 ```
 The `ticket` parameter is part of the TVHeadend authentication system; it is only valid for 5 minutes and should be removed from the URL. This will force the server to re-authenticate the request.
-## playlist/satip/channels
-Outputs a list of channels potentially available from the SAT>IP server. This list is output even if the SAT>IP server is disabled (by setting its RTSP port to 0).
-
-The output is identical to `playlist/channels` except that the 'ticket' parameter is omitted.
 ## state
 Outputs the TVHeadend version number and a (text) list of channels. This function requires Admin privilege.
 
