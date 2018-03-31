@@ -1,4 +1,6 @@
-This page describes other functions which can be accessed via HTTP. They are not part of the HTTP API and so are not preceded by 'api'.
+This section describes other functions which can be accessed via HTTP. They are not part of the HTTP API and so are not preceded by 'api'.
+
+Unless otherwise stated no special privilege is needed to use these functions.
 
 ## dvrfile
 
@@ -8,8 +10,46 @@ This page describes other functions which can be accessed via HTTP. They are not
 
 ## play
 
-## playlist/channels
-Outputs a list of channels available from the server, in m3u format (as produced by IPTV devices).
+## playlist/\<format\>/\<source\>/\<filter type\>/\<filter value\>
+This is a complex function which outputs lists of content available from the server, in various formats and filtered in several ways.
+### playlist format
+The value of \<format\> in the URL specifies the format of the output. The options are:
+
+`e2`
+
+`m3u`
+
+`m3u8`
+
+`satip`
+
+If the format is omitted then m3u is assumed.
+### playlist source
+The value of \<source\> specifies the type of information to be supplied. The options are:
+
+`channels`
+
+`recordings`
+
+`tags`
+### playlist filter
+The values of \<filter type\> and \<filter value\> allow the output to be filtered. The options are:
+
+`channelid`
+
+`channelnumber`
+
+`channelname`
+
+`channel`
+
+`tagid`
+
+`tagname`
+
+`tag`
+
+`dvrid`
 ```
 $ curl  http://192.168.0.1:9981/playlist/channels
 
