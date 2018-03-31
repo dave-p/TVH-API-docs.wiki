@@ -3,7 +3,12 @@ This section describes other functions which can be accessed via HTTP. They are 
 Unless otherwise stated no special privilege is needed to use these functions.
 
 ## dvrfile
-
+Downloads a previously-recorded file. Called with the UUID of the recording. Requires appropriate privilege (DVR or streaming).
+```
+http://192.168.0.1:9981/dvrfile/968ecf2073e4ec2e45c0ad534acdd4bf
+```
+## favicon.ico
+Downloads an icon file. The filename is hard-coded in the source; on installation it is usually placed at `/usr/share/tvheadend/src/webui/static/img/logo.png`.
 ## imagecache
 
 ## markdown
