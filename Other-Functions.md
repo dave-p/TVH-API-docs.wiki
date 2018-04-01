@@ -20,11 +20,14 @@ Used to download help files.
 
 ## playlist
 This is a complex function which outputs lists of content available from the server, in various formats and filtered in several ways. The syntax for invoking the function depends on the required output and not all combinations of inputs are valid.
-
-### List all channels, tags or recordings
+### List all tags
+```
+$ curl http://192.168.0.1:9981/playlist/tags
+```
+See below for sample output.
+### List all channels or recordings
 ```
 $ curl http://192.168.0.1:9981/playlist/x/channels
-$ curl http://192.168.0.1:9981/playlist/x/tags
 $ curl http://192.168.0.1:9981/playlist/recordings
 ```
 The value of \<x\> in the URL specifies the format of the output. The options are `e2`, `m3u` or `satip`, with `m3u` the default if the item is omitted. For recordings only `m3u` is available.
@@ -51,6 +54,14 @@ The list of recordings includes all entries in the DVR logs, including failed an
 Some URLs returned in channel lists include a `ticket` parameter. This is part of the TVHeadend authentication system; it is only valid for 5 minutes and should be removed from the URL. The server will then re-authenticate the request.
 ### Sample outputs
 ```
+$ curl  http://192.168.0.1:9981/playlist/tags
+#EXTM3U
+#EXTINF:-1 logo="",HDTV
+http://192.168.0.1:9981/playlist/tagid/1267929608?ticket=8ef7aa08e516060ca4330730c60e00d5b5174920&profile=pass
+#EXTINF:-1 logo="",Radio channels
+http://192.168.0.1:9981/playlist/tagid/1970563711?ticket=d5dff3b18c642fb75ae01d4d6c31702bea701b15&profile=pass
+...
+
 $ curl  http://192.168.0.1:9981/playlist/channels
 #EXTINF:-1 tvg-id="90a325df8d683eb014cf0abf56943e8d" tvg-chno="1005",CNN
 http://192.168.0.1:9981/stream/channelid/1596302224?ticket=8849d82e41bf5ba9661a7077d70616450fce5239&profile=pass
