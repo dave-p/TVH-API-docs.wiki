@@ -331,7 +331,7 @@ Gracefully stops a running recording.
 Deletes a timer or stops a running recording.
 - `uuid` The `uuid` value from the timer's entry in `dvr/entry/grid`.
 
-**NOTE** To delete a series use `idnode/delete`, passing parameter `uuid` from the entry in `dvr/timerec/grid`.
+**NOTE** To delete a series use `idnode/delete`, passing parameter `uuid` from the entry in `dvr/timerec/grid`. As with the UI, deleting a series deletes all pending timers for that series.
 ## dvr/entry/prevrec/toggle, dvr/entry/prevrec/set, dvr/entry/prevrec/unset
 These three functions affect the "previously recorded" status of a timer. If set, either directly or via a call to the toggle function, the timer is marked as completed and the file flagged as deleted. If unset, a new timer is created.
 
@@ -407,7 +407,7 @@ Creates a new series timer using CRIDs. Input parameters are:
 - `config_uuid` The `uuid` parameter from the output of `dvr/config/grid`
 - `event_id` The `eventId` parameter for one event in the series, taken from `epg/events/grid`
 
-**NOTE** To delete a series use `idnode/delete`, passing parameter `uuid` from the entry in `dvr/timerec/grid`.
+**NOTE** To delete a series use `idnode/delete`, passing parameter `uuid` from the entry in `dvr/timerec/grid`. As with the UI, deleting a series deletes all pending timers for that series.
 ## dvr/timerec/class
 Lists the text strings, options and defaults used when creating or editing a time-based recording.
 ## dvr/timerec/grid
