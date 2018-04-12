@@ -65,6 +65,8 @@ See [Grid Parameters](Common-Parameters#grid-parameters) for parameter details, 
 ## dvr/entry/grid_upcoming
 Lists all of the currently-scheduled recordings. See [Grid Parameters](Common-Parameters#grid-parameters) for parameter details, and note the default is to return only the first 50 items.
 
+- `duplicates` Set to 0 to exclude duplicate timers. Default is 1.
+
 From version 4.3.1013 an extra item "disp_extratext" is included, to deal with the inconsistent use of "subtitle" and "summary" fields by broadcasters.
 
 ```
