@@ -95,7 +95,7 @@ http://192.168.0.1:9981/dvrfile/74cb4b64f55afca54725d8ab0a3d3e00?ticket=4a692cb4
 Outputs one of two files describing the SAT>IP server and the services available from it.
 ```
 $ curl  http://192.168.0.1:9981/satip_server/desc.xml
-$ curl  http://192.168.1.1:9981/vdradmin2/satip_server/satip.m3u
+$ curl  http://192.168.0.1:9981/satip_server/satip.m3u
 ```
 ## state
 Outputs the TVHeadend version number and a (text) list of channels. This function requires Admin privilege.
