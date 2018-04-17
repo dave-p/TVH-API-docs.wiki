@@ -120,6 +120,15 @@ ITV3 (54665543)
 ...
 ```
 ## stream
+Starts the streaming of live data. The available forms are:
+```
+ http://192.168.0.1:9981/stream/channelid/<chid>
+ http://192.168.0.1:9981/stream/channel/<uuid>
+ http://192.168.0.1:9981/stream/channelnumber/<channelnumber>
+ http://192.168.0.1:9981/stream/channelname/<channelname>
+ http://192.168.0.1:9981/stream/service/<servicename>
+ http://192.168.0.1:9981/stream/mux/<muxid>
+```
 ## xmltv/xxx/yyy
 Outputs the EPG in XML format. The value of 'xxx' is used to filter the output and may be one of the following:
 
