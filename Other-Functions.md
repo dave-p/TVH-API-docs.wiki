@@ -17,7 +17,14 @@ $ curl  http://192.168.0.1:9981/imagecache/<image-number>
 ## markdown
 Used to download help files.
 ## play
+This function acts as a front-end to the `dvrfile` and `stream` functions. It is invoked using the following forms:
+```
+http://192.168.0.1:9981/play/stream/channelnumber/<channelnumber>
+http://192.168.0.1:9981/play/dvrfile/968ecf2073e4ec2e45c0ad534acdd4bf
+```
+The function examines the 'User-Agent' string sent by the client. If the user-agent is on a preset list (or is not present), data transfer starts immediately; if not then a playlist is returned to the client.
 
+The User-Agent list is "MPlayer", "curl/", "wget/", "TVHeadend", "Lavf" and any string containing "shoutcastsource".
 ## playlist
 This is a complex function which outputs lists of content available from the server, in various formats and filtered in several ways. The syntax for invoking the function depends on the required output and not all combinations of inputs are valid.
 ### List all tags
