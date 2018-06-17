@@ -136,24 +136,18 @@ Starts the streaming of live data. The available forms are:
  http://192.168.0.1:9981/stream/service/<servicename>
  http://192.168.0.1:9981/stream/mux/<muxid>
 ```
-## xmltv/xxx/yyy
-Outputs the EPG in XML format. The value of 'xxx' is used to filter the output and may be one of the following:
-
-`channelid` - 'yyy' is the channel id, given as part of the URL in `playlist/channels`
-
-`channelnumber` - 'yyy' is the LCN of the channel
-
-`channelname` - 'yyy' is the name of the channel (exact, case-sensitive match)
-
-`channel` - 'yyy' is the uuid of the channel
-
-`tagid` - 'yyy' is the tag id
-
-`tagname` - 'yyy' is the name of the tag (exact, case-sensitive match)
-
-`tag` - 'yyy' is the uuid of the tag
-
-`channels` - List the entire EPG; 'yyy' is not used.
+## xmltv
+Outputs the EPG in XML format, filtered in various ways.
+```
+$ curl http://192.168.0.1:9981/xmltv/channelid/<channelid>
+$ curl http://192.168.0.1:9981/xmltv/channelnumber/<channelnumber>
+$ curl http://192.168.0.1:9981/xmltv/channelname/<channelname>
+$ curl http://192.168.0.1:9981/xmltv/channel/<channelUUID>
+$ curl http://192.168.0.1:9981/xmltv/tagid/<tagid>
+$ curl http://192.168.0.1:9981/xmltv/tagname/<tagname>
+$ curl http://192.168.0.1:9981/xmltv/tag/<tagUUID>
+```
+The final variation lists the complete EPG. Example:
 ```
 $ curl  http://192.168.0.1:9981/xmltv/channels
 
