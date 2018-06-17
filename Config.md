@@ -1,5 +1,5 @@
 ## config/capabilities
-(Purpose unknown.)
+Returns a list of some compile-time options which were used to build the software.
 ```
 [
    "caclient",
