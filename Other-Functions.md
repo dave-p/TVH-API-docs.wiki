@@ -133,7 +133,7 @@ Starts the streaming of live data. The available forms are:
  http://192.168.0.1:9981/stream/channel/<uuid>
  http://192.168.0.1:9981/stream/channelnumber/<channelnumber>
  http://192.168.0.1:9981/stream/channelname/<channelname>
- http://192.168.0.1:9981/stream/service/<servicename>
+ http://192.168.0.1:9981/stream/service/<uuid>
  http://192.168.0.1:9981/stream/mux/<muxid>
 ```
 ## xmltv
