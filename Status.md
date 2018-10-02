@@ -92,9 +92,9 @@ unc          => Uncorrected Blocks
 te           => Transport Errors
 cc           => Continuity Errors
 signal       => Signal Strength (dBm)
-signal_scale => Position of the decimal point in the signal strength
+signal_scale => See below
 snr          => Signal/Noise Ratio (dB)
-snr_scale    => Position of the decimal point in the snr result
+snr_scale    => See below
 stream       => Stream (multiplex) name
 ec_block     => Block Error Count
 tc_bit       => Total Bit Error Count
@@ -102,6 +102,8 @@ tc_block     => Total Block Error Count
 ec_bit       => Bit Error Count
 pids         => List of pids present in the stream
 ```
+For signal_scale and snr_scale, a value of 1 indicates that the corresponding reading is a percentage; 65536 = 100%. A value of 2 indicates the reading is in dB; 1000 = 1dB.
+
 The "pids" data is only present in TVH versions 4.3.1420 and later.
 ## status/inputclrstats
 Resets the input counters to zero.
