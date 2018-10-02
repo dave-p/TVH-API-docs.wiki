@@ -42,7 +42,7 @@ Lists currently-active subscriptions.
 ## status/inputs
 Lists statistics of input devices.
 
-For DVB-T and DVB-S tuners at least, the signal and SNR values are only non-zero while TVH is actively using the device. 
+For DVB-T and DVB-S tuners at least, the signal and SNR values are only non-zero while TVH is actively using the device. Some items may be missing if the device is idle.
 ```
 {
    "entries" : [
