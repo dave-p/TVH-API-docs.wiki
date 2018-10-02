@@ -42,50 +42,67 @@ Lists currently-active subscriptions.
 ## status/inputs
 Lists statistics of input devices.
 
-For DVB-T tuners at least, the signal and SNR values are only non-zero while TVH is actively using the device. 
+For DVB-T and DVB-S tuners at least, the signal and SNR values are only non-zero while TVH is actively using the device. 
 ```
 {
-   "totalCount" : 1,
    "entries" : [
       {
-         "snr" : 0,
-         "input" : "Siano Mobile Digital MDTV Receiver #0 : DVB-T #0",
-         "snr_scale" : 0,
-         "tc_block" : 0,
          "ec_block" : 0,
-         "signal" : 0,
-         "signal_scale" : 0,
-         "te" : 0,
-         "tc_bit" : 0,
+         "uuid" : "20f11bcaaf93afb5fc13cce31278494e",
+         "signal_scale" : 2,
+         "weight" : 100,
+         "cc" : 1,
          "ber" : 0,
-         "cc" : 0,
-         "subs" : 0,
-         "weight" : 0,
+         "tc_block" : 0,
+         "input" : "Montage Technology M88DS3103 #0 : DVB-S #0",
+         "tc_bit" : 0,
          "unc" : 0,
-         "bps" : 0,
-         "uuid" : "2700b3116072cf41e59b13bf77d29781",
-         "ec_bit" : 0
+         "te" : 0,
+         "bps" : 2257504,
+         "subs" : 1,
+         "ec_bit" : 0,
+         "pids" : [
+            0,
+            1,
+            16,
+            17,
+            18,
+            269,
+            5700,
+            5701,
+            5703,
+            5704
+         ],
+         "stream" : "10773H in DVB-S Network",
+         "snr" : 14149,
+         "signal" : -75649,
+         "snr_scale" : 2
       }
-   ]
+   ],
+   "totalCount" : 1
 }
 ```
 The meaning of the statistics is below. Not all input sources provide all of the values.
 ```
-subs     => Subscribers
-weight   => Weight
-bps      => Bandwidth (bits/second)
-ber      => Bit Error Rate
-unc      => Uncorrected Blocks
-te       => Transport Errors
-cc       => Continuity Errors
-signal   => Signal Strength (dBm)
-snr      => Signal/Noise Ratio (dB)
-stream   => Stream
-ec_block => Block Error Count
-tc_bit   => Total Bit Error Count
-tc_block => Total Block Error Count
-ec_bit   => Bit Error Count
+subs         => Subscribers
+weight       => Weight
+bps          => Bandwidth (bits/second)
+ber          => Bit Error Rate
+unc          => Uncorrected Blocks
+te           => Transport Errors
+cc           => Continuity Errors
+signal       => Signal Strength (dBm)
+signal_scale => Position of the decimal point in the signal strength
+snr          => Signal/Noise Ratio (dB)
+snr_scale    => Position of the decimal point in the snr result
+stream       => Stream (multiplex) name
+ec_block     => Block Error Count
+tc_bit       => Total Bit Error Count
+tc_block     => Total Block Error Count
+ec_bit       => Bit Error Count
+pids         => List of pids present in the stream
 ```
+The "pids" data is only present in TVH versions 4.3.1420 and later.
 ## status/inputclrstats
 Resets the input counters to zero.
 - `uuid` The uuid of the input device from `status/inputs`. More than one uuid can be specified - syntax?
