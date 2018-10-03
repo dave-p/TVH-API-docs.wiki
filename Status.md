@@ -83,26 +83,28 @@ For DVB-T and DVB-S tuners at least, the signal and SNR values are only non-zero
 }
 ```
 The meaning of the statistics is below. Not all input sources provide all of the values.
-```
-subs         => Subscribers
-weight       => Weight
-bps          => Bandwidth (bits/second)
-ber          => Bit Error Rate
-unc          => Uncorrected Blocks
-te           => Transport Errors
-cc           => Continuity Errors
-signal       => Signal Strength (dBm)
-signal_scale => See below
-snr          => Signal/Noise Ratio (dB)
-snr_scale    => See below
-stream       => Stream (multiplex) name
-ec_block     => Block Error Count
-tc_bit       => Total Bit Error Count
-tc_block     => Total Block Error Count
-ec_bit       => Bit Error Count
-pids         => List of pids present in the stream
-```
-For signal_scale and snr_scale, a value of 1 indicates that the corresponding reading is a percentage; 65536 = 100%. A value of 2 indicates the reading is in dB; 1000 = 1dB.
+
+|     |     |
+| --- | --- |
+| subs | Subscribers |
+| weight | Weight |
+| bps | Bandwidth (bits/second) |
+| ber | Bit Error Rate |
+| unc | Uncorrected Blocks |
+| te | Transport Errors |
+| cc | Continuity Errors |
+| signal | Signal Strength (see below) |
+| signal_scale | See below |
+| snr | Signal/Noise Ratio (see below) |
+| snr_scale | See below |
+| stream | Stream (multiplex) name |
+| ec_block | Block Error Count |
+| tc_bit | Total Bit Error Count |
+| tc_block | Total Block Error Count |
+| ec_bit | Bit Error Count |
+| pids | List of pids present in the stream |
+
+For signal_scale and snr_scale, a value of 1 indicates that the corresponding signal or SNR reading is a percentage; 65535 = 100%. A value of 2 indicates the reading is in dB; 1000 = 1dB.
 
 The "pids" data is only present in TVH versions 4.3.1420 and later.
 ## status/inputclrstats
