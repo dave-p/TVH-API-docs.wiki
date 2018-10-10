@@ -42,7 +42,19 @@ Creates a new IP-based access record.
 ## access/entry/class
 Lists the text strings, options and defaults used when configuring access controls within the TVH GUI (ie Configuration -> Users -> Access Entries).
 ## access/entry/userlist
-TODO.
+Outputs a list of usernames. The "*" user and any users with a zero-length name are excluded.
+
+The function is used internally to populate the "Owner" dropdown in Digital Video Recorder -> Finished Recordings -> Edit. It MUST be called by a user without ADMIN privileges, otherwise an empty list is returned.
+```
+{
+   "entries" : [
+      {
+         "key" : "myUserName",
+         "val" : "myUserName"
+      }, ...
+   ]
+}
+```
 ## access/entry/grid
 Lists users and their privileges. See [Common Parameters](Common-Parameters#grid-parameters) for details of selection parameters.
 ```
