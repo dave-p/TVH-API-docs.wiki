@@ -59,6 +59,10 @@ See below for sample outputs and notes.
 The list of recordings includes all entries in the DVR logs, including failed and missed recordings and recordings to be made in the future. Unplayable recordings have 'bandwidth=0' in the output.
 
 Some URLs returned in channel lists include a `ticket` parameter. This is part of the TVHeadend authentication system; it is only valid for 5 minutes and should be removed from the URL. The server will then re-authenticate the request.
+
+Alternatively, if Persistent Authentication is in use (TVHeadend versions > 4.3.1500), the auth code must be appended to the URL as a parameter, eg.
+
+`$ curl  http://192.168.0.1:9981/playlist/tags?auth=8ef7aa08e516060ca4330730c60e00d5b5174920`
 ### Sample outputs
 ```
 $ curl  http://192.168.0.1:9981/playlist/tags
