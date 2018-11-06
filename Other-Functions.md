@@ -39,6 +39,8 @@ $ curl http://192.168.0.1:9981/playlist/recordings
 ```
 The value of \<x\> in the URL specifies the format of the output. The options are `e2`, `m3u` or `satip`, with `m3u` the default if the item is omitted. For recordings only `m3u` is available.
 
+For channels, a parameter `sort` can be added. This can take the value 'name' or 'numname', to sort the output by channel name or channel number respectively.
+
 See below for sample outputs and notes.
 ### List filtered channels or recordings
 ```
