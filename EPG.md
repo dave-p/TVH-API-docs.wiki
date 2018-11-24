@@ -57,7 +57,7 @@ The function looks for broadcasts having the same eventId, rather than using eve
 
 This function does not work on TVH versions older than 4.2.4-5 or 4.3-589.
 ## epg/events/related
-Lists alternative broadcasts of the same event.
+Lists broadcasts related to the given event.
 - `eventId` Identifier of the event, eg taken from `epg/events/grid`.
 - `lang` ?
 
