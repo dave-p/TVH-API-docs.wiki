@@ -59,9 +59,11 @@ This function does not work on TVH versions older than 4.2.4-5 or 4.3-589.
 ## epg/events/related
 Lists broadcasts related to the given event.
 - `eventId` Identifier of the event, eg taken from `epg/events/grid`.
-- `lang` ?
+- `lang` The language of the above event. Format?
 
-The function looks for events having the same 'brand', or the same 'season' but different 'episode'. It therefore relies on the EPG provider filling in these details. It does not use the TV-Anytime 'suggestion' concept and does not work on UK DVB-T.
+The function looks for events having the same series link ID as the given event, ie part of the same series of broadcasts. It therefore relies on the EPG provider filling in these details.
+
+Note that the series link ID is unique to an individual set of broadcasts; if the series is repeated on a different channel (or at a different time) the series link will be different.
 
 This function does not work on TVH versions older than 4.2.4-5 or 4.3-589.
 ## epg/events/load
