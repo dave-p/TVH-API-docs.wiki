@@ -1,7 +1,7 @@
 Functions to query the Electronic Program(me) Guide.
 ## epg/events/grid
 Query the EPG and optionally apply filters.
-- `lang` ?
+- `lang` 3-letter ISO639 language code. If not supplied, the language configured for the user is entered; otherwise the system default.
 - `mode` If set to the string `now` then only events currently playing are listed.
 - `title` A string which must appear in the title to be listed.
 - `fulltext` If set to 1 then the `title` string must match exactly. Default is 0.
@@ -51,7 +51,7 @@ EPG sources differ in the information which they provide. Any items which have n
 ## epg/events/alternative
 Lists alternative broadcasts of the same event.
 - `eventId` Identifier of the event, eg taken from `epg/events/grid`.
-- `lang` ?
+- `lang` 3-letter ISO639 language code. If not supplied, the language configured for the user is entered; otherwise the system default.
 
 The function looks for broadcasts having the same eventId, rather than using event CRIDs. It does not work on UK DVB-T.
 
@@ -59,7 +59,7 @@ This function does not work on TVH versions older than 4.2.4-5 or 4.3-589.
 ## epg/events/related
 Lists broadcasts related to the given event.
 - `eventId` Identifier of the event, eg taken from `epg/events/grid`.
-- `lang` The language of the above event. Format?
+- `lang` 3-letter ISO639 language code. If not supplied, the language configured for the user is entered; otherwise the system default.
 
 The function looks for events having the same series link ID as the given event, ie part of the same series of broadcasts. It therefore relies on the EPG provider filling in these details.
 
