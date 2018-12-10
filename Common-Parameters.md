@@ -22,7 +22,7 @@ The "comparison" field is only used with numeric data. Boolean values must be sp
 
 The "intsplit" field is used for integer variables which are used to store a quotient and remainder, and defines how the bits of the variable are allocated.
 
-It is possible to apply multiple filters to a query ONLY if they refer to different fields, so for example it is not possible to query for EPG events having start times between two values.
+Multiple filters can be applied to a query ONLY if they refer to different fields, so for example it is not possible to query for EPG events having start times between two values.
 
 ## Load parameters
 API calls which end in `/load` have a common set of parameters:
