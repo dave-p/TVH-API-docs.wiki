@@ -1,6 +1,6 @@
 Functions controlling the configuration of the Image Cache.
 
-These functions are only available if Image Cache support was included at compile time.
+Before version 4.3.1660, these functions were only available if Image Cache support was included at compile time.
 ## imagecache/config/load
 TODO
 ## imagecache/config/save
