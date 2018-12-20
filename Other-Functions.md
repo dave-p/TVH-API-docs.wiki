@@ -58,7 +58,7 @@ The value of \<x\> in the URL specifies the format of the output. The options ar
 
 See below for sample outputs and notes.
 ### Notes
-The list of recordings includes all entries in the DVR logs, including failed and missed recordings and recordings to be made in the future. Unplayable recordings have 'bandwidth=0' in the output.
+The list of recordings includes all entries in the DVR logs, including failed and missed recordings and recordings to be made in the future (ie timers). Unplayable recordings have 'bandwidth=0' in the output.
 
 Some URLs returned in channel lists include a `ticket` parameter. This is part of the TVHeadend authentication system; it is only valid for 5 minutes and should be removed from the URL. The server will then re-authenticate the request.
 
