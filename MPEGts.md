@@ -47,8 +47,8 @@ Lists the text strings, options and defaults used when configuring the DVB capab
 Lists the text strings, options and defaults used when configuring the DVB capability within TVH (ie Configuration -> DVB Inputs -> Network -> Add).
 ## mpegts/network/create
 Create a new network.
-- `class` ?
-- `conf` A JSON object containing the settings for this network.
+- `class` Required. The class name matching the `class` item obtained from a call to `mpegts/network/builders`.
+- `conf` Required. A JSON object containing the settings for this network.
 ## mpegts/network/mux_class
 Lists the text strings, options and defaults used when editing a multiplex using Configuration -> DVB Inputs -> Muxes -> Edit.
 - `uuid` The value of `network_uuid` from a call to `mpegts/mux/grid`.
