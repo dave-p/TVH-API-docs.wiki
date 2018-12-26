@@ -16,6 +16,7 @@ Query the EPG and optionally apply filters.
 - `start` First record to be listed from the database, default is 0.
 - `limit` Number of records to list. **Default is 50** - use a very large number to get all.
 - `new` If set to 1 then only events marked as 'new' will be included. Default is 0. The EPG source must identify 'new' events for this filter to work.
+- `cat1, cat2, cat3` XMLTV provides more details of the event category than the OTA EPG, and these parameters can be used to filter by XMLTV category. See [Channel-Category](Channel#channelcategorylist).
 
 EPG sources differ in the information which they provide. Any items which have no data available will be omitted.
 
