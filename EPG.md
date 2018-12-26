@@ -6,7 +6,7 @@ Query the EPG and optionally apply filters.
 - `title` A string which must appear in the title to be listed.
 - `fulltext` If set to 1 then the `title` string must match exactly. Default is 0.
 - `channel` The channel to show events from, specified either by channel name or uuid. Must be an exact match to the data from `channel/list`, otherwise all channels are returned.
-- `channelTag` ?
+- `channelTag` The (single) channel tag to show events from, specified either by name or uuid. Must be an exact match to the data from `channeltag/list`, otherwise all tags are returned.
 - `durationMin` Shortest event to be listed (seconds).
 - `durationMax` Longest event to be listed (seconds).
 - `contentType` Integer representing the genre to be listed - see `epg/content_type/list`.
