@@ -100,4 +100,4 @@ Creates a new channel tag.
 
 - `conf` A JSON object containing details of the new channel tag.
 ## channelcategory/list
-TODO
+**Untested.** Return a list of the categories of events which appear in the current EPG and which the user is permitted to see. Used internally to populate the 'Category 1-3' drop-down boxes in DVR -> Autorecs -> Add (Expert view only). The function only works if the EPG is sourced from XMLTV.
