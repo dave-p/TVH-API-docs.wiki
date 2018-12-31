@@ -157,9 +157,18 @@ The final variation lists the complete EPG. Example:
 ```
 $ curl  http://192.168.0.1:9981/xmltv/channels
 
-<programme start="20180406230000 +0100" stop="20180406233000 +0100" channel="52d1287e4ee8b546e191db94684434a2">
-  <title lang="eng">ITV News at Ten</title>
-  <desc lang="eng">ITV News at Ten provides a fresh perspective on the major stories of the day with national and international news with reports and analysis from ITV&apos;s Correspondents. [S]</desc>
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE tv SYSTEM "xmltv.dtd">
+<tv generator-info-name="TVHeadend-4.3-1670~ge37c696de-dirty" source-info-name="tvh-Tvheadend">
+<channel id="7e7b77801531c803f5ce8f4d5003f44c">
+  <display-name>Channel 5+1</display-name>
+</channel>
+...
+<programme start="20181231151500 +0000" stop="20181231161500 +0000" channel="7e7b77801531c803f5ce8f4d5003f44c">
+  <title lang="eng">Dirty Dancing</title>
+  <desc lang="eng">Classic starring Patrick Swayze and Jennifer Grey. A spoiled 17-year-old learns a lot about life from the hotel dance instructor during a family summer holiday. (1987)[S]</desc>
+  <category lang="en">Movie / Drama</category>
 </programme>
+</tv>
 ...
 ```
