@@ -153,7 +153,7 @@ $ curl http://192.168.0.1:9981/xmltv/tagid/<tagid>
 $ curl http://192.168.0.1:9981/xmltv/tagname/<tagname>
 $ curl http://192.168.0.1:9981/xmltv/tag/<tagUUID>
 ```
-The final variation lists the complete EPG. Example:
+The final variation lists the complete EPG together with a channel list. Example:
 ```
 $ curl  http://192.168.0.1:9981/xmltv/channels
 
