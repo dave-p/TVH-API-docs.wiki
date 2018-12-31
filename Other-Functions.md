@@ -169,6 +169,6 @@ $ curl  http://192.168.0.1:9981/xmltv/channels
   <desc lang="eng">Classic starring Patrick Swayze and Jennifer Grey. A spoiled 17-year-old learns a lot about life from the hotel dance instructor during a family summer holiday. (1987)[S]</desc>
   <category lang="en">Movie / Drama</category>
 </programme>
-</tv>
 ...
+</tv>
 ```
