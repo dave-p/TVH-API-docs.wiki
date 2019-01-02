@@ -67,6 +67,8 @@ The function looks for events having the same series link ID as the given event,
 Note that the series link ID is unique to an individual set of broadcasts; if the series is repeated on a different channel (or at a different time) the series link will be different.
 
 This function does not work on TVH versions older than 4.2.4-5 or 4.3-589.
+
+From version 4.3.1711, if the given event does not have a series link ID, events in the EPG having the same title are returned.
 ## epg/events/load
 Lists details of specific event(s).
 - `eventId` Identifier of the event, or a JSON array of event Ids.
