@@ -1,5 +1,5 @@
 ## classes
-?? Returns a list of all data classes together with readable titles.
+Returns a list of all data classes together with readable titles.
 ```
 {
    "linuxdvb_rotor_gotox" : "TV Adapters - SatConfig - GOTOX Rotor",
@@ -16,7 +16,10 @@
 }
 ```
 ## raw/export
-- `class`
+- `class` One of the class names returned by `classes`.
+- `uuid` A single uuid or JSON array of uuids.
+
+Returns data about the selected object(s). The information is the same as returned by the corresponding `grid` function (where available) but without the selection and filtering options provided by that function.
 ## raw/import
 - `node`
 - `uuid`
