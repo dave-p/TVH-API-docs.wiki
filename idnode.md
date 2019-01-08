@@ -14,7 +14,8 @@ The data to be returned may be qualified by one of these parameters:
 ## idnode/tree
 
 ## idnode/class
-
+List information about a specified class; mostly metadata used to configure the TVHeadend UI.
+- ```name``` The name of the class, ie one of the values returned by ```classes```.
 ## idnode/delete
 
 ## idnode/moveup
