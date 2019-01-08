@@ -1,6 +1,14 @@
-These function provide direct access to the internal data structures of TVHeadend. Attempting to modify these internal structures may have unwanted effects including loss of data.
-## idnode/load
+_These function provide direct access to the internal data structures of TVHeadend. Attempting to modify these internal structures may have unwanted effects including loss of data._
 
+Information is held within TVHeadend in a key-value database. The key for each record is a random 128-bit value called a uuid. The value is a data structure which can be represented in JSON format.
+## idnode/load
+Read the value of one or more idnode records. One of these parameters must be specified:
+- ```uuid``` The uuid (or JSON-structured list of uuids) to read.
+- ```class``` The class of records to read, ie one of the classes returned by ```classes```.
+
+The data to be returned may be qualified by one of these parameters:
+- ```meta``` Include meta-data (default values and descriptions of the data items).
+- ```grid``` Return a brief summary of the records.
 ## idnode/save
 
 ## idnode/tree
