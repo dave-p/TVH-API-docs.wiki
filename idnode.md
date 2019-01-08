@@ -6,7 +6,7 @@ Read the value of one or more idnode records. One of these parameters must be sp
 - ```uuid``` The uuid (or JSON-structured list of uuids) to read.
 - ```class``` The class of records to read, ie one of the classes returned by ```classes```.
 
-The data to be returned may be qualified by one of these parameters:
+The data to be returned may be qualified by setting one of these parameters to an integer greater than zero:
 - ```meta``` Include meta-data (default values and descriptions of the data items).
 - ```grid``` Return a brief summary of the records.
 ## idnode/save
