@@ -17,7 +17,8 @@ The data to be returned may be qualified by one of these parameters:
 List information about a specified class; mostly metadata used to configure the TVHeadend UI.
 - ```name``` The name of the class, ie one of the values returned by ```classes```.
 ## idnode/delete
-
+Delete one or more records.
+- ```uuid``` The uuid (or a JSON-formatted list) of the record(s) to be deleted.
 ## idnode/moveup
 
 ## idnode/movedown
