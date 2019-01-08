@@ -12,7 +12,9 @@ The data to be returned may be qualified by setting one of these parameters to a
 ## idnode/save
 
 ## idnode/tree
-
+Read information held in a tree structure (eg for tuner devices).
+- ```uuid``` The uuid of the starting point in the tree structure, or the special value 'root'.
+- ```root``` The uuid of the head of the tree structure. Required if `uuid` = 'root'.
 ## idnode/class
 List information about a specified class; mostly metadata used to configure the TVHeadend UI.
 - ```name``` The name of the class, ie one of the values returned by [classes](raw#classes).
