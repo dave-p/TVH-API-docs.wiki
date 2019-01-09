@@ -13,11 +13,13 @@ Returns a list of some compile-time options which were used to build the softwar
 ## config/load
 Lists the details, descriptions, defaults and current values of the items in the GUI screen Configuration -> General -> Base. See [Common Parameters](common-parameters) for details of selection parameters.
 ## config/save
-**Untested.** Presumably updates the server from an object in the format produced by config/load.
+**Untested.** Updates the server from an object in the format produced by config/load.
+- ```node``` The JSON object.
 ## tvhlog/config/load
 Lists the details, descriptions, defaults and current values of the items in the GUI screen Configuration -> Debugging -> Configuration -> Settings. See [Common Parameters](common-parameters) for details of selection parameters.
 ## tvhlog/config/save
-**Untested.** Presumably updates the server from an object in the format produced by tvhlog/config/load.
+**Untested.** Updates the server from an object in the format produced by tvhlog/config/load.
+- ```node``` The JSON object.
 ## memoryinfo/class
 Lists the details and descriptions of items in the TVH GUI screen Configuration -> Debugging -> Memory Information Entries.
 ## memoryinfo/grid
