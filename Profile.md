@@ -37,9 +37,9 @@ Lists the available stream profiles (visible in the GUI at Configuration -> Stre
 }
 ```
 ## profile/class
-Lists the options, defaults and descriptions of configuration parameters (Configuration -> Stream -> Stream Profiles in the GUI). 
+Lists the options, defaults and descriptions of configuration parameters (Configuration -> Stream -> Stream Profiles) in the GUI. 
 ## profile/builders
-TODO
+Lists the options, defaults and descriptions of configuration parameters when adding a new stream profile (Configuration -> Stream -> Stream Profiles -> Add) in the GUI.
 ## profile/create
 Create a new stream profile.
 - `class`
