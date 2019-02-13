@@ -113,6 +113,29 @@ Outputs one of two files describing the SAT>IP server and the services available
 $ curl  http://192.168.0.1:9981/satip_server/desc.xml
 $ curl  http://192.168.0.1:9981/satip_server/satip.m3u
 ```
+## special/srvid2
+Outputs details of encrypted services. Each item contains:
+- Service ID
+- CA ID
+- CA provider ID
+- Service name
+- Service type
+- Service provider name
+
+```
+2968:0B00|TRP 1|TV||ASTRA
+177B:0963,0961,0960|Crime+Inv+1|TV||ASTRA
+0E1F:0963,0961,0960|Virgin Two|TV||ASTRA
+13FB:0963,0961,0960|VICE|TV||ASTRA
+2584:0963,0961,0960|Virgin One+1|TV||ASTRA
+1789:0963,0961,0960|Real Lives+1|TV||ASTRA
+15AE:0963,0961,0960|History+1|TV||ASTRA
+15AF:0963,0961,0960|History2|TV||ASTRA
+15AD:0963,0961,0960|History|TV||ASTRA
+15B3:0963,0961,0960|Nat Geo Wild|TV||ASTRA
+15B1:0963,0961,0960|Nat Geo+1|TV||ASTRA
+15B0:0963,0961,0960|Nat Geo|TV||ASTRA
+```
 ## state
 Outputs the TVHeadend version number and a (text) list of channels. This function requires Admin privilege.
 
