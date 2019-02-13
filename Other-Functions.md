@@ -104,6 +104,9 @@ http://192.168.0.1:9981/dvrfile/da01a7de69dfd8d09241c045d6fbaeb6?ticket=0b9bdcde
 #EXT-X-PROGRAM-DATE-TIME:2018-04-05T18:30:00+0100
 http://192.168.0.1:9981/dvrfile/74cb4b64f55afca54725d8ab0a3d3e00?ticket=4a692cb4a1ba15881adde7fa88e7a73b7ba9b260
 ```
+## redir
+Used internally for theme selection?
+
 ## satip_server
 Outputs one of two files describing the SAT>IP server and the services available from it.
 ```
