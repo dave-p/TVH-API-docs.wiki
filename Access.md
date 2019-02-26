@@ -16,6 +16,26 @@ Lists passwords for users. Note that "password" is in clear-text while "password
          "password2" : "Base64EncodedPassword"
 }
 ```
+If authentication for the user is by persistent token (requires TVHeadend > 4.3.1500) the entry has some extra fields:
+```
+{
+   "total" : 1,
+   "entries" : [
+      {
+         "password" : "",
+         "uuid" : "2fa9ebf7e421a537ac032a6905134137",
+         "username" : "xxxxxx",
+         "enabled" : true,
+         "wizard" : true,
+         "password2" : "Base64EncodedPassword"
+         "auth": [
+            "enable"
+         ],
+         "authcode": "xxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+
+}
+```
+
 ## passwd/entry/create
 Creates a new password record.
 -   `conf` The JSON object describing the record.
