@@ -7,7 +7,7 @@ Alternatively use the POST Method:
 
 `curl --data 'limit=999&channel=BBC ONE' 'http://user:pass@localhost:9981/api/epg/events/grid'`
 
-To make the output more human-readable, pipe it through json_pp (included in the perl package on many distributions).
+To make the output more human-readable, pipe it through json_pp (included in the perl package on many distributions) or jq.
 ### PHP
 This simple example lists some details about upcoming timers, sorted in date order. To work through a PHP-enabled web server, the PHP.INI setting "allow_url_fopen" must be ON.
 ```
