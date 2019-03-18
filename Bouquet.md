@@ -1,17 +1,14 @@
-## bouquet/list
-Lists names and bouquets. The list excerpted below is coded into tvheadend.
-```
-{
-   "entries" : [
-      {
-         "key" : "e7ddb611669a6a612846415946272f89",
-         "val" : "Canal Digitaal SD"
-      }, ...
-   ]
-}
-```
 ## bouquet/class
 Lists the text strings, options and defaults used when configuring bouquets within TVH (ie Configuration -> Channel/EPG -> Bouquets).
+## bouquet/create
+Create a new bouquet.
+
+- `conf` Object describing the new bouquet. An element `ext_url` is required; presumably in the format of the `source` element in bouquet/grid.
+
+## bouquet/detach
+Removes the link from a channel to the bouquet that it is part of.
+
+- `uuid` uuid(s) of channels to detach.
 ## bouquet/grid
 Lists details of bouquets. For details of the parameters and selection criteria which can be applied, see [Commmon Parameters](Common-Parameters#grid-parameters).
 ```
@@ -39,16 +36,19 @@ Lists details of bouquets. For details of the parameters and selection criteria 
    "total" : 13
 }
 ```
-## bouquet/create
-Create a new bouquet.
-
-- `conf` Object describing the new bouquet. An element `ext_url` is required; presumably in the format of the `source` element in bouquet/grid.
-
+## bouquet/list
+Lists names and bouquets. The list excerpted below is coded into tvheadend.
+```
+{
+   "entries" : [
+      {
+         "key" : "e7ddb611669a6a612846415946272f89",
+         "val" : "Canal Digitaal SD"
+      }, ...
+   ]
+}
+```
 ## bouquet/scan
 Scan one or more bouquets to find their channels.
 
 - `uuid` uuid(s) of bouquet(s) to scan.
-## bouquet/detach
-Removes the link from a channel to the bouquet that it is part of.
-
-- `uuid` uuid(s) of channels to detach.
