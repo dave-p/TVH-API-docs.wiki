@@ -64,6 +64,9 @@ The function is used internally to populate the "Owner" dropdown in Digital Vide
 ```
 ## ipblock/entry/class
 Lists the text strings, options and defaults used when configuring access controls within the TVH GUI (ie Configuration -> Users -> IP Blocking Records).
+## ipblock/entry/create
+Creates a new IP-based access record.
+- `conf` The JSON object describing the access record.
 ## ipblock/entry/grid
 Lists IP-block records. See [Common Parameters](Common-Parameters#grid-parameters) for details of selection parameters.
 ```
@@ -79,9 +82,6 @@ Lists IP-block records. See [Common Parameters](Common-Parameters#grid-parameter
    "total" : 1
 }
 ```
-## ipblock/entry/create
-Creates a new IP-based access record.
-- `conf` The JSON object describing the access record.
 ## passwd/entry/class
 Lists the text strings, options and defaults used when configuring access controls within the TVH GUI (ie Configuration -> Users -> Passwords).
 ## passwd/entry/create
