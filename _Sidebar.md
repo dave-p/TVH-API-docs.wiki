@@ -24,4 +24,5 @@
   - [**Service**](service)
   - [**Status**](status)
   - [**Timeshift**](timeshift)
+  - [**Tvhlog**](tvhlog)
 - [**Other Functions**](Other-Functions)
