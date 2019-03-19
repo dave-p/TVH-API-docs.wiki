@@ -4,6 +4,10 @@ A TVH user can only see via the API those channels which have been enabled and t
 
 ## channel/class
 Lists the text strings, options and defaults used when configuring channels within TVH (ie Configuration -> Channel/EPG -> Channel -> Add).
+## channel/create
+Creates a new channel.
+
+- `conf` A JSON object containing details of the new channel.
 ## channel/grid
 Lists details of channels. For details of the parameters and selection criteria which can be applied, see [Grid Parameters](Common-Parameters#grid-parameters).
 ```
@@ -52,16 +56,16 @@ These parameters were added at version 4.3-905:
 }
 ```
 
-## channel/create
-Creates a new channel.
-
-- `conf` A JSON object containing details of the new channel.
 ## channel/rename
 Renames a channel. Only available from version 4.3.652.
 - `from` The current name of the channel.
 - `to` The new name of the channel.
 ## channeltag/class
 Lists the text strings, options and defaults used when configuring channels within TVH (ie Configuration -> Channel/EPG -> Channel Tags -> Add).
+## channeltag/create
+Creates a new channel tag.
+
+- `conf` A JSON object containing details of the new channel tag.
 ## channeltag/grid
 Lists details of channel tags. For details of the parameters and selection criteria which can be applied, see [Grid Parameters](Common-Parameters#grid-parameters).
 ```
@@ -95,9 +99,5 @@ Lists the names and uuids of all channel tags.
    ]
 }
 ```
-## channeltag/create
-Creates a new channel tag.
-
-- `conf` A JSON object containing details of the new channel tag.
 ## channelcategory/list
 **Untested.** Return a list of the categories of events which appear in the current EPG and which the user is permitted to see. Used internally to populate the 'Category 1-3' drop-down boxes in DVR -> Autorecs -> Add (Expert view only). The function only works if the EPG is sourced from XMLTV.
