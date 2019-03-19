@@ -15,11 +15,6 @@ Lists the details, descriptions, defaults and current values of the items in the
 ## config/save
 **Untested.** Updates the server from an object in the format produced by config/load.
 - ```node``` The JSON object.
-## tvhlog/config/load
-Lists the details, descriptions, defaults and current values of the items in the GUI screen Configuration -> Debugging -> Configuration -> Settings. See [Common Parameters](common-parameters) for details of selection parameters.
-## tvhlog/config/save
-**Untested.** Updates the server from an object in the format produced by tvhlog/config/load.
-- ```node``` The JSON object.
 ## memoryinfo/class
 Lists the details and descriptions of items in the TVH GUI screen Configuration -> Debugging -> Memory Information Entries.
 ## memoryinfo/grid
@@ -55,6 +50,16 @@ Lists details of in-memory objects. See [Common Parameters](common-parameters) f
    "total" : 19
 }
 ```
+## pathlist
+Lists all of the api functions supported by the server.
+```
+[
+   "access/entry/class",
+   "access/entry/create",
+   "access/entry/grid",
+   "access/entry/userlist", ...
+]
+```
 ## serverinfo
 Lists information about the server including the software version number.
 ```
@@ -70,14 +75,4 @@ Lists information about the server including the software version number.
    ],
    "sw_version" : "4.3-943~g9b85e7b7c-dirty"
 }
-```
-## pathlist
-Lists all of the api functions supported by the server.
-```
-[
-   "access/entry/class",
-   "access/entry/create",
-   "access/entry/grid",
-   "access/entry/userlist", ...
-]
 ```
