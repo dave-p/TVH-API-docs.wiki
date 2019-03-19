@@ -1,6 +1,16 @@
 API calls related to Conditional Access.
+## caclient/builders
+Lists the text strings, options and defaults used when configuring Conditional Access devices within TVH (ie Configuration -> CAs -> Add).
+## caclient/class
+Lists the text strings, options and defaults used when configuring Conditional Access within TVH (ie Configuration -> CAs).
+## caclient/create
+Create a new CA instance.
+
+- `class` Name of the class to create, ie one of the classes listed by `caclient/builders`.
+
+- `conf` A JSON object describing the new device.
 ## caclient/list
-List CA clients
+List CA clients.
 ```
 {
    "entries" : [
@@ -12,13 +22,3 @@ List CA clients
    ]
 }
 ```
-## caclient/class
-Lists the text strings, options and defaults used when configuring Conditional Access within TVH (ie Configuration -> CAs).
-## caclient/builders
-Lists the text strings, options and defaults used when configuring Conditional Access devices within TVH (ie Configuration -> CAs -> Add).
-## caclient/create
-Create a new CA instance.
-
-- `class` Name of the class to create, ie one of the classes listed by `caclient/builders`.
-
-- `conf` A JSON object describing the new device.
