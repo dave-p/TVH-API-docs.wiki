@@ -1,4 +1,5 @@
 ## tvhlog/config/load
-Lists the descriptions, options and defaults for configuring the logging and debugging capability - see Configuration -> Debugging.
+Lists the details, descriptions, defaults and current values of the items in the GUI screen Configuration -> Debugging -> Configuration -> Settings. See [Common Parameters](common-parameters) for details of selection parameters.
 ## tvhlog/config/save
-**Untested**. Set the logging and debugging configuration.
+**Untested.** Updates the server from an object in the format produced by tvhlog/config/load.
+- ```node``` The JSON object.
