@@ -198,3 +198,4 @@ $ curl  http://192.168.0.1:9981/xmltv/channels
 ...
 </tv>
 ```
+If Persistent Authentication is in use (TVHeadend versions > 4.3.1500), the auth code must be appended to the URL as a parameter.
