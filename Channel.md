@@ -38,13 +38,13 @@ Lists details of channels. For details of the parameters and selection criteria 
 }
 ```
 ## channel/list
-Lists the names and uuids of all known channels.
+Lists the names and uuids of all known channels. For disabled channels the channel name is enclosed in braces.
 
 These parameters were added at version 4.3-905:
 
 - `numbers` If non-zero, the LCN appears before the channel name, separated by a space. Default is zero.
 - `sources` If non-zero, the source appears after the channel name, in square brackets and separated by a space. Default is zero.
-- `sort` Either `name` to sort by channel name, or `numname` to sort by LCN then by name (default).
+- `sort` Either `name` to sort by channel name, or `numname` to sort by LCN then by name (default). The name sort is case-sensitive.
 ```
 {
    "entries" : [
