@@ -17,4 +17,4 @@ The response from TVH follows the HTTP protocol and includes an HTTP/1.1 header 
 ```
 The error returned is generic and does not indicate the source of the problem. Authentication or privilege failures will give "401 Unauthorized", non-existent API functions "404 Not Found", incorrect or missing parameters generally "400 Bad Request".
 
-Data is usually returned as JSON, without any CR or LF characters - the examples given have been 'prettified' using json_pp to make them easier to read. Functions which perform an action rather than return data will return an empty JSON object on successful completion.
+Data is usually returned as JSON, without any CR or LF characters - the examples given have been 'prettified' using json_pp or jq to make them easier to read. Functions which perform an action rather than return data will return an empty JSON object on successful completion.
