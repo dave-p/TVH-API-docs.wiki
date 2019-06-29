@@ -19,6 +19,20 @@ Provides the same output as Status -> Service Mapper in the TVH GUI.
 Lists available services.
 - `enum` If set to 1 (as an integer without quotes) a short-form list is output containing each service's uuid and name. If set to 0 (the default) a verbose list is generated.
 - `list` If `enum` is not 1 this parameter selects which items are to be output (details to follow).
+```
+curl http://192.168.0.1:9981/api/service/list?enum=1 | jq
+{
+  "entries": [
+    {
+      "key": "0172dacd8860f567057a3a2a4ae5533b",
+      "val": "Sandy/522MHz/BBC Radio London"
+    },
+    {
+      "key": "01badd8ba1b947976237a5310ad46c75",
+      "val": "Sandy/746MHz/5USA+1"
+    }, ...
+}
+```
 ## service/streams
 Lists the streams comprising the service.
 - `uuid` uuid of the service. This parameter is mandatory; it is not possible to list all services.
