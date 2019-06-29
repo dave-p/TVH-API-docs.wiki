@@ -31,6 +31,7 @@ curl http://192.168.0.1:9981/api/service/list?enum=1 | jq
       "key": "01badd8ba1b947976237a5310ad46c75",
       "val": "Sandy/746MHz/5USA+1"
     }, ...
+  ]
 }
 ```
 ## service/streams
