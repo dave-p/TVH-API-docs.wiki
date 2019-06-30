@@ -8,45 +8,60 @@ Creates a new user from a JSON object.
 Lists users and their privileges. See [Common Parameters](Common-Parameters#grid-parameters) for details of selection parameters.
 ```
 {
-   "total" : 2,
-   "entries" : [
-      {
-         "change" : [
-            "change_rights",
-            "change_chrange",
-            "change_chtags",
-            "change_dvr_configs",
-            "change_profiles",
-            "change_conn_limit",
-            "change_lang",
-            "change_lang_ui",
-            "change_theme",
-            "change_uilevel"
-         ],
-         "conn_limit" : 0,
-         "admin" : false,
-         "dvr_config" : [],
-         "dvr" : [],
-         "htsp_anonymize" : false,
-         "wizard" : false,
-         "profile" : [],
-         "streaming" : [],
-         "webui" : true,
-         "channel_min" : 0,
-         "channel_max" : 0,
-         "uuid" : "59c300295cbf01e53f096242fd5b8ffc",
-         "index" : 1,
-         "lang" : "eng_GB",
-         "comment" : "New entry",
-         "channel_tag" : [],
-         "username" : "*",
-         "channel_tag_exclude" : false,
-         "conn_limit_type" : 0,
-         "uilevel_nochange" : 0,
-         "prefix" : "192.168.0.0/24",
-         "enabled" : true,
-         "uilevel" : 0
-      }, ...
+  "entries": [
+    {
+      "uuid": "59c300295cbf01e53f096242fd5b8ffc",
+      "index": 1,
+      "enabled": true,
+      "username": "*",
+      "prefix": "192.168.1.0/24,127.0.0.1/32",
+      "change": [
+        "change_rights",
+        "change_chrange",
+        "change_chtags",
+        "change_dvr_configs",
+        "change_profiles",
+        "change_conn_limit",
+        "change_lang",
+        "change_lang_ui",
+        "change_theme",
+        "change_uilevel"
+      ],
+      "uilevel": -1,
+      "uilevel_nochange": -1,
+      "lang": "eng_GB",
+      "langui": "eng_GB",
+      "themeui": "blue",
+      "streaming": [
+        "basic",
+        "advanced",
+        "htsp"
+      ],
+      "profile": [],
+      "dvr": [
+        "basic",
+        "htsp",
+        "all",
+        "all_rw",
+        "failed"
+      ],
+      "htsp_anonymize": false,
+      "dvr_config": [
+        "4e3a1e13acd2d5a9c129e7b00f6c986e"
+      ],
+      "webui": true,
+      "admin": false,
+      "conn_limit_type": 0,
+      "conn_limit": 0,
+      "channel_min": 0,
+      "channel_max": 0,
+      "channel_tag_exclude": false,
+      "channel_tag": [],
+      "comment": "Wildcard",
+      "wizard": false
+    },
+  ]
+}
 ```
 ## access/entry/userlist
 Outputs a list of usernames. The "*" user and any users with a zero-length name are excluded.
@@ -100,6 +115,8 @@ Lists passwords for users. Note that "password" is in clear-text while "password
          "enabled" : true,
          "wizard" : true,
          "password2" : "Base64EncodedPassword"
+      }, ...
+   ]
 }
 ```
 If authentication for the user is by persistent token (requires TVHeadend > 4.3.1500) the entry has some extra fields:
@@ -117,8 +134,9 @@ If authentication for the user is by persistent token (requires TVHeadend > 4.3.
          "auth": [
             "enable"
          ],
-         "authcode": "xxxxxxxxxxxxxxxxxxxxxxxxxxxx",
-
+         "authcode": "xxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+   ]
 }
 ```
 
