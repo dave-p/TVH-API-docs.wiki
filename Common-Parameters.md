@@ -28,4 +28,4 @@ Multiple filters can be applied to a query ONLY if they refer to different field
 API calls which end in `/load` have a common set of parameters:
 
 - `meta` If > 0 an extra data structure is output, mostly related to the format of the GUI screen where the information is presented. Default is 0.
-- `list` Allows the output to be filtered. Not understood.
+- `list` This parameter selects which items in the params array are to be output, based on the value of the 'id' field. Multiple entries can be selected, separated by commas, colons or semicolons. A '-' in front of an entry deselects that item (and implicitly selects all others).
