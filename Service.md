@@ -1,5 +1,7 @@
 ## service/mapper/load
-Lists the descriptions, options, current values and defaults of the GUI screen Configuration -> DVB Inputs -> Services -> Map Services.
+Lists the descriptions, options, current values and defaults of the GUI screen Configuration -> DVB Inputs -> Services. -> Map Services.
+
+Further API functions for manipulating DVB services are in the [MPEGts](mpegts) section.
 ## service/mapper/save
 **Untested.** Set the Service Mapper options.
 - `node` Unknown, possibly the value of `class`.
@@ -18,7 +20,7 @@ Provides the same output as Status -> Service Mapper in the TVH GUI.
 ## service/list
 Lists available services.
 - `enum` If set to 1 (as an integer without quotes) a short-form list is output containing each service's uuid and name. If set to 0 (the default) a verbose list is generated.
-- `list` If `enum` is not 1 this parameter selects which items are to be output (details to follow).
+- `list` If `enum` is not 1 this parameter selects which items in the `params` array are to be output, based on the value of the 'id' field. Multiple entries can be selected, separated by commas, colons or semicolons. A '-' in front of an entry deselects that item (and implicitly selects all others).
 ```
 curl http://192.168.0.1:9981/api/service/list?enum=1 | jq
 {
@@ -34,6 +36,42 @@ curl http://192.168.0.1:9981/api/service/list?enum=1 | jq
   ]
 }
 ```
+```
+{
+curl http://192.168.0.1:9981/api/service/list?list=enabled,encrypted | jq
+  "entries": [
+    {
+      "uuid": "0164730e0123a4c0f387aa3846d45f85",
+      "id": "0164730e0123a4c0f387aa3846d45f85",
+      "text": "Sandy/522MHz/BBC Radio London",
+      "caption": "DVB Inputs - Services",
+      "class": "mpegts_service",
+      "event": "service",
+      "params": [
+        {
+          "id": "enabled",
+          "type": "bool",
+          "caption": "Enabled",
+          "description": "Enable/Disable service.",
+          "default": false,
+          "value": false
+        },
+        {
+          "id": "encrypted",
+          "type": "bool",
+          "caption": "Encrypted",
+          "description": "The service's encryption status.",
+          "default": false,
+          "rdonly": true,
+          "nosave": true,
+          "value": false
+        }
+      ]
+    }, ...
+  ]
+}
+```
+
 ## service/streams
 Lists the streams comprising the service.
 - `uuid` uuid of the service. This parameter is mandatory; it is not possible to list all services.
