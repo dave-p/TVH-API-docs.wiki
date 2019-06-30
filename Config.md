@@ -11,7 +11,7 @@ Returns a list of some compile-time options which were used to build the softwar
 ]
 ```
 ## config/load
-Lists the details, descriptions, defaults and current values of the items in the GUI screen Configuration -> General -> Base. See [Common Parameters](load-parameters) for details of selection parameters.
+Lists the details, descriptions, defaults and current values of the items in the GUI screen Configuration -> General -> Base. See [Common Parameters](common-parameters#load-parameters) for details of selection parameters.
 ## config/save
 **Untested.** Updates the server from an object in the format produced by config/load.
 - ```node``` The JSON object.
