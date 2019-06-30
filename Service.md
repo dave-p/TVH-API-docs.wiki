@@ -20,7 +20,7 @@ Provides the same output as Status -> Service Mapper in the TVH GUI.
 ## service/list
 Lists available services.
 - `enum` If set to 1 (as an integer without quotes) a short-form list is output containing each service's uuid and name. If set to 0 (the default) a verbose list is generated.
-- `list` If `enum` is not 1 this parameter selects which items in the `params` array are to be output, based on the value of the 'id' field. Multiple entries can be selected, separated by commas, colons or semicolons. A '-' in front of an entry deselects that item (and implicitly selects all others).
+- `list` If `enum` is not 1 this parameter selects which items in the `params` array are to be output, based on the value of the 'id' field. Multiple ids can be selected, separated by commas, colons or semicolons. A '-' in front of an id deselects that item (and implicitly selects all others).
 ```
 curl http://192.168.0.1:9981/api/service/list?enum=1 | jq
 {
@@ -41,8 +41,8 @@ curl http://192.168.0.1:9981/api/service/list?enum=1 | jq
 curl http://192.168.0.1:9981/api/service/list?list=enabled,encrypted | jq
   "entries": [
     {
-      "uuid": "0164730e0123a4c0f387aa3846d45f85",
-      "id": "0164730e0123a4c0f387aa3846d45f85",
+      "uuid": "0172dacd8860f567057a3a2a4ae5533b",
+      "id": "0172dacd8860f567057a3a2a4ae5533b",
       "text": "Sandy/522MHz/BBC Radio London",
       "caption": "DVB Inputs - Services",
       "class": "mpegts_service",
@@ -76,90 +76,87 @@ curl http://192.168.0.1:9981/api/service/list?list=enabled,encrypted | jq
 Lists the streams comprising the service.
 - `uuid` uuid of the service. This parameter is mandatory; it is not possible to list all services.
 ```
+curl http://192.168.0.1:9981/api/service/streams?uuid=01badd8ba1b947976237a5310ad46c75 | jq
 {
-   "streams" : [
-      {
-         "pid" : 1101,
-         "type" : "PCR"
-      },
-      {
-         "pid" : 1100,
-         "type" : "PMT"
-      },
-      {
-         "aspect_num" : 0,
-         "index" : 1,
-         "pid" : 1101,
-         "type" : "MPEG2VIDEO",
-         "aspect_den" : 0,
-         "width" : 0,
-         "language" : "",
-         "height" : 0,
-         "duration" : 0
-      },
-      {
-         "audio_type" : 0,
-         "type" : "MPEG2AUDIO",
-         "audio_version" : 2,
-         "language" : "eng",
-         "index" : 2,
-         "pid" : 1102
-      },
-      {
-         "language" : "eng",
-         "audio_version" : 2,
-         "index" : 3,
-         "pid" : 1103,
-         "type" : "MPEG2AUDIO",
-         "audio_type" : 3
-      },
-      {
-         "index" : 4,
-         "language" : "eng",
-         "pid" : 1131,
-         "ancillary_id" : 2,
-         "type" : "DVBSUB",
-         "composition_id" : 2
-      }
-   ],
-   "name" : "Sandy/498MHz/Channel 4",
-   "fstreams" : [
-      {
-         "pid" : 1101,
-         "index" : 1,
-         "aspect_num" : 0,
-         "width" : 0,
-         "aspect_den" : 0,
-         "type" : "MPEG2VIDEO",
-         "height" : 0,
-         "language" : "",
-         "duration" : 0
-      },
-      {
-         "audio_type" : 0,
-         "type" : "MPEG2AUDIO",
-         "language" : "eng",
-         "audio_version" : 2,
-         "index" : 2,
-         "pid" : 1102
-      },
-      {
-         "type" : "MPEG2AUDIO",
-         "audio_type" : 3,
-         "pid" : 1103,
-         "audio_version" : 2,
-         "language" : "eng",
-         "index" : 3
-      },
-      {
-         "language" : "eng",
-         "pid" : 1131,
-         "index" : 4,
-         "ancillary_id" : 2,
-         "type" : "DVBSUB",
-         "composition_id" : 2
-      }
-   ]
+  "name": "Sandy/746MHz/5USA+1",
+  "streams": [
+    {
+      "pid": 2121,
+      "type": "PCR"
+    },
+    {
+      "pid": 1025,
+      "type": "PMT"
+    },
+    {
+      "index": 1,
+      "pid": 2121,
+      "type": "H264",
+      "language": "",
+      "width": 0,
+      "height": 0,
+      "duration": 0,
+      "aspect_num": 0,
+      "aspect_den": 0
+    },
+    {
+      "index": 2,
+      "pid": 2122,
+      "type": "AAC",
+      "language": "eng",
+      "audio_type": 0
+    },
+    {
+      "index": 3,
+      "pid": 2124,
+      "type": "AAC",
+      "language": "eng",
+      "audio_type": 3
+    },
+    {
+      "index": 4,
+      "pid": 2123,
+      "type": "DVBSUB",
+      "language": "eng",
+      "composition_id": 2,
+      "ancillary_id": 2
+    }
+  ],
+  "fstreams": [
+    {
+      "index": 1,
+      "pid": 2121,
+      "type": "H264",
+      "language": "",
+      "width": 0,
+      "height": 0,
+      "duration": 0,
+      "aspect_num": 0,
+      "aspect_den": 0
+    },
+    {
+      "index": 2,
+      "pid": 2122,
+      "type": "AAC",
+      "language": "eng",
+      "audio_type": 0
+    },
+    {
+      "index": 3,
+      "pid": 2124,
+      "type": "AAC",
+      "language": "eng",
+      "audio_type": 3
+    },
+    {
+      "index": 4,
+      "pid": 2123,
+      "type": "DVBSUB",
+      "language": "eng",
+      "composition_id": 2,
+      "ancillary_id": 2
+    }
+  ]
 }
 ```
 ## service/removeunseen
