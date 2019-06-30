@@ -25,7 +25,7 @@ The "intsplit" field is used for integer variables which are used to store a quo
 Multiple filters can be applied to a query ONLY if they refer to different fields, so for example it is not possible to query for EPG events having start times between two values.
 
 ## Load parameters
-API calls which end in `/load` have a common set of parameters:
+API calls which end in `/load`, with the exception of `epg/event/load`, have a common set of parameters:
 
 - `meta` If > 0 an extra data structure is output, mostly related to the format of the GUI screen where the information is presented. Default is 0.
 - `list` This parameter selects which items in the params array are to be output, based on the value of the 'id' field. Multiple entries can be selected, separated by commas, colons or semicolons. A '-' in front of an entry deselects that item (and implicitly selects all others).
