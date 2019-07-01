@@ -67,135 +67,160 @@ Lists all of the currently-scheduled recordings. See [Grid Parameters](Common-Pa
 
 - `duplicates` Set to 0 to exclude duplicate timers. Default is 1.
 
-From version 4.3.1013 an extra item "disp_extratext" is included, to deal with the inconsistent use of "subtitle" and "summary" fields by broadcasters.
+The data is derived from the EPG when the timer was scheduled. From version 4.3.1013 the item "disp_extratext" is included to deal with the inconsistent use of "subtitle" and "summary" fields by broadcasters.
 
 ```
 {
-   "total" : 6,
-   "entries" : [
-      {
-         "comment" : "Auto recording: Created from EPG query",
-         "creator" : "xxxxxx",
-         "disp_description" : "Documentary series. A driver raises the alarm when he suspects that his train has hit something on the line, and engineers begin the process of dismantling a Victorian viaduct. (S1 Ep 6)[S]",
-         "start_extra" : 0,
-         "noresched" : false,
-         "stop_extra" : 0,
-         "enabled" : true,
-         "description" : {
-            "eng" : "Documentary series. A driver raises the alarm when he suspects that his train has hit something on the line, and engineers begin the process of dismantling a Victorian viaduct. (S1 Ep 6)[S]"
-         },
-         "title" : {
-            "eng" : "Paddington Station 24/7"
-         },
-         "subtitle" : {
-            "eng" : "Documentary series. A driver raises the alarm when he suspects that his train has hit something on the line, and engineers begin the process of dismantling a Victorian viaduct. (S1 Ep 6)[S]"
-         },
-         "start_real" : 1508724570,
-         "duplicate" : 0,
-         "removal" : 0,
-         "dvb_eid" : 29271,
-         "channel_icon" : "",
-         "start" : 1508724600,
-         "channelname" : "Channel 5 HD",
-         "autorec" : "f2c30b9757e66567bf2d8ec6de60314c",
-         "config_name" : "4e3a1e13acd2d5a9c129e7b00f6c986e",
-         "timerec" : "",
-         "stop_real" : 1508727600,
-         "content_type" : 8,
-         "parent" : "",
-         "disp_subtitle" : "Documentary series. A driver raises the alarm when he suspects that his train has hit something on the line, and engineers begin the process of dismantling a Victorian viaduct. (S1 Ep 6)[S]",
-         "filename" : "",
-         "errorcode" : 0,
-         "duration" : 3000,
-         "timerec_caption" : "",
-         "child" : "",
-         "errors" : 0,
-         "playcount" : 0,
-         "norerecord" : false,
-         "url" : "",
-         "playposition" : 0,
-         "data_errors" : 0,
-         "stop" : 1508727600,
-         "sched_status" : "scheduled",
-         "broadcast" : 898373,
-         "status" : "Scheduled for recording",
-         "disp_title" : "Paddington Station 24/7",
-         "filesize" : 0,
-         "pri" : 6,
-         "channel" : "a931256950c3f8aa5c5416cd36175e13",
-         "uuid" : "52f0c81843b3f87ee276bdd02c325d52",
-         "fileremoved" : 0,
-         "autorec_caption" : " (Created from EPG query)",
-         "owner" : "xxxxxx",
-         "retention" : 0
-      } ...
- ]
+  "entries": [
+    {
+      "uuid": "bc85208b236701a63568cb62d5506e08",
+      "enabled": true,
+      "create": 1561451356,
+      "watched": 0,
+      "start": 1562099400,
+      "start_extra": 0,
+      "start_real": 1562099340,
+      "stop": 1562103000,
+      "stop_extra": 0,
+      "stop_real": 1562103000,
+      "duration": 3600,
+      "channel": "9a20ebf5ec10a3c49c2c021cc2698ecc",
+      "channelname": "BBC TWO HD",
+      "image": "",
+      "fanart_image": "",
+      "title": {
+        "eng": "Inside the Bank of England"
+      },
+      "disp_title": "Inside the Bank of England",
+      "disp_subtitle": "",
+      "summary": {
+        "eng": "1/2. Filmed with unprecedented access, this episode goes inside the Bank to show how it prints our cash, ensures our money holds its value and sets the UKs interest rate. [S,AD] [HD]"                                                                 
+      },
+      "disp_summary": "1/2. Filmed with unprecedented access, this episode goes inside the Bank to show how it prints our cash, ensures our money holds its value and sets the UKs interest rate. [S,AD] [HD]",
+      "description": {
+        "eng": "1/2. Filmed with unprecedented access, this episode goes inside the Bank to show how it prints our cash, ensures our money holds its value and sets the UKs interest rate. [S,AD] [HD]"                                                                 
+      },
+      "disp_description": "1/2. Filmed with unprecedented access, this episode goes inside the Bank to show how it prints our cash, ensures our money holds its value and sets the UKs interest rate. [S,AD] [HD]",
+      "disp_extratext": "1/2. Filmed with unprecedented access, this episode goes inside the Bank to show how it prints our cash, ensures our money holds its value and sets the UKs interest rate. [S,AD] [HD]",
+      "pri": 6,
+      "retention": 0,
+      "removal": 0,
+      "playposition": 0,
+      "playcount": 0,
+      "config_name": "4e3a1e13acd2d5a9c129e7b00f6c986e",
+      "owner": "tvheadend",
+      "creator": "tvheadend",
+      "filename": "",
+      "errorcode": 0,
+      "errors": 0,
+      "data_errors": 0,
+      "dvb_eid": 3842,
+      "noresched": false,
+      "norerecord": false,
+      "fileremoved": 0,
+      "uri": "crid://fp.bbc.co.uk/m/4586",
+      "autorec": "24fcfd056fc32b86f0abd9fc6a57d17d",
+      "autorec_caption": "Inside the Bank of England (Inside the Bank of England - Created from EPG query)",
+      "timerec": "",
+      "timerec_caption": "",
+      "parent": "",
+      "child": "",
+      "content_type": 2,
+      "copyright_year": 0,
+      "broadcast": 295634,
+      "episode_disp": "",
+      "url": "",
+      "filesize": 0,
+      "status": "Scheduled for recording",
+      "sched_status": "scheduled",
+      "duplicate": 0,
+      "first_aired": 0,
+      "comment": "Auto recording: Inside the Bank of England - Created from EPG query",
+      "category": [],
+      "credits": {},
+      "keyword": [],
+      "genre": [
+        32
+      ]
+    }, ...
+  ],
+  "total": 4
 }
 ```
 ## dvr/entry/grid_finished
 Lists recordings which have completed and which are still in the TVH logs. See [Grid Parameters](Common-Parameters#grid-parameters) for parameter details, and note the default is to return only the first 50 items.
 ```
 {
-   "total" : 37,
    "entries" : [
-      {
-         "enabled" : true,
-         "disp_subtitle" : "It's Spring and Dick buys a tractor, with plans to tame the walled garden. Angel designs a new boudoir with black walls and mirrors. The couple also consider truffle farming. (S3 Ep2/3)  [AD,S]",
-         "channel_icon" : "",
-         "errorcode" : 0,
-         "config_name" : "4e3a1e13acd2d5a9c129e7b00f6c986e",
-         "broadcast" : 0,
-         "owner" : "xxxxxx",
-         "noresched" : true,
-         "stop_real" : 1506884400,
-         "filename" : "/video/tvheadend/Escape to the Chateau-1.ts",
-         "playposition" : 0,
-         "start_real" : 1506880770,
-         "duration" : 3600,
-         "removal" : 0,
-         "disp_description" : "It's Spring and Dick buys a tractor, with plans to tame the walled garden. Angel designs a new boudoir with black walls and mirrors. The couple also consider truffle farming. (S3 Ep2/3)  [AD,S]",
-         "status" : "Completed OK",
-         "subtitle" : {
-           "eng" : "It's Spring and Dick buys a tractor, with plans to tame the walled garden. Angel designs a new boudoir with black walls and mirrors. The couple also consider truffle farming. (S3 Ep2/3)  [AD,S]"
-        },
-        "autorec_caption" : "",
-        "title" : {
-           "eng" : "Escape to the Chateau"
-        },
-        "autorec" : "",
-        "sched_status" : "completed",
-        "duplicate" : 0,
-        "norerecord" : false,
-        "channelname" : "Channel 4 HD",
-        "stop_extra" : 0,
-        "pri" : 6,
-        "channel" : "d6727549be8e6a532ff322c389eb3bd4",
-        "errors" : 0,
-        "content_type" : 9,
-        "timerec" : "",
-        "url" : "dvrfile/7b43663e74e11d9a3efda4bf7baa3548",
-        "disp_title" : "Escape to the Chateau",
-        "filesize" : 2338180064,
-        "retention" : 0,
-        "description" : {
-          "eng" : "It's Spring and Dick buys a tractor, with plans to tame the walled garden. Angel designs a new boudoir with black walls and mirrors. The couple also consider truffle farming. (S3 Ep2/3)  [AD,S]"
-       },
-       "stop" : 1506884400,
-       "child" : "",
-       "comment" : "Auto recording: Created from EPG query",
-       "playcount" : 0,
-       "start" : 1506880800,
-       "data_errors" : 0,
-       "parent" : "",
-       "start_extra" : 0,
-       "uuid" : "7b4366de74e11d9a3ef0a4bf7baa3548",
-       "timerec_caption" : "",
-       "fileremoved" : 0,
-       "dvb_eid" : 0,
-       "creator" : "xxxxxx"
-    } ...
-    ]
- }
+    {
+      "uuid": "9a9f20923efc2405c36c60d06b00a2d1",
+      "enabled": true,
+      "create": 1560474751,
+      "watched": 0,
+      "start": 1561147200,
+      "start_extra": 0,
+      "start_real": 1561147080,
+      "stop": 1561150800,
+      "stop_extra": 0,
+      "stop_real": 1561151100,
+      "duration": 3960,
+      "channel": "27a6fa8e912fca2078044427ef3ecd3a",
+      "channelname": "BBC FOUR HD",
+      "image": "",
+      "fanart_image": "",
+      "title": {
+        "eng": "I Can Go For That: The Smooth..."
+      },
+      "disp_title": "I Can Go For That: The Smooth...",
+      "disp_subtitle": "",
+      "disp_summary": "",
+      "description": {
+        "eng": "...World of Yacht Rock. 2/2. Katie Puckrik explores how Yacht Rock adapted to the changing musical times in the 1980s. [S] [HD]"                                
+      },
+      "disp_description": "...World of Yacht Rock. 2/2. Katie Puckrik explores how Yacht Rock adapted to the changing musical times in the 1980s. [S] [HD]",
+      "disp_extratext": "...World of Yacht Rock. 2/2. Katie Puckrik explores how Yacht Rock adapted to the changing musical times in the 1980s. [S] [HD]",
+      "pri": 6,
+      "retention": 0,
+      "removal": 0,
+      "playposition": 0,
+      "playcount": 0,
+      "config_name": "4e3a1e13acd2d5a9c129e7b00f6c986e",
+      "owner": "tvheadend",
+      "creator": "tvheadend",
+      "filename": "/video/tvheadend/I Can Go For That: The Smooth...-1.ts",
+      "errorcode": 0,
+      "errors": 0,
+      "data_errors": 55,
+      "dvb_eid": 0,
+      "noresched": true,
+      "norerecord": false,
+      "fileremoved": 0,
+      "uri": "crid://fp.bbc.co.uk/m/3VQU",
+      "autorec": "32b3e616b0f713c50ed40dba24b57c6c",
+      "autorec_caption": "I Can Go For That: The Smooth... (I Can Go For That: The Smooth... - Created from EPG query)",
+      "timerec": "",
+      "timerec_caption": "",
+      "parent": "",
+      "child": "",
+      "content_type": 2,
+      "copyright_year": 0,
+      "broadcast": 0,
+      "episode_disp": "",
+      "url": "dvrfile/9a9f20923efc2405c36c60d06b00a2d1",
+      "filesize": 2170709288,
+      "status": "Completed OK",
+      "sched_status": "completed",
+      "duplicate": 0,
+      "first_aired": 0,
+      "comment": "Auto recording: I Can Go For That: The Smooth... - Created from EPG query",
+      "category": [],
+      "credits": {},
+      "keyword": [],
+      "genre": []
+    }
+  ],
+  "total": 101
+}
 ```
 ## dvr/entry/grid_failed
 Lists failed recordings. See [Grid Parameters](Common-Parameters#grid-parameters) for parameter details.
@@ -221,7 +246,7 @@ If you merge the 'failed' and 'completed' recordings into a single list, the onl
          "autorec_caption" : " (Created from EPG query)",
          "removal" : 0,
          "url" : "dvrfile/22d9847b550b8fe9e39e01bda2e41777",
-         "owner" : "xxxxxx",
+         "owner" : "tvheadend",
          "copyright_year" : 0,
          "playposition" : 0,
          "filename" : "/video/tvheadend/New: Invasion! with Sam Willis.ts",
@@ -229,7 +254,7 @@ If you merge the 'failed' and 'completed' recordings into a single list, the onl
          "start_extra" : 0,
          "duration" : 3600,
          "category" : [],
-         "creator" : "xxxxxx",
+         "creator" : "tvheadend",
          "playcount" : 0,
          "sched_status" : "completed",
          "status" : "Too many data errors",
@@ -373,7 +398,7 @@ Lists autorecs (series timers). See [Grid Parameters](Common-Parameters#grid-par
          "start_extra" : 0,
          "stop_extra" : 0,
          "maxcount" : 0,
-         "owner" : "xxxxxx",
+         "owner" : "tvheadend",
          "weekdays" : [
             1,
             2,
@@ -384,7 +409,7 @@ Lists autorecs (series timers). See [Grid Parameters](Common-Parameters#grid-par
             7
          ],
          "uuid" : "f2c30b9757e66567bf2d8ec6de60314c",
-         "creator" : "xxxxxx",
+         "creator" : "tvheadend",
          "tag" : "",
          "maxsched" : 0,
          "comment" : "Created from EPG query",
@@ -425,14 +450,14 @@ Lists time-based recordings. See [Grid Parameters](Common-Parameters#grid-parame
          "channel" : "7bd448424af369b19f22511b1ece023c",
          "retention" : 0,
          "config_name" : "ffb7136480e16dac47c8e71bd7686537",
-         "creator" : "xxxxxx",
+         "creator" : "tvheadend",
          "uuid" : "458251fe1963a9967e5b83e8f2a680e6",
          "weekdays" : [
             2,
             4
          ],
          "pri" : 6,
-         "owner" : "xxxxxx",
+         "owner" : "tvheadend",
          "stop" : "19:30",
          "start" : "19:00",
          "removal" : 0
