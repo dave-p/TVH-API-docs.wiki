@@ -355,8 +355,10 @@ These functions provide the same capability as the Re-record button in Digital V
 Gracefully stops a running recording.
 - `uuid` The `uuid` value from the timer's entry in `dvr/entry/grid`.
 ## dvr/entry/cancel
-Deletes a timer or stops a running recording.
+Deletes a timer or aborts a running recording.
 - `uuid` The `uuid` value from the timer's entry in `dvr/entry/grid`.
+
+If the timer is running, the recording is kept on disk but classified as a 'failed' recording.
 
 **NOTE** To delete a series use `idnode/delete`, passing parameter `uuid` from the entry in `dvr/timerec/grid`. As with the UI, deleting a series deletes all pending timers for that series.
 ## dvr/entry/prevrec/toggle, dvr/entry/prevrec/set, dvr/entry/prevrec/unset
