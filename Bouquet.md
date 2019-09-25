@@ -14,26 +14,24 @@ Lists details of bouquets. For details of the parameters and selection criteria 
 ```
 {
    "entries" : [
-      {
-         "name" : "Canal Digitaal SD",
-         "uuid" : "e7ddb611669a6a612846415946272f89",
-         "lcn_off" : 0,
-         "services" : {},
-         "chtag_ref" : "",
-         "maptoch" : false,
-         "source" : "dvb-fastscan://DVB-S,19.2E,12515000,H,22000000,900",
-         "ext_url_period" : 60,
-         "chtag" : [],
-         "services_count" : 0,
-         "services_seen" : 0,
-         "ssl_peer_verify" : false,
-         "mapopt" : [
-            "encrypted"
-         ],
-         "enabled" : false
-      }, ...
-   ]
-   "total" : 13
+      "uuid": "0d5677d5c370705f3cd3fb53665bc62c",
+      "enabled": false,
+      "maptoch": false,
+      "mapopt": [],
+      "chtag": [],
+      "chtag_ref": "",
+      "name": "Scotland G2: Scotland/BorderSco",
+      "ssl_peer_verify": false,
+      "ext_url_period": 60,
+      "source": "dvb-freesat://dvbs,28.2E,0119,62",
+      "services": {},
+      "services_seen": 63,
+      "services_count": 0,
+      "comment": "11428H in Freesat",
+      "lcn_off": 0
+    }, ...
+  ],
+  "total": 303
 }
 ```
 ## bouquet/list
@@ -49,6 +47,6 @@ Lists names and bouquets. The list excerpted below is coded into tvheadend.
 }
 ```
 ## bouquet/scan
-Scan one or more bouquets to find their channels.
+Scan (using an available tuner) one or more bouquets to find their channels. The channel list is NOT returned, just an empty JSON object.
 
 - `uuid` uuid(s) of bouquet(s) to scan.
