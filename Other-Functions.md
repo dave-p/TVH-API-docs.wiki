@@ -84,12 +84,12 @@ http://192.168.0.1:9981/stream/channelid/271797700?ticket=1378d6c1e96c330dd0c758
 
 $ curl  http://192.168.0.1:9981/playlist/e2/channelname/QUEST
 #NAME QUEST
-#SERVICE 1:0:0:0:0:0:0:0:0:0:http://192.168.1.1:9981/vdradmin2/stream/channelid/344789476&profile=pass:QUEST
+#SERVICE 1:0:0:0:0:0:0:0:0:0:http://192.168.1.1:9981/stream/channelid/344789476&profile=pass:QUEST
 #DESCRIPTION QUEST
 
 $ curl  http://192.168.0.1:9981/playlist/satip/channelname/QUEST
 #EXTINF:-1,QUEST
-http://192.168.1.1:9981/vdradmin2/stream/channelid/344789476?profile=pass
+http://192.168.1.1:9981/stream/channelid/344789476?profile=pass
 
 $ curl  http://192.168.1.0:9981/playlist/recordings
 #EXTM3U
