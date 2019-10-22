@@ -72,3 +72,5 @@ This example carries out the same task as the PHP example above. Your TVHeadend 
 </body>
 </html>
 ```
+### Python
+The TVHeadend source includes a utility to examine and modify the contents of the internal TVH database. See [https://github.com/tvheadend/tvheadend/tree/master/lib/api/python](https://github.com/tvheadend/tvheadend/tree/master/lib/api/python).
