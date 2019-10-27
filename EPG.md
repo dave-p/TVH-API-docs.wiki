@@ -18,7 +18,7 @@ Query the EPG and optionally apply filters.
 - `new` If set to 1 then only events marked as 'new' will be included. Default is 0. The EPG source must identify 'new' events for this filter to work.
 - `cat1, cat2, cat3` XMLTV provides more details of the event category than the OTA EPG, and these parameters can be used to filter by XMLTV category. See [Channel-Category](Channel#channelcategorylist).
 
-EPG sources differ in the information which they provide. Any items which have no data available will be omitted.
+EPG sources differ in the information which they provide, and there are many more information items possible than are included in the example below. Any items which have no data available will be omitted.
 
 ```
 {
