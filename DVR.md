@@ -69,6 +69,8 @@ Lists all of the currently-scheduled recordings. See [Grid Parameters](Common-Pa
 
 The data is derived from the EPG when the timer was scheduled. From version 4.3.1013 the item "disp_extratext" is included to deal with the inconsistent use of "subtitle" and "summary" fields by broadcasters.
 
+The values of `start_real` and `stop_real` take into account the recorder padding and warm-up time currently set.
+
 ```
 {
   "entries": [
@@ -149,6 +151,8 @@ The data is derived from the EPG when the timer was scheduled. From version 4.3.
 ```
 ## dvr/entry/grid_finished
 Lists recordings which have completed and which are still in the TVH logs. See [Grid Parameters](Common-Parameters#grid-parameters) for parameter details, and note the default is to return only the first 50 items.
+
+The values of `start_real` and `stop_real` take into account the recorder padding and warm-up time **currently** set - not the values which were set when the recording was made.
 ```
 {
    "entries" : [
