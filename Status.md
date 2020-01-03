@@ -109,7 +109,7 @@ For signal_scale and snr_scale, a value of 1 indicates that the corresponding si
 The "pids" data is only present in TVH versions 4.3.1420 and later.
 ## status/inputclrstats
 Resets the input counters to zero.
-- `uuid` The uuid of the input device from `status/inputs`. More than one uuid can be specified - syntax?
+- `uuid` The uuid of the input device from [status/inputs](Status#inputs). More than one uuid can be specified - syntax?
 ## connections/cancel
 Disconnects one or more clients.
 - `id` ids of the connections, obtained from status/connections. If set to 'all' then all connections are cancelled (new in 4.3.1680).
