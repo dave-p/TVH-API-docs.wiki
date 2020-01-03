@@ -6,7 +6,7 @@ The content of each idnode depends on what it represents; this is indicated by t
 ## idnode/load
 Read the value of one or more idnode records. One of these parameters must be specified:
 - ```uuid``` The uuid (or JSON-structured list of uuids) to read.
-- ```class``` The class of records to read, ie one of the classes returned by [classes](raw#classes).
+- ```class``` The class of records to read, ie one of the classes returned by [raw/classes](raw#classes).
 
 The data to be returned may be qualified by setting one of these parameters to an integer greater than zero:
 - ```meta``` Include meta-data (default values and descriptions of the data items).
@@ -22,7 +22,7 @@ Read information held in a tree structure (eg for tuner devices).
 - ```root``` The uuid of the head of the tree structure. Required if `uuid` = 'root'.
 ## idnode/class
 List information about a specified class; mostly metadata used to configure the TVHeadend UI.
-- ```name``` The name of the class, ie one of the values returned by [classes](raw#classes).
+- ```name``` The name of the class, ie one of the values returned by [raw/classes](raw#classes).
 ## idnode/delete
 Delete one or more records.
 - ```uuid``` The uuid (or a JSON-formatted list) of the record(s) to be deleted.
