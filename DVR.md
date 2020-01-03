@@ -350,28 +350,28 @@ It is also possible using this function to add a file created elsewhere into the
 It is important that the start and stop times are in the past, otherwise TVH will try to create a timer to record the event. *(Thanks to "ullix tv" for this information.)* Also note that the ability to add a pre-recorded file is unintended behaviour - see [Caution](Home#caution).
 ## dvr/entry/create_by_event
 Creates a new one-off timer. Input parameters are:
-- `config_uuid` this is the `uuid` parameter from the output of `dvr/config/grid`
-- `event_id` this is the `eventId` parameter for the event, taken from `epg/events/grid`
+- `config_uuid` this is the `uuid` parameter from the output of [dvr/config/grid](Dvr#dvrconfiggrid}
+- `event_id` this is the `eventId` parameter for the event, taken from [epg/events/grid](Epg#epgeventsgrid)
 ## dvr/entry/rerecord/toggle, dvr/entry/rerecord/deny, dvr/entry/rerecord/allow
 These functions provide the same capability as the Re-record button in Digital Video Recorder -> Finished Recordings. "Allow" sets the recording to be re-done, "deny" cancels a scheduled rerecording, "toggle" reverses the rerecord state. 
 - `uuid` the `uuid` of the finished or failed recording, or a JSON object containing an array of uuids.
 ## dvr/entry/stop
 Gracefully stops a running recording.
-- `uuid` The `uuid` value from the timer's entry in `dvr/entry/grid`.
+- `uuid` The `uuid` value from the timer's entry in [dvr/entry/grid](Dvr#dvrentrygrid).
 ## dvr/entry/cancel
 Deletes a timer or aborts a running recording.
-- `uuid` The `uuid` value from the timer's entry in `dvr/entry/grid`.
+- `uuid` The `uuid` value from the timer's entry in [dvr/entry/grid](Dvr#dvrentrygrid).
 
 If the timer is running, the recording is kept on disk but classified as a 'failed' recording.
 
-**NOTE** To delete a series use `idnode/delete`, passing parameter `uuid` from the entry in `dvr/timerec/grid`. As with the UI, deleting a series deletes all pending timers for that series.
+**NOTE** To delete a series use [idnode/delete](Idnode#idnonedelete), passing parameter `uuid` from the entry in [dvr/timerec/grid](Dvr#dvrtimerecgrid). As with the UI, deleting a series deletes all pending timers for that series.
 ## dvr/entry/prevrec/toggle, dvr/entry/prevrec/set, dvr/entry/prevrec/unset
 These three functions affect the "previously recorded" status of a timer. If set, either directly or via a call to the toggle function, the timer is marked as completed and the file flagged as deleted. If unset, a new timer is created.
 
 These functions provide the same capability as the Previously Recorded button in Digital Video Recorder -> Upcoming/Current Recordings. It can be used to 'hide' re-runs to prevent them being re-recorded.
 ## dvr/entry/remove
 Removes a completed recording from storage.
-- `uuid` The recording's `uuid` value from `dvr/entry/grid_finished`.
+- `uuid` The recording's `uuid` value from [dvr/entry/grid_finished](Dvr#dvrentrygrid_finished).
 ## dvr/entry/filemoved
 Informs TVH that a recording has been relocated (by external means) within the filesystem.
 - `src` The original full path to the file
@@ -432,15 +432,15 @@ Lists autorecs (series timers). See [Grid Parameters](Common-Parameters#grid-par
 }
 ```
 ## dvr/autorec/create
-Create a new series timer by specifying search parameters. To create a timer using CRIDs use `dvr/autorec/create_by_series`.
+Create a new series timer by specifying search parameters. To create a timer using CRIDs use [dvr/autorec/create_by_series](Dvr#dvrautoreccreate_by_series).
 - `conf` A JSON object specifying the selection parameters for the timer.
-- `config_uuid` The `uuid` parameter from the output of `dvr/config/grid`. Parameter `config_name` may be passed instead.
+- `config_uuid` The `uuid` parameter from the output of [dvr/config/grid](Dvr#dvrconfiggrid). Parameter `config_name` may be passed instead.
 ## dvr/autorec/create_by_series
 Creates a new series timer using CRIDs. Input parameters are:
-- `config_uuid` The `uuid` parameter from the output of `dvr/config/grid`
-- `event_id` The `eventId` parameter for one event in the series, taken from `epg/events/grid`
+- `config_uuid` The `uuid` parameter from the output of [dvr/config/grid](Dvr#dvrconfiggrid)
+- `event_id` The `eventId` parameter for one event in the series, taken from [epg/events/grid](EPG#epgeventsgrid)
 
-**NOTE** To delete a series use `idnode/delete`, passing parameter `uuid` from the entry in `dvr/timerec/grid`. As with the UI, deleting a series deletes all pending timers for that series.
+**NOTE** To delete a series use [idnode/delete](Idnode#idnonedelete), passing parameter `uuid` from the entry in [dvr/timerec/grid](DVR#dvrtimerecgrid). As with the UI, deleting a series deletes all pending timers for that series.
 ## dvr/timerec/class
 Lists the text strings, options and defaults used when creating or editing a time-based recording.
 ## dvr/timerec/grid
