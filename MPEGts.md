@@ -3,7 +3,7 @@ Functions relating to DVB networks, multiplexes and services. Further service fu
 Lists the network(s) associated with a given input device.
 - `uuid` The uuid of the specific hardware device.
 
-To find the input device uuid, use `hardware/tree?uuid=root`, then take the `id` value from the output and use it as the value of `uuid` in another call to `hardware/tree`. From the output of this function select the `id` corresponding to the specific front-end device required.
+To find the input device uuid, use `hardware/tree?uuid=root`, then take the `id` value from the output and use it as the value of `uuid` in another call to [hardware/tree](Input/hardwaretree). From the output of this function select the `id` corresponding to the specific front-end device required.
 ```
 {
    "entries" : [
@@ -48,11 +48,11 @@ Lists the text strings, options and defaults used when configuring the DVB capab
 Lists the text strings, options and defaults used when configuring the DVB capability within TVH (ie Configuration -> DVB Inputs -> Network -> Add).
 ## mpegts/network/create
 Create a new network.
-- `class` Required. The class name matching the `class` item obtained from a call to `mpegts/network/builders`.
+- `class` Required. The class name matching the `class` item obtained from a call to [mpegts/network/builders](Mpegts#networkbuilders).
 - `conf` Required. A JSON object containing the settings for this network.
 ## mpegts/network/mux_class
 Lists the text strings, options and defaults used when editing a multiplex using Configuration -> DVB Inputs -> Muxes -> Edit.
-- `uuid` The value of `network_uuid` from a call to `mpegts/mux/grid`.
+- `uuid` The value of `network_uuid` from a call to [mpegts/mux/grid](Mpegts#muxgrid).
 ## mpegts/network/mux_create
 Create a mux for an existing network.
 - `uuid` The uuid of the network containing this mux.
@@ -169,7 +169,7 @@ List the entries as found under Configuration -> DVB Inputs -> Mux Schedulers. T
 }
 ```
 ## mpegts/mux_sched/create
-**Untested.** Create a mux schedule, presumably from a structure similar to that from mpegts/mux_sched/grid.
+**Untested.** Create a mux schedule, presumably from a structure similar to that from [mpegts/mux_sched/grid](Mpegts#mux_schedgrid).
 ## dvb/orbitalpos/list
 Lists orbital positions and the satellites occupying them. The list is distributed with tvheadend; satellite reception is not necessary to use this API.
 ```
