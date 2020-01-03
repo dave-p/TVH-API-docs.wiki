@@ -9,7 +9,7 @@ Query the EPG and optionally apply filters.
 - `channelTag` The (single) channel tag to show events from, specified either by name or uuid. Must be an exact match to the data from `channeltag/list`, otherwise all tags are returned.
 - `durationMin` Shortest event to be listed (seconds).
 - `durationMax` Longest event to be listed (seconds).
-- `contentType` Integer representing the genre to be listed - see `epg/content_type/list`.
+- `contentType` Integer representing the genre to be listed - see [epg/content_type/list](EPG#epg/content_type/list).
 - `filter` A JSON object describing the filter(s) to be applied. See [Grid Filters](Common-Parameters#grid-filters) for the syntax.
 - `sort` The key to be sorted by. Default is to sort by 'start'.
 - `dir` If `sort` is specified, setting 'dir' to 'desc' reverses the sort order  
@@ -51,7 +51,7 @@ EPG sources differ in the information which they provide, and there are many mor
 
 ## epg/events/alternative
 Lists alternative broadcasts of the same event.
-- `eventId` Identifier of the event, eg taken from `epg/events/grid`.
+- `eventId` Identifier of the event, eg taken from [epg/events/grid](EPG#epg/events/grid).
 - `lang` 3-letter ISO639 language code. If not supplied, the language configured for the user is entered; otherwise the system default.
 
 The function looks for broadcasts having the same eventId, rather than using event CRIDs. It does not work on UK DVB-T.
@@ -59,7 +59,7 @@ The function looks for broadcasts having the same eventId, rather than using eve
 This function does not work on TVH versions older than 4.2.4-5 or 4.3-589.
 ## epg/events/related
 Lists broadcasts related to the given event.
-- `eventId` Identifier of the event, eg taken from `epg/events/grid`.
+- `eventId` Identifier of the event, eg taken from [epg/events/grid](EPG#epg/events/grid).
 - `lang` 3-letter ISO639 language code. If not supplied, the language configured for the user is entered; otherwise the system default.
 
 The function looks for events having the same series link ID as the given event, ie part of the same series of broadcasts. It therefore relies on the EPG provider filling in these details.
@@ -108,7 +108,7 @@ A 'Brand' is a commonly-available show, eg "Eastenders". What constitutes a 'Bra
 
 **This function was removed in version 4.3.1059.**
 ## epg/content_type/list
-Lists the Content Type IDs extracted from ETSI EN 300 468 together with their descriptions. The Content Type ID appears in the output of `epg/grid` as "Genre". IDs described as 'Reserved' or 'User Defined' in the specification are given the description of the previous ID instead.
+Lists the Content Type IDs extracted from ETSI EN 300 468 together with their descriptions. The Content Type ID appears in the output of [epg/events/grid](EPG#epg/events/grid) as "Genre". IDs described as 'Reserved' or 'User Defined' in the specification are given the description of the previous ID instead.
 - `full` If set to 0 (the default) only the broad categories defined by `content_nibble_level_1` in the specification are listed. If set to 1 all categories are listed.
 
 ```
