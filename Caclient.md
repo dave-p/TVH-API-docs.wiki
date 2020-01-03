@@ -6,7 +6,7 @@ Lists the text strings, options and defaults used when configuring Conditional A
 ## caclient/create
 Create a new CA instance.
 
-- `class` Name of the class to create, ie one of the classes listed by `caclient/builders`.
+- `class` Name of the class to create, ie one of the classes listed by [caclient/builders](Caclientbuilders).
 
 - `conf` A JSON object describing the new device.
 ## caclient/list
