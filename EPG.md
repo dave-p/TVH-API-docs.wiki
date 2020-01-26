@@ -49,6 +49,12 @@ EPG sources differ in the information which they provide, and there are many mor
 }
 ```
 
+If the event is scheduled to be recorded, these extra items will appear:
+```
+      "dvrUuid": "f01433995f76d60f3b32d38fb18f541a",
+      "dvrState": "scheduled",
+```
+
 ## epg/events/alternative
 Lists alternative broadcasts of the same event.
 - `eventId` Identifier of the event, eg taken from [epg/events/grid](EPG#epgeventsgrid).
