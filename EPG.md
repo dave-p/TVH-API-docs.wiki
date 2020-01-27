@@ -54,6 +54,7 @@ If the event is scheduled to be recorded, these extra items will appear:
       "dvrUuid": "f01433995f76d60f3b32d38fb18f541a",
       "dvrState": "scheduled",
 ```
+Other possible values for `dvrState` are "recording", "completed", "completedError", "completedWarning" and "completedRerecord". The 'completed' values can only be present if the recording stopped before the scheduled stop time.
 
 ## epg/events/alternative
 Lists alternative broadcasts of the same event.
