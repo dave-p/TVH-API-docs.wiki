@@ -474,3 +474,5 @@ Lists time-based recordings. See [Grid Parameters](Common-Parameters#grid-parame
 ## dvr/timerec/create
 Create a new time-based timer.
 - `conf` A JSON object specifying the selection parameters for the timer.
+
+A JSON object is returned containing the UUID of the timerec.
