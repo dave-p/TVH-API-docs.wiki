@@ -53,7 +53,7 @@ Lists the configuration sets available for the TVH server together with their op
 ```
 ## dvr/config/create
 Creates a new configuration set. Parameters passed are:
-- `name` configuration name
+- `name` configuration name. Must be supplied and cannot be blank
 - `conf` parameter set, passed as a JSON object
 ## dvr/entry/class
 Lists the text strings, options and defaults used when editing an upcoming recording.
