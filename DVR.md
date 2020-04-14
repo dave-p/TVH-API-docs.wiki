@@ -155,53 +155,54 @@ Lists recordings which have completed and which are still in the TVH logs. See [
 The values of `start_real` and `stop_real` take into account the recorder padding and warm-up time **currently** set - not the values which were set when the recording was made.
 ```
 {
-   "entries" : [
+  "entries": [
     {
-      "uuid": "9a9f20923efc2405c36c60d06b00a2d1",
+      "uuid": "07ac8ed6d7d8744a4217c7b7005d5d7a",
       "enabled": true,
-      "create": 1560474751,
+      "create": 1581300276,
       "watched": 0,
-      "start": 1561147200,
+      "start": 1581937200,
       "start_extra": 0,
-      "start_real": 1561147080,
-      "stop": 1561150800,
+      "start_real": 1581937110,
+      "stop": 1581940800,
       "stop_extra": 0,
-      "stop_real": 1561151100,
-      "duration": 3960,
-      "channel": "27a6fa8e912fca2078044427ef3ecd3a",
-      "channelname": "BBC FOUR HD",
+      "stop_real": 1581940800,
+      "duration": 3600,
+      "channel": "16460c1b17ee679e0fc3cdb851edd294",
+      "channel_icon": "imagecache/223",
+      "channelname": "YESTERDAY",
       "image": "",
       "fanart_image": "",
       "title": {
-        "eng": "I Can Go For That: The Smooth..."
+        "eng": "Abandoned Engineering"
       },
-      "disp_title": "I Can Go For That: The Smooth...",
+      "disp_title": "Abandoned Engineering",
       "disp_subtitle": "",
       "disp_summary": "",
       "description": {
-        "eng": "...World of Yacht Rock. 2/2. Katie Puckrik explores how Yacht Rock adapted to the changing musical times in the 1980s. [S] [HD]"                                
+        "eng": "Pyramiden Norway: A town with a supernatural atmosphere, a collection of imposing buildings in southern Australia, and the remains of curious-looking basins emerging from the waves. [AD,S]"                                                              
       },
-      "disp_description": "...World of Yacht Rock. 2/2. Katie Puckrik explores how Yacht Rock adapted to the changing musical times in the 1980s. [S] [HD]",
-      "disp_extratext": "...World of Yacht Rock. 2/2. Katie Puckrik explores how Yacht Rock adapted to the changing musical times in the 1980s. [S] [HD]",
+      "disp_description": "Pyramiden Norway: A town with a supernatural atmosphere, a collection of imposing buildings in southern Australia, and the remains of curious-looking basins emerging from the waves. [AD,S]",
+      "disp_extratext": "Pyramiden Norway: A town with a supernatural atmosphere, a collection of imposing buildings in southern Australia, and the remains of curious-looking basins emerging from the waves. [AD,S]",
       "pri": 6,
       "retention": 0,
       "removal": 0,
       "playposition": 0,
       "playcount": 0,
-      "config_name": "4e3a1e13acd2d5a9c129e7b00f6c986e",
-      "owner": "tvheadend",
-      "creator": "tvheadend",
-      "filename": "/video/tvheadend/I Can Go For That: The Smooth...-1.ts",
+      "config_name": "1ccca1a328ecdcab3f88640dda5b6209",
+      "owner": "linvdr",
+      "creator": "linvdr",
+      "filename": "/video/tvheadend/Abandoned Engineering-4.ts",
       "errorcode": 0,
       "errors": 0,
-      "data_errors": 55,
+      "data_errors": 0,
       "dvb_eid": 0,
       "noresched": true,
       "norerecord": false,
       "fileremoved": 0,
-      "uri": "crid://fp.bbc.co.uk/m/3VQU",
-      "autorec": "32b3e616b0f713c50ed40dba24b57c6c",
-      "autorec_caption": "I Can Go For That: The Smooth... (I Can Go For That: The Smooth... - Created from EPG query)",
+      "uri": "crid://onid-2/QQK596",
+      "autorec": "",
+      "autorec_caption": "",
       "timerec": "",
       "timerec_caption": "",
       "parent": "",
@@ -210,19 +211,18 @@ The values of `start_real` and `stop_real` take into account the recorder paddin
       "copyright_year": 0,
       "broadcast": 0,
       "episode_disp": "",
-      "url": "dvrfile/9a9f20923efc2405c36c60d06b00a2d1",
-      "filesize": 2170709288,
+      "url": "dvrfile/07ac8ed6d7d8744a4217c7b7005d5d7a",
+      "filesize": 997310108,
       "status": "Completed OK",
       "sched_status": "completed",
       "duplicate": 0,
       "first_aired": 0,
-      "comment": "Auto recording: I Can Go For That: The Smooth... - Created from EPG query",
+      "comment": "Auto recording: New: Abandoned Engineering - Created from EPG query",
       "category": [],
       "credits": {},
       "keyword": [],
       "genre": []
-    }
-  ],
+    }, ...
   "total": 101
 }
 ```
