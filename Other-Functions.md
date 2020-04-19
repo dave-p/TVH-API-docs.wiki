@@ -159,7 +159,7 @@ ITV3 (54665543)
 ...
 ```
 ## status.xml
-Outputs the current status of the server, including CPU load average, recordings in progress (or minutes to the next recording) and the number os active subscriptions. Needs 'Web interface' or 'Recorder' privilege.
+Outputs the current status of the server, including CPU load average, recordings in progress (or minutes to the next recording) and the number of active subscriptions. Needs 'Web interface' or 'Recorder' privilege.
 ```
 <?xml version="1.0"?>
  <currentload>
