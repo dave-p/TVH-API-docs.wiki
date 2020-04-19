@@ -158,6 +158,20 @@ ITV3 (54665543)
   icon = <none set>
 ...
 ```
+## status.xml
+Outputs the current status of the server, including CPU load average, recordings in progress (or minutes to the next recording) and the number os active subscriptions. Needs 'Web interface' or 'Recorder' privilege.
+```
+<?xml version="1.0"?>
+ <currentload>
+  <systemload>0.000000,0.000000,0.000000</systemload>
+  <recordings>
+   <recording>
+    <next>465</next>
+   </recording>
+  </recordings>
+  <subscriptions>0</subscriptions>
+ </currentload>
+```
 ## stream
 Starts the streaming of live data. The available forms are:
 ```
