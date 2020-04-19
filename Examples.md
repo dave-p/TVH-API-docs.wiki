@@ -1,3 +1,5 @@
+These examples (and any other use of the API which passes username and password in the URL) will only work if TVheadend is configured to use 'basic' or 'basic and digest' authentication.
+
 ### curl
 Parameters passed to TVH using the GET method must be URI-encoded:
 
