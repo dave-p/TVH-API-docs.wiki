@@ -1,5 +1,6 @@
+ADMIN privilege is required for all of these functions except config/capabilities.
 ## config/capabilities
-Returns a list of some compile-time options which were used to build the software.
+Returns a list of some compile-time options which were used to build the software. Requires either 'Web Interface' or 'HTSP Interface' privilege.
 ```
 [
    "caclient",
