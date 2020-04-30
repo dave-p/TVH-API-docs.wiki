@@ -1,4 +1,4 @@
-API calls related to Conditional Access.
+API calls related to Conditional Access. ADMIN privilege is necessary for all of these functions.
 ## caclient/builders
 Lists the text strings, options and defaults used when configuring Conditional Access devices within TVH (ie Configuration -> CAs -> Add).
 ## caclient/class
