@@ -5,7 +5,7 @@ A TVH user can only see via the API those channels which have been enabled and t
 ## channel/class
 Lists the text strings, options and defaults used when configuring channels within TVH (ie Configuration -> Channel/EPG -> Channel -> Add).
 ## channel/create
-Creates a new channel.
+Creates a new channel. Requires ADMIN privilege.
 
 - `conf` A JSON object containing details of the new channel.
 ## channel/grid
@@ -57,13 +57,13 @@ These parameters were added at version 4.3-905:
 ```
 
 ## channel/rename
-Renames a channel. Only available from version 4.3.652.
+Renames a channel. Only available from version 4.3.652. Requires ADMIN privilege.
 - `from` The current name of the channel.
 - `to` The new name of the channel.
 ## channeltag/class
 Lists the text strings, options and defaults used when configuring channels within TVH (ie Configuration -> Channel/EPG -> Channel Tags -> Add).
 ## channeltag/create
-Creates a new channel tag.
+Creates a new channel tag. Requires ADMIN privilege.
 
 - `conf` A JSON object containing details of the new channel tag.
 ## channeltag/grid
