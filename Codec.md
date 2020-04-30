@@ -1,3 +1,4 @@
+ADMIN privilege is required for all of these functions except codec_profile/list.
 ## codec/list
 Lists available codecs and their properties. This is a very verbose list.
 ## codec_profile/class
