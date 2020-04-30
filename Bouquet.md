@@ -1,3 +1,4 @@
+ADMIN privilege is required for all of these functions.
 ## bouquet/class
 Lists the text strings, options and defaults used when configuring bouquets within TVH (ie Configuration -> Channel/EPG -> Bouquets).
 ## bouquet/create
