@@ -1,9 +1,9 @@
-This section includes functions to manipulate recorder objects; timers, autorecs and recordings.
+This section includes functions to manipulate recorder objects; timers, autorecs and recordings. Unless noted otherwise, 'Video Recorder' privilege is required for these functions.
 
 ## dvr/config/class
-Lists the text strings, options and defaults used when configuring the DVR capability within TVH (ie Configuration -> Recording). 
+Lists the text strings, options and defaults used when configuring the DVR capability within TVH (ie Configuration -> Recording). Requires either 'Video Recorder' or ADMIN privilege.
 ## dvr/config/grid
-Lists the configuration sets available for the TVH server together with their options. Configurations are identified by their `name` parameter; the default config has the name blank.
+Lists the configuration sets available for the TVH server together with their options. Configurations are identified by their `name` parameter; the default config has the name blank. Requires either 'Video Recorder' or ADMIN privilege.
 ```
 {
    "total" : 1,
@@ -52,7 +52,7 @@ Lists the configuration sets available for the TVH server together with their op
 }
 ```
 ## dvr/config/create
-Creates a new configuration set. Parameters passed are:
+Creates a new configuration set. Requires ADMIN privilege.
 - `name` configuration name. Must be supplied and cannot be blank
 - `conf` parameter set, passed as a JSON object
 ## dvr/entry/class
@@ -373,7 +373,7 @@ These functions provide the same capability as the Previously Recorded button in
 Removes a completed recording from storage.
 - `uuid` The recording's `uuid` value from [dvr/entry/grid_finished](Dvr#dvrentrygrid_finished).
 ## dvr/entry/filemoved
-Informs TVH that a recording has been relocated (by external means) within the filesystem.
+Informs TVH that a recording has been relocated (by external means) within the filesystem. Requires ADMIN privilege.
 - `src` The original full path to the file
 - `dst` The new full path to the file
 ## dvr/entry/move/finished
