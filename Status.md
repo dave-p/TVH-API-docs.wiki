@@ -1,4 +1,4 @@
-Lists statistics of input sources and connections.
+Lists statistics of input sources and connections. ADMIN privilege is required for all these functions.
 ## status/connections
 Lists currently-connected client devices.
 ```
