@@ -1,3 +1,4 @@
+Although no special privilege is needed to use these functions, access control is applied at the inode database level.
 ## classes
 Returns a list of all data classes together with readable titles.
 ```
