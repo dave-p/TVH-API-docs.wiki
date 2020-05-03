@@ -1,4 +1,4 @@
-Functions relating to DVB networks, multiplexes and services. Further service functions can be found in the [Service](service) section.
+Functions relating to DVB networks, multiplexes and services. Further service functions can be found in the [Service](service) section. ADMIN privilege is required for all these functions.
 ## mpegts/input/network_list
 Lists the network(s) associated with a given input device.
 - `uuid` The uuid of the specific hardware device.
