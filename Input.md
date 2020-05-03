@@ -1,4 +1,4 @@
-List details of input devices.
+List details of input devices. ADMIN privilege is required for these functions.
 ## hardware/tree
 Lists the parameters, options and settings for input devices.
 - `uuid` (Required). If set to 'root', the top-level details of the input device(s) are shown. If the uuid of a device (obtained from the top-level details) is submitted, full information is shown similar to Configuration -> DVB Inputs -> TV Adaptors.
