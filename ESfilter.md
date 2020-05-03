@@ -6,5 +6,5 @@ Lists the descriptions, options and defaults for configuring the chosen type of 
 ## esfilter/XXX/grid
 Returns the parameters of the defined filters of the chosen type. The usual selection options are available, see [Grid Parameters](Common-parameters#grid-parameters)
 ## esfilter/XXX/create
-Creates a new filter of the chosen type.
+Creates a new filter of the chosen type. ADMIN privilege is required.
 - `conf` A JSON object describing the filter.
