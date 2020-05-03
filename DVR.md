@@ -1,9 +1,9 @@
-This section includes functions to manipulate recorder objects; timers, autorecs and recordings. Unless noted otherwise, 'Video Recorder' privilege is required for these functions.
+This section includes functions to manipulate recorder objects; timers, autorecs and recordings. Unless noted otherwise, RECORDER privilege is required for these functions - the 'Basic' tick-box in the 'Video Recorder' drop-down on the Access Entry screen.
 
 ## dvr/config/class
-Lists the text strings, options and defaults used when configuring the DVR capability within TVH (ie Configuration -> Recording). Requires either 'Video Recorder' or ADMIN privilege.
+Lists the text strings, options and defaults used when configuring the DVR capability within TVH (ie Configuration -> Recording). Requires either RECORDER or ADMIN privilege.
 ## dvr/config/grid
-Lists the configuration sets available for the TVH server together with their options. Configurations are identified by their `name` parameter; the default config has the name blank. Requires either 'Video Recorder' or ADMIN privilege.
+Lists the configuration sets available for the TVH server together with their options. Configurations are identified by their `name` parameter; the default config has the name blank. Requires either RECORDER or ADMIN privilege.
 ```
 {
    "total" : 1,
