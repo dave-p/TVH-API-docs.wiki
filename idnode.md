@@ -3,6 +3,8 @@ _These function provide direct access to the internal data structures of TVHeade
 Information is held within TVHeadend in a key-value database. The key for each record is a random 128-bit value called a uuid. The value is a data structure which can be represented in JSON format. The record is called an idnode.
 
 The content of each idnode depends on what it represents; this is indicated by the value of the `class` parameter.
+
+Although no special privilege is required to call these functions, access control is applied to the data items being referenced.
 ## idnode/load
 Read the value of one or more idnode records. One of these parameters must be specified:
 - ```uuid``` The uuid (or JSON-structured list of uuids) to read.
