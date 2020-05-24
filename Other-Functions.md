@@ -172,6 +172,31 @@ Outputs the current status of the server, including CPU load average, recordings
   <subscriptions>0</subscriptions>
  </currentload>
 ```
+```
+<?xml version="1.0"?>
+<currentload>
+ <systemload>0.390000,0.090000,0.030000</systemload>
+ <recordings>
+  <recording>
+   <start>
+    <date>2020/05/24</date>
+    <time>09:00</time>
+    <unixtime>1590307200</unixtime>
+    <extra_start>60</extra_start>
+   </start>
+   <stop>
+    <date>2020/05/24</date>
+    <time>13:00</time>
+    <unixtime>1590321600</unixtime>
+    <extra_stop>300</extra_stop>
+   </stop>
+   <title>Soft Rock Classics! 1980-1989</title>
+   <status>Recording</status>
+  </recording>
+ </recordings>
+ <subscriptions>1</subscriptions>
+</currentload>
+```
 ## stream
 Starts the streaming of live data. The available forms are:
 ```
