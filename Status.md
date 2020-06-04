@@ -104,7 +104,7 @@ The meaning of the statistics is below. Not all input sources provide all of the
 | unc | Uncorrected Blocks |
 | weight | Weight |
 
-For signal_scale and snr_scale, a value of 1 indicates that the corresponding signal or SNR reading is relative; 65535 = 100%. A value of 2 indicates the reading is absolute; 1000 = 1dB.
+For signal_scale and snr_scale, a value of 1 indicates that the corresponding signal or SNR reading is relative; 65535 = 100%. A value of 2 indicates the reading is absolute; 1000 = 1dB. A value of 0 indicates that the reading is not available or not valid.
 
 The "pids" data is only present in TVH versions 4.3.1420 and later.
 ## status/inputclrstats
