@@ -1,6 +1,6 @@
 ## Grid parameters
 API calls which end in `/grid`, with the exception of [epg/events/grid](Epg#epgeventsgrid), have a common set of parameters:
-- `start` First entry to include. Default is the first.
+- `start` First entry to include. Default is the first (0).
 - `limit` Number of entries to include. **Default is 50** - use a large number to get all.
 - `filter` A JSON object describing the filter(s) to be applied. See Grid Filters below for syntax.
 - `sort` Name of the field to sort the records by. A case-sensitive sort is used.
