@@ -6,13 +6,16 @@ The content of each idnode depends on what it represents; this is indicated by t
 
 Although no special privilege is required to call these functions, access control is applied to the data items being referenced.
 ## idnode/load
-Read the value of one or more idnode records. One of these parameters must be specified:
+Read the value of one or more idnode records. One (and only one) of these parameters must be specified:
 - ```uuid``` The uuid (or JSON-structured list of uuids) to read.
 - ```class``` The class of records to read, ie one of the classes returned by [raw/classes](raw#classes).
 
-The data to be returned may be qualified by setting one of these parameters to an integer greater than zero:
+If ```uuid``` is given, the data to be returned may be qualified by setting one of these parameters to an integer greater than zero:
 - ```meta``` Include meta-data (default values and descriptions of the data items).
 - ```grid``` Return a brief summary of the records.
+
+If ```class``` is given, setting the parameter ```enum``` to an integer value greater than zero returns only a set of key-value pairs.
+In both cases the ```list``` parameter can be used to select which items in the params array are to be output, based on the value of the 'id' field. Multiple entries can be selected, separated by commas, colons or semicolons. A '-' in front of an entry deselects that item (and implicitly selects all others).
 ## idnode/save
 Update an existing idnode.
 - ```node``` The JSON object (or array of objects) containing the update.
