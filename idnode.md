@@ -15,7 +15,8 @@ If ```uuid``` is given, the data to be returned may be qualified by setting one 
 - ```grid``` Return a brief summary of the records.
 
 If ```class``` is given, setting the parameter ```enum``` to an integer value greater than zero returns only a set of key-value pairs.
-In both cases the ```list``` parameter can be used to select which items in the params array are to be output, based on the value of the 'id' field. Multiple entries can be selected, separated by commas, colons or semicolons. A '-' in front of an entry deselects that item (and implicitly selects all others).
+
+In both cases the ```list``` parameter can be used to select which items are to be output, based on the value of the 'id' field. Multiple entries can be selected, separated by commas, colons or semicolons. A '-' in front of an entry deselects that item (and implicitly selects all others).
 ## idnode/save
 Update an existing idnode.
 - ```node``` The JSON object (or array of objects) containing the update.
