@@ -52,7 +52,7 @@ This simple example lists some details about upcoming timers, sorted in date ord
 For an example of what can be done with the API in PHP see https://github.com/dave-p/TVHadmin.
 
 ### Javascript
-It is a 'feature' of Javascript that a script can only access remote content from the same server as the script was loaded from. Hence to call the TVHeadend API from Javascript, the script must be hosted on the TVHeadend server. To do this, place your script in `/usr/share/tvheadend/src/webui/static`; it can then be accessed from URL `http://user:pass@your.server:9981/static/`. _Note that this is unintended behaviour and may change in the future._
+It is a 'feature' of Javascript that a script can only access remote content from the same source (IP and port number) as the script was loaded from. Hence to call the TVHeadend API from Javascript, the script must be hosted on TVHeadend's built-in web server. To do this, place your script in `/usr/share/tvheadend/src/webui/static`; it can then be accessed from URL `http://user:pass@your.server:9981/static/`. _Note that this is unintended behaviour and may change in the future._
 
 This example carries out the same task as the PHP example above. Your TVHeadend user and password are required in the req.open line.
 ```
