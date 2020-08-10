@@ -22,5 +22,7 @@ Returns a list of all data classes together with readable titles.
 
 Returns data about the selected object(s). The information is the same as returned by the corresponding `grid` function (where available) but without the selection and filtering options provided by that function.
 ## raw/import
-- `node`
-- `uuid`
+- `node` A JSON object or array of objects.
+
+Objects being imported must have a uuid and must already exist in the database.
+
