@@ -23,7 +23,7 @@ Update an existing idnode.
 
 Each update must contain the `uuid` item. Other items supplied replace those in the idnode; they are not merged.
 
-Fields within an idnode may be read-only; for this reason it may not be possible to take the data from [idnode/load](idnode#idnodeload) and use it as input to [idnode/save](idnode#idnodesave).
+Fields within an idnode may be read-only; for this reason it may not be possible to take the data from [idnode/load](idnode#idnodeload) and use it as input to [idnode/save](idnode#idnodesave) *(thanks to Poul Kalff for this information)*.
 ## idnode/tree
 Read information held in a tree structure (eg for tuner devices).
 - ```uuid``` The uuid of the starting point in the tree structure, or the special value 'root'.
