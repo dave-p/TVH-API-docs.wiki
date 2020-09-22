@@ -76,7 +76,7 @@ This example carries out the same task as the PHP example above. Your TVHeadend 
         data.entries.forEach(function(entry) {
           var start = new Date(entry.start * 1000);
           var stop = new Date(entry.stop * 1000);
-          row = table.insertRow();
+          var row = table.insertRow();
           html = "<td>" + start.toLocaleDateString() +
                  "</td><td>" + start.toLocaleTimeString() +
                  "</td><td>" + stop.toLocaleTimeString() +
