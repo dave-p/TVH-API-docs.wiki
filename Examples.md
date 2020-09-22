@@ -72,16 +72,17 @@ This example carries out the same task as the PHP example above. Your TVHeadend 
     req.onreadystatechange=function() {
       if (req.readyState==4 && req.status==200) {
         var data = req.response;
-        var html = "<tr><th>Date</th><th>Start</th><th>End</th><th>Title</th></tr>";
+        const table = document.getElementById("result");
         data.entries.forEach(function(entry) {
           var start = new Date(entry.start * 1000);
           var stop = new Date(entry.stop * 1000);
-          html += "<tr><td>" + start.toLocaleDateString() +
-                  "</td><td>" + start.toLocaleTimeString() +
-                  "</td><td>" + stop.toLocaleTimeString() +
-                  "</td><td>" + entry.disp_title + "</td></tr>";
+          row = table.insertRow();
+          html = "<td>" + start.toLocaleDateString() +
+                 "</td><td>" + start.toLocaleTimeString() +
+                 "</td><td>" + stop.toLocaleTimeString() +
+                 "</td><td>" + entry.disp_title + "</td>";
+          row.innerHTML = html;
         });
-        document.getElementById("result").innerHTML = html;
       }
     };
     req.open('GET', url, true, "user", "pass");
@@ -90,7 +91,17 @@ This example carries out the same task as the PHP example above. Your TVHeadend 
   </script>
 </head>
 <body>
-  <table id="result"></table>
+  <table>
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>Start</th>
+        <th>End</th>
+        <th>Title</th>
+      </tr>
+    </thead>
+    <tbody id="result"></tbody>
+  </table>
 </body>
 </html>
 ```
