@@ -10,7 +10,7 @@ Query the EPG and optionally apply filters.
 - `durationMin` Shortest event to be listed (seconds).
 - `durationMax` Longest event to be listed (seconds).
 - `contentType` Integer representing the genre to be listed - see [epg/content_type/list](EPG#epgcontent_typelist).
-- `filter` A JSON object describing the filter(s) to be applied. See [Grid Filters](Common-Parameters#grid-filters) for the syntax.
+- `filter` A JSON object describing the filter(s) to be applied. See [Grid Filters](Common-Parameters#grid-filters) for the syntax. String filters can only be applied to the 'channelName', 'title', 'subtitle', 'summary', 'description' and 'extraText' fields.
 - `sort` The key to be sorted by. Default is to sort by 'start'.
 - `dir` If `sort` is specified, setting 'dir' to 'desc' reverses the sort order  
 - `start` First record to be listed from the database, default is 0.
