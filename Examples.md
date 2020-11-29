@@ -107,4 +107,66 @@ This example carries out the same task as the PHP example above. Your browser wi
 </html>
 ```
 ### Python
-The TVHeadend source includes a utility to examine and modify the contents of the internal TVH database. See [https://github.com/tvheadend/tvheadend/tree/master/lib/api/python](https://github.com/tvheadend/tvheadend/tree/master/lib/api/python).
+This example produces the same output as the previous ones.
+```
+#!/usr/bin/env python3
+
+import json
+import time
+import requests
+
+def get_timers():
+    ts_server = 'http://192.168.0.1:9981'
+    ts_url = 'api/dvr/entry/grid_upcoming?sort=start'
+    ts_user = 'admin'
+    ts_pass = 'admin'
+    ts_query = '%s/%s' % (
+        ts_server,
+        ts_url,
+    )
+    ts_response = requests.get(ts_query, auth=(ts_user, ts_pass))
+    if ts_response.status_code != 200:
+        print('<pre>Error code %d\n%s</pre>' % (ts_response.status_code, ts_response.content, ))
+        return {}
+
+    ts_json = json.loads(ts_response.text, strict=False)
+    return ts_json['entries']
+
+def main():
+    print('''
+<!DOCTYPE html>
+<html>
+ <head>
+  <title>TVH PHP test</title>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <style>
+    table, th, td {
+      border: 1px solid black;
+    }
+  </style>
+ </head>
+ <body>
+  <table>
+   <tr><th>Date</th><th>Start</th><th>End</th><th>Title</th></tr>
+''')
+
+    timers = get_timers()
+    if len(timers):
+        for timer in timers:
+            start = time.localtime(timer['start'])
+            print('<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>'
+                % (time.strftime("%a %e/%m",start),
+                   time.strftime("%H:%M",start),
+                   time.strftime("%H:%M",time.localtime(timer['stop'])),
+                   timer['disp_title'],
+                ))
+                
+    print('''
+  </table>
+ </body>
+</html>
+''')
+
+
+main()
+```
