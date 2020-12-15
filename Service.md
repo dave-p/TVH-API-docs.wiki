@@ -19,7 +19,7 @@ Provides the same output as Status -> Service Mapper in the TVH GUI.
 }
 ```
 ## service/list
-Lists available services.
+Lists available services. "Available" services includes those which are disabled or encrypted.
 - `enum` If set to 1 (as an integer without quotes) a short-form list is output containing each service's uuid and name. If set to 0 (the default) a verbose list is generated.
 - `list` If `enum` is not 1 this parameter selects which items in the `params` array are to be output, based on the value of the 'id' field. Multiple ids can be selected, separated by commas, colons or semicolons. A '-' in front of an id deselects that item (and implicitly selects all others).
 ```
