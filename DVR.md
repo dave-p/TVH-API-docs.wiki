@@ -152,7 +152,7 @@ The values of `start_real` and `stop_real` take into account the recorder paddin
 ## dvr/entry/grid_finished
 Lists recordings which have completed and which are still in the TVH logs. See [Grid Parameters](Common-Parameters#grid-parameters) for parameter details, and note the default is to return only the first 50 items.
 
-The values of `start_real` and `stop_real` take into account the recorder padding and warm-up time **currently** set - not the values which were set when the recording was made.
+The values of `start_real` and `stop_real` take into account the recorder padding and warm-up time **currently** set - not the values which were set when the recording was made. If this is a segmented recording (a programme split into two or more parts with for example a news bulletin in between) the value of `stop_real` is the end time of the final segment, while `stop` is the end time of he first segment.
 ```
 {
   "entries": [
