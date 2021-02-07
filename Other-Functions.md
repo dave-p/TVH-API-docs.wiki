@@ -198,15 +198,30 @@ Outputs the current status of the server, including CPU load average, recordings
 </currentload>
 ```
 ## stream
-Starts the streaming of live data. The available forms are:
+Starts the streaming of live data from a channel, service or mux. The parameters which can be applied depend on the source:
 ```
  http://192.168.0.1:9981/stream/channelid/<chid>
  http://192.168.0.1:9981/stream/channel/<uuid>
  http://192.168.0.1:9981/stream/channelnumber/<channelnumber>
  http://192.168.0.1:9981/stream/channelname/<channelname>
+```
+- `profile`. The streaming profile to use. If the specified profile does not exist or can not be used the 'htsp' profile is used if available.
+- `qsize`. Streaming buffer size. Default is 1500000 bytes.
+- `User-Agent`. Use unknown.
+```
  http://192.168.0.1:9981/stream/service/<uuid>
+```
+- `profile`. The streaming profile to use. If the specified profile does not exist or can not be used the 'htsp' profile is used if available.
+- `qsize`. Streaming buffer size. Default is 1500000 bytes.
+- `descramble`. If set to 0 Tvheadend does not descramble the service.
+- `emm`. Unknown. Default is 0, set to 1 to activate.
+- `User-Agent`. Use unknown.
+```
  http://192.168.0.1:9981/stream/mux/<muxid>
 ```
+- `qsize`. Streaming buffer size. Default is 10000000 bytes.
+- `pids`. A comma-separated list of pids to stream, or the word 'all' to stream the raw mux. The default is to stream all.
+
 ## xmltv
 Outputs the EPG in XML format, filtered in various ways.
 ```
