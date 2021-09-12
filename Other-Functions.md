@@ -25,6 +25,8 @@ http://192.168.0.1:9981/play/dvrfile/968ecf2073e4ec2e45c0ad534acdd4bf
 The function examines the 'User-Agent' string sent by the client. If the user-agent is on a preset list (or is not present), data transfer starts immediately; if not then a playlist is returned to the client.
 
 The User-Agent list is "MPlayer", "curl/", "wget/", "TVHeadend", "Lavf" and any string containing "shoutcastsource".
+
+This function does not work with Persistent Authentication (Tvheadend > 4.3.1485). Use the underlying `stream` and `dvrfile` functions.
 ## playlist
 This is a complex function which outputs lists of content available from the server, in various formats and filtered in several ways. The syntax for invoking the function depends on the required output and not all combinations of inputs are valid.
 ### List all tags
@@ -62,7 +64,7 @@ The list of recordings includes all entries in the DVR logs, including failed an
 
 Some URLs returned in channel lists include a `ticket` parameter. This is part of the TVHeadend authentication system; it is only valid for 5 minutes and should be removed from the URL. The server will then re-authenticate the request.
 
-Alternatively, if Persistent Authentication is in use (TVHeadend versions > 4.3.1500), the auth code must be appended to the URL as a parameter, eg.
+Alternatively, if Persistent Authentication is in use (TVHeadend versions > 4.3.1485), the auth code must be appended to the URL as a parameter, eg.
 
 `$ curl  http://192.168.0.1:9981/playlist/tags?auth=8ef7aa08e516060ca4330730c60e00d5b5174920`
 ### Sample outputs
@@ -252,4 +254,4 @@ $ curl  http://192.168.0.1:9981/xmltv/channels
 ...
 </tv>
 ```
-If Persistent Authentication is in use (TVHeadend versions > 4.3.1500), the auth code must be appended to the URL as a parameter.
+If Persistent Authentication is in use (TVHeadend versions > 4.3.1485), the auth code must be appended to the URL as a parameter.
