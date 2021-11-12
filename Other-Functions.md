@@ -36,52 +36,59 @@ $ curl http://192.168.0.1:9981/playlist/tags
 See below for sample output.
 ### List all channels or recordings
 ```
-$ curl http://192.168.0.1:9981/playlist/x/channels
-$ curl http://192.168.0.1:9981/playlist/recordings
+$ curl http://192.168.0.1:9981/playlist/y/x/channels
+$ curl http://192.168.0.1:9981/playlist/y/recordings
 ```
 The value of \<x\> in the URL specifies the format of the output. The options are `e2`, `m3u` or `satip`, with `m3u` the default if the item is omitted. For recordings only `m3u` is available.
 
 For channels, a parameter `sort` can be added. This can take the value 'name' or 'numname', to sort the output by channel name or channel number respectively.
 
-See below for sample outputs and notes.
+See below for notes including the values of \<y\> in the URL, and sample outputs.
 ### List filtered channels or recordings
 ```
-$ curl http://192.168.0.1:9981/playlist/x/channelid/<channelid>
-$ curl http://192.168.0.1:9981/playlist/x/channelnumber/<channelnumber>
-$ curl http://192.168.0.1:9981/playlist/x/channelname/<channelname>
-$ curl http://192.168.0.1:9981/playlist/x/channel/<channelUUID>
-$ curl http://192.168.0.1:9981/playlist/x/tagid/<tagid>
-$ curl http://192.168.0.1:9981/playlist/x/tagname/<tagname>
-$ curl http://192.168.0.1:9981/playlist/x/tag/<tagUUID>
+$ curl http://192.168.0.1:9981/playlist/y/x/channelid/<channelid>
+$ curl http://192.168.0.1:9981/playlist/y/x/channelnumber/<channelnumber>
+$ curl http://192.168.0.1:9981/playlist/y/x/channelname/<channelname>
+$ curl http://192.168.0.1:9981/playlist/y/x/channel/<channelUUID>
+$ curl http://192.168.0.1:9981/playlist/y/x/tagid/<tagid>
+$ curl http://192.168.0.1:9981/playlist/y/x/tagname/<tagname>
+$ curl http://192.168.0.1:9981/playlist/y/x/tag/<tagUUID>
 
-$ curl http://192.168.0.1:9981/playlist/dvrid/<dvr_id>
+$ curl http://192.168.0.1:9981/playlist/y/dvrid/<dvr_id>
 ```
 The value of \<x\> in the URL specifies the format of the output. The options are `e2`, `m3u` or `satip`, with `m3u` the default if the item is omitted. For recordings only `m3u` is available.
 
-See below for sample outputs and notes.
+See below for notes including the values of \<y\> in the URL, and sample outputs.
 ### Notes
 The list of recordings includes all entries in the DVR logs, including failed and missed recordings and recordings to be made in the future (ie timers). Unplayable recordings have 'bandwidth=0' in the output.
 
-Some URLs returned in channel lists include a `ticket` parameter. This is part of the TVHeadend authentication system; it is only valid for 5 minutes and should be removed from the URL. The server will then re-authenticate the request.
+The value of \<y\> in the URLs, if supplied, specifies whether the channel list or playlist should include authentication in the URL. If \<y\> is `ticket`, each entry includes an access-control 'ticket' - these tickets are only valid for five minutes, they are different for each channel/recording listed, and calling the playlist again will output a different set of tickets.
 
-Alternatively, if Persistent Authentication is in use (TVHeadend versions > 4.3.1485), the auth code must be appended to the URL as a parameter, eg.
+Alternatively, if Persistent Authentication is in use (TVHeadend versions > 4.3.1485), the value of \<y\> may be set to `auth`. The auth code must be appended to the URL as a parameter, eg.
 
-`$ curl  http://192.168.0.1:9981/playlist/tags?auth=8ef7aa08e516060ca4330730c60e00d5b5174920`
+`$ curl  http://192.168.0.1:9981/playlist/auth/tags?auth=8ef7aa08e516060ca4330730c60e00d5b5174920`
 ### Sample outputs
 ```
 $ curl  http://192.168.0.1:9981/playlist/tags
 #EXTM3U
 #EXTINF:-1 logo="",HDTV
-http://192.168.0.1:9981/playlist/tagid/1267929608?ticket=8ef7aa08e516060ca4330730c60e00d5b5174920&profile=pass
+http://192.168.0.1:9981/playlist/tagid/1267929608?profile=pass
 #EXTINF:-1 logo="",Radio channels
-http://192.168.0.1:9981/playlist/tagid/1970563711?ticket=d5dff3b18c642fb75ae01d4d6c31702bea701b15&profile=pass
+http://192.168.0.1:9981/playlist/tagid/1970563711?profile=pass
 ...
 
 $ curl  http://192.168.0.1:9981/playlist/channels
 #EXTINF:-1 tvg-id="90a325df8d683eb014cf0abf56943e8d" tvg-chno="1005",CNN
-http://192.168.0.1:9981/stream/channelid/1596302224?ticket=8849d82e41bf5ba9661a7077d70616450fce5239&profile=pass
+http://192.168.0.1:9981/stream/channelid/1596302224?profile=pass
 #EXTINF:-1 tvg-id="c44d3390a7b5ecb59a074fff73a6b532" tvg-chno="2000",BBC R4 FM
-http://192.168.0.1:9981/stream/channelid/271797700?ticket=1378d6c1e96c330dd0c758daf3feb906c078b099&profile=pass
+http://192.168.0.1:9981/stream/channelid/271797700?profile=pass
+...
+
+$ curl  http://user:pass@192.168.0.1:9981/playlist/ticket/channels
+#EXTINF:-1 tvg-id="4d422960b4d45e8e007eaa8b3bf58190" tvg-chno="69",QUEST+1
+http://192.168.0.1:9981/stream/channelid/1613316685?ticket=5609a7022c1a7b5f8ac8b22aff2638a3efd78cdc&profile=pass
+#EXTINF:-1 tvg-id="85f9c040b03cd5496a2d950b2380d793" tvg-chno="70",Quest Red+1
+http://192.168.0.1:9981/stream/channelid/1086388613?ticket=d89df723230fa791e11b1e17cc1962e55fe73230&profile=pass
 ...
 
 $ curl  http://192.168.0.1:9981/playlist/e2/channelname/QUEST
@@ -99,12 +106,12 @@ $ curl  http://192.168.1.0:9981/playlist/recordings
 #EXT-X-TARGETDURATION:1800
 #EXT-X-STREAM-INF:PROGRAM-ID=da01a7de69dfd8d09241c045d6fbaeb6,BANDWIDTH=5115
 #EXT-X-PROGRAM-DATE-TIME:2018-03-23T18:30:00+0000
-http://192.168.0.1:9981/dvrfile/da01a7de69dfd8d09241c045d6fbaeb6?ticket=0b9bdcdec9f7f95392bf82f34d9908a6e99697af
+http://192.168.0.1:9981/dvrfile/da01a7de69dfd8d09241c045d6fbaeb6
 #EXTINF:1800,The Hitchhiker's Guide to the...
 #EXT-X-TARGETDURATION:1800
 #EXT-X-STREAM-INF:PROGRAM-ID=74cb4b64f55afca54725d8ab0a3d3e00,BANDWIDTH=0
 #EXT-X-PROGRAM-DATE-TIME:2018-04-05T18:30:00+0100
-http://192.168.0.1:9981/dvrfile/74cb4b64f55afca54725d8ab0a3d3e00?ticket=4a692cb4a1ba15881adde7fa88e7a73b7ba9b260
+http://192.168.0.1:9981/dvrfile/74cb4b64f55afca54725d8ab0a3d3e00
 ```
 ## redir
 Used internally for theme selection?
