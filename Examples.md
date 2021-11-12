@@ -137,7 +137,7 @@ def main():
 <!DOCTYPE html>
 <html>
  <head>
-  <title>TVH PHP test</title>
+  <title>TVH Python test</title>
   <meta http-equiv="content-type" content="text/html; charset=utf-8">
   <style>
     table, th, td {
