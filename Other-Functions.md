@@ -20,6 +20,7 @@ Used to download help files.
 This function acts as a front-end to the `dvrfile` and `stream` functions. It is invoked using the following forms:
 ```
 http://192.168.0.1:9981/play/stream/channelnumber/<channelnumber>
+http://192.168.0.1:9981/play/stream/mux/cc23a085f4ff2cb41a8f58ad85570fde
 http://192.168.0.1:9981/play/dvrfile/968ecf2073e4ec2e45c0ad534acdd4bf
 ```
 The function examines the 'User-Agent' string sent by the client. If the user-agent is on a preset list (or is not present), data transfer starts immediately; if not then a playlist is returned to the client.
