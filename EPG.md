@@ -3,7 +3,7 @@ Functions to query the Electronic Program(me) Guide.
 Query the EPG and optionally apply filters.
 - `lang` 3-letter ISO639 language code. If not supplied, the language configured for the user is entered; otherwise the system default.
 - `mode` If set to the string `now` then only events currently playing are listed.
-- `title` A string which must appear in the title to be listed.
+- `title` A (case-insensitive) string which must appear in the title to be listed.
 - `fulltext` If set to 1 then the `title` string must match exactly. Default is 0.
 - `channel` The channel to show events from, specified either by channel name or uuid. Must be an exact match to the data from [channel/list](Channel#channellist), otherwise all channels are returned.
 - `channelTag` The (single) channel tag to show events from, specified either by name or uuid. Must be an exact match to the data from [channeltag/list](Channel#channeltaglist), otherwise all tags are returned.
