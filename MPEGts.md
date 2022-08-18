@@ -15,32 +15,71 @@ To find the input device uuid, use `hardware/tree?uuid=root`, then take the `id`
 }
 ```
 ## mpegts/network/grid
-Lists available networks. The standard parameters listed in [Grid Parameters](Common-parameters#grid-parameters) may be used.
+Lists available networks. The standard parameters listed in [Grid Parameters](Common-parameters#grid-parameters) may be used. The items returned depend on the type of network - terrestrial, satellite, IPTV etc.
 ```
+curl http://192.168.1.1:9981/api/mpegts/network/grid |jq 
 {
-   "entries" : [
-      {
-         "localtime" : 0,
-         "num_mux" : 9,
-         "wizard" : false,
-         "ignore_chnum" : false,
-         "num_svc" : 145,
-         "autodiscovery" : 2,
-         "skipinitscan" : false,
-         "bouquet" : false,
-         "sid_chnum" : false,
-         "scanq_length" : 0,
-         "networkname" : "Sandy",
-         "uuid" : "c70bb0e55db15cf44c72a8acb49d5ed7",
-         "charset" : "AUTO",
-         "pnetworkname" : "",
-         "num_chn" : 105,
-         "nid" : 0,
-         "idlescan" : false
-      }
-   ],
-   "total" : 1
+  "entries": [
+    {
+      "uuid": "546f654e5e9abe67386f9ea3516987a3",
+      "url": "file:///home/hts/iptvlist.m3u8",
+      "channel_number": 0,
+      "refetch_period": 60,
+      "ssl_peer_verify": false,
+      "tsid_zero": false,
+      "remove_args": "",
+      "ignore_path": 0,
+      "scan_create": false,
+      "service_sid": 1,
+      "priority": 0,
+      "spriority": 0,
+      "max_streams": 0,
+      "max_bandwidth": 0,
+      "max_timeout": 15,
+      "remove_scrambled": true,
+      "enabled": true,
+      "networkname": "iptv",
+      "pnetworkname": "iptvlist",
+      "nid": 0,
+      "autodiscovery": 0,
+      "bouquet": false,
+      "skipinitscan": true,
+      "idlescan": false,
+      "sid_chnum": false,
+      "ignore_chnum": false,
+      "charset": "AUTO",
+      "localtime": 0,
+      "num_mux": 100,
+      "num_svc": 100,
+      "num_chn": 0,
+      "scanq_length": 0,
+      "wizard": false
+    },
+    {
+      "uuid": "c9a4516fa61feef914de797a799f11d2",
+      "orbital_pos": "28.2E",
+      "enabled": true,
+      "networkname": "Freesat",
+      "pnetworkname": "ASTRA",
+      "nid": 0,
+      "autodiscovery": 2,
+      "bouquet": false,
+      "skipinitscan": false,
+      "idlescan": false,
+      "sid_chnum": false,
+      "ignore_chnum": false,
+      "charset": "AUTO",
+      "localtime": 0,
+      "num_mux": 79,
+      "num_svc": 602,
+      "num_chn": 193,
+      "scanq_length": 0,
+      "wizard": true
+    }
+  ],
+  "total": 2
 }
+
 ```
 ## mpegts/network/class
 Lists the text strings, options and defaults used when configuring the DVB capability within TVH (ie Configuration -> DVB Inputs -> Networks).
