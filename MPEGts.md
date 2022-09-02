@@ -147,37 +147,41 @@ Lists the text strings, options and defaults used when configuring the DVB capab
 Lists available mpegts services. The standard parameters listed in [Grid Parameters](Common-parameters#grid-parameters) may be used.
 - `hidemode` The default is to show only services where the multiplex is enabled and the service has been verified. Setting this parameter to `all` also hides services which are not enabled, setting it to `none` shows all services.
 ```
+curl http://192.168.1.1:9981/api/mpegts/service/grid | jq
 {
-   "total" : 137,
    "entries" : [
       {
-         "prefcapid_lock" : 0,
-         "s_type_user" : -1,
-         "prefcapid" : 0,
-         "lcn_minor" : 0,
-         "lcn2" : 0,
-         "uuid" : "c5206e5a69625ee60c1c3d23e56b6d22",
-         "lcn" : 698,
-         "auto" : 0,
-         "svcname" : "698",
-         "dvb_servicetype" : 1,
-         "created" : 1499259842,
-         "force_caid" : 0,
-         "enabled" : true,
-         "channel" : [],
-         "priority" : 0,
-         "pts_shift" : 0,
-         "last_seen" : 1509329042,
-         "multiplex_uuid" : "0245c791efc3fa448c19db2f000d0d8f",
-         "encrypted" : false,
-         "caid" : "",
-         "srcid" : 0,
-         "dvb_ignore_eit" : false,
-         "multiplex" : "690MHz",
-         "sid" : 28520,
-         "network" : "Sandy"
+         "uuid": "105984f18272f0e05107b296a1ea9d2a",
+         "network": "Freesat",
+         "multiplex": "11914.5H",
+         "multiplex_uuid": "bb4aaf3f77880e60bdfc6fd33fc4efc1",
+         "sid": 5229,
+         "lcn": 0,
+         "lcn_minor": 0,
+         "lcn2": 0,
+         "srcid": 0,
+         "svcname": "Sky Arts",
+         "provider": "BSkyB",
+         "dvb_servicetype": 1,
+         "dvb_ignore_eit": false,
+         "prefcapid": 0,
+         "prefcapid_lock": 0,
+         "force_caid": 0,
+         "pts_shift": 0,
+         "created": 1623526273,
+         "last_seen": 1662095234,
+         "enabled": true,
+         "auto": 0,
+         "channel": [
+            "4e3dacb42fa6aff571ff2ce2d143d70d"
+         ],
+         "priority": 0,
+         "encrypted": false,
+         "caid": "",
+         "s_type_user": -1
       }, ...
    ]
+  "total": 908
 }
 ```
 `dvb_servicetype` can be used to determine what kind of service is being broadcast. The possibilities are:
