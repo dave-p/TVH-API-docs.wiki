@@ -232,6 +232,34 @@ Starts the streaming of live data from a channel, service or mux. The parameters
 - `qsize`. Streaming buffer size. Default is 10000000 bytes.
 - `pids`. A comma-separated list of pids to stream, or the word 'all' to stream the raw mux. The default is to stream all.
 
+## udpstream
+Controls the streaming of live data from a channel or service to a UDP address and port. This function requires Tvheadend version 4.3.2038 or later.
+
+The following parameters are mandatory:
+```
+- `address`. The IP address of the device to receive the UDP stream.
+- `port`. The destination port address.
+```
+
+The remaining parameters for the `start` function depend on the source:
+```
+ http://192.168.0.1:9981/udpstream/<start|stop>/channelid/<chid>
+ http://192.168.0.1:9981/udpstream/<start|stop>/channel/<uuid>
+ http://192.168.0.1:9981/udpstream/<start|stop>/channelnumber/<channelnumber>
+ http://192.168.0.1:9981/udpstream/<start|stop>/channelname/<channelname>
+```
+- `profile`. The streaming profile to use. If the specified profile does not exist or can not be used a 'Not Allowed' error is output.
+- `qsize`. Streaming buffer size. Default is 1500000 bytes.
+- `User-Agent`. Use unknown.
+```
+ http://192.168.0.1:9981/udpstream/<start|stop>/service/<uuid>
+```
+- `profile`. The streaming profile to use. If the specified profile does not exist or can not be used a 'Not Allowed' error is output.
+- `qsize`. Streaming buffer size. Default is 1500000 bytes.
+- `descramble`. If set to 0 Tvheadend does not descramble the service.
+- `emm`. Default is 0, set to 1 to activate.
+- `User-Agent`. Use unknown.
+
 ## xmltv
 Outputs the EPG in XML format, filtered in various ways.
 ```
