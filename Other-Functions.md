@@ -236,10 +236,9 @@ Starts the streaming of live data from a channel, service or mux. The parameters
 Controls the streaming of live data from a channel or service to a UDP address and port. This function requires Tvheadend version 4.3.2038 or later.
 
 The following parameters are mandatory:
-```
+
 - `address`. The IP address of the device to receive the UDP stream.
 - `port`. The destination port address.
-```
 
 The remaining parameters for the `start` function depend on the source:
 ```
