@@ -440,7 +440,7 @@ Creates a new series timer using CRIDs. Input parameters are:
 - `config_uuid` The `uuid` parameter from the output of [dvr/config/grid](Dvr#dvrconfiggrid)
 - `event_id` The `eventId` parameter for one event in the series, taken from [epg/events/grid](EPG#epgeventsgrid)
 
-**NOTE** To delete a series use [idnode/delete](Idnode#idnonedelete), passing parameter `uuid` from the entry in [dvr/timerec/grid](DVR#dvrtimerecgrid). As with the UI, deleting a series deletes all pending timers for that series.
+**NOTE** To delete a series use [idnode/delete](Idnode#idnonedelete), passing parameter `uuid` from the entry in [dvr/autorec/grid](DVR#dvrautorecgrid). As with the UI, deleting a series deletes all pending timers for that series.
 ## dvr/timerec/class
 Lists the text strings, options and defaults used when creating or editing a time-based recording.
 ## dvr/timerec/grid
