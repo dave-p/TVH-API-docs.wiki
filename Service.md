@@ -72,7 +72,7 @@ curl http://192.168.0.1:9981/api/service/list?list=enabled,encrypted | jq
   ]
 }
 ```
-
+`raw/export?class=service` provides a simpler version of the same information (but including the streams data), however the API call is about 50% slower.
 ## service/streams
 Lists the streams comprising the service.
 - `uuid` uuid of the service. This parameter is mandatory; it is not possible to list all services.
