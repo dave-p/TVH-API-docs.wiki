@@ -73,6 +73,68 @@ curl http://192.168.0.1:9981/api/service/list?list=enabled,encrypted | jq
 }
 ```
 `raw/export?class=service` provides a simpler version of the same information (but including the streams data), however the API call is about 50% slower.
+```
+curl  "http://192.168.0.1:9981/api/raw/export?class=service"|jq
+[
+  {
+    "sid": 8258,
+    "lcn": 3,
+    "lcn_minor": 0,
+    "lcn2": 0,
+    "srcid": 0,
+    "svcname": "ITV1",
+    "cridauth": "www.itv.com",
+    "dvb_servicetype": 1,
+    "dvb_ignore_eit": false,
+    "prefcapid": 0,
+    "prefcapid_lock": 0,
+    "force_caid": 0,
+    "pts_shift": 0,
+    "created": 1473842950,
+    "last_seen": 1683534676,
+    "enabled": false,
+    "auto": 0,
+    "priority": 0,
+    "s_type_user": -1,
+    "verified": 1,
+    "pcr": 1701,
+    "pmt": 1700,
+    "stream": [
+      {
+        "pid": 1701,
+        "type": "MPEG2VIDEO",
+        "position": 0
+      },
+      {
+        "pid": 1702,
+        "type": "MPEG2AUDIO",
+        "position": 0,
+        "language": "eng",
+        "audio_type": 0,
+        "audio_version": 2
+      },
+      {
+        "pid": 1703,
+        "type": "MPEG2AUDIO",
+        "position": 0,
+        "language": "eng",
+        "audio_type": 3,
+        "audio_version": 2
+      },
+      {
+        "pid": 1731,
+        "type": "DVBSUB",
+        "position": 0,
+        "language": "eng",
+        "compositionid": 2,
+        "ancillartyid": 2
+      }
+    ],
+    "uuid": "ff05eed5b10a3b072356158688252f03"
+  },
+...
+]
+```
 ## service/streams
 Lists the streams comprising the service.
 - `uuid` uuid of the service. This parameter is mandatory; it is not possible to list all services.
