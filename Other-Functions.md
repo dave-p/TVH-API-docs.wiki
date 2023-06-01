@@ -32,6 +32,8 @@ If `ticket` is added to the URL, for example:
 http://192.168.0.1:9981/play/ticket/stream/channelnumber/<channelnumber>
 ```
 the url in the returned playlist will contain an authentication ticket, removing any need to enter credentials in order to access the data. However the ticket is only valid for five minutes so the playlist cannot be re-used after that time.
+
+When playing streams, the parameters for the underlying stream function can also be used.
 ## playlist
 This is a complex function which outputs lists of content available from the server, in various formats and filtered in several ways. The syntax for invoking the function depends on the required output and not all combinations of inputs are valid.
 ### List all tags
