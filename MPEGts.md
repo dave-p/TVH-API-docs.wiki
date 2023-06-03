@@ -95,7 +95,13 @@ Lists the text strings, options and defaults used when editing a multiplex using
 ## mpegts/network/mux_create
 Create a mux for an existing network.
 - `uuid` The uuid of the network containing this mux.
-- `conf` A JSON object containing the settings for this mux.
+- `conf` A JSON object containing the settings for this mux. The contents will depend on the type of network.
+
+A JSON object containing the UUID of the new mux is returned.
+```
+curl -d uuid=62d279b29fff2de0ff1245dad5154500 -d conf={"enabled":1,"epg":0,"epg_module_id":"","delsys":"DVBS","frequency":12440000,"symbolrate":29500000,"polarisation":"V","modulation":"QPSK","fec":"8/9","scan_state":0,"charset":"","rolloff":"AUTO","pilot":"AUTO","dvb_satip_dvbc_freq":0,"dvb_satip_dvbt_freq":0,"tsid_zero":false,"pmt_06_ac3":0,"eit_tsid_nocheck":false,"sid_filter":0,"stream_id":-1,"pls_mode":"ROOT","pls_code":1}
+ "http://192.168.0.1:9981/api/mpegts/network/mux_create"
+```
 ## mpegts/network/scan
 Triggers a scan of the requested network(s).
 - `uuid` uuid(s) of the network(s) to scan. More than one may be given; they will be scanned in sequence.
