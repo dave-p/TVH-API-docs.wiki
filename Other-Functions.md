@@ -16,6 +16,12 @@ $ curl  http://192.168.0.1:9981/imagecache/<image-number>
 ```
 ## markdown
 Used to download help files.
+## ping
+Available on version 4.3-2124 and later. Provides a simple way to check that the server is alive. No authentication is needed to use this function.
+```
+curl http://192.168.0.1:9981/ping
+PONG
+```
 ## play
 This function acts as a front-end to the `dvrfile` and `stream` functions. It is invoked using the following forms:
 ```
