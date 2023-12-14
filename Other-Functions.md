@@ -7,6 +7,10 @@ Downloads a previously-recorded file. Called with the UUID of the recording. Req
 ```
 http://192.168.0.1:9981/dvrfile/968ecf2073e4ec2e45c0ad534acdd4bf
 ```
+## epgsave
+Flushes the contents of the EPG to disk.
+## eventinfo
+Used by simple.html.
 ## favicon.ico
 Downloads an icon file. The filename is hard-coded in the source; on installation it is usually placed at `/usr/share/tvheadend/src/webui/static/img/logo.png`.
 ## imagecache
@@ -126,6 +130,8 @@ http://192.168.0.1:9981/dvrfile/da01a7de69dfd8d09241c045d6fbaeb6
 #EXT-X-PROGRAM-DATE-TIME:2018-04-05T18:30:00+0100
 http://192.168.0.1:9981/dvrfile/74cb4b64f55afca54725d8ab0a3d3e00
 ```
+## pvrinfo
+Used by simple.html.
 ## redir
 Used internally for theme selection?
 
@@ -135,6 +141,8 @@ Outputs one of two files describing the SAT>IP server and the services available
 $ curl  http://192.168.0.1:9981/satip_server/desc.xml
 $ curl  http://192.168.0.1:9981/satip_server/satip.m3u
 ```
+## simple.html
+A rudimentary user interface to TVHeadend. It shows the contents of the recorder log (both completed and future recordings) and allows entries to be cancelled or deleted. A search box allows the EPG to be scanned for matching entries; clicking on an entry opens an information page which contains a button allowing the event to be recorded.
 ## special/srvid2
 Outputs details of encrypted services. Each item contains:
 - Service ID
