@@ -20,6 +20,7 @@
   - [**MPEGts**](mpegts)
   - [**Profile**](profile)
   - [**Raw**](raw)
+  - [**Rating Label**](RatingLabel)
   - [**Satip**](satip)
   - [**Service**](service)
   - [**Status**](status)

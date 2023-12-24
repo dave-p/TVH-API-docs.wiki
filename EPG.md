@@ -12,7 +12,7 @@ Query the EPG and optionally apply filters.
 - `contentType` Integer representing the genre to be listed - see [epg/content_type/list](EPG#epgcontent_typelist).
 - `filter` A JSON object describing the filter(s) to be applied. See [Grid Filters](Common-Parameters#grid-filters) for the syntax. String filters can only be applied to the 'channelName', 'title', 'subtitle', 'summary', 'description' and 'extraText' fields.
 - `sort` The key to be sorted by. Default is to sort by 'start'.
-- `dir` If `sort` is specified, setting 'dir' to 'desc' reverses the sort order  
+- `dir` If `sort` is specified, setting 'dir' to 'desc' reverses the sort order
 - `start` First record to be listed from the database, default is 0.
 - `limit` Number of records to list. **Default is 50** - use a very large number to get all.
 - `new` If set to 1 then only events marked as 'new' will be included. Default is 0. The EPG source must identify 'new' events for this filter to work.
@@ -43,7 +43,10 @@ EPG sources differ in the information which they provide, and there are many mor
          "widescreen" : 1,
          "stop" : 1508764500,
          "subtitle" : "Tony Robinson and the Team descend on the bleak landscape of Bodmin Moor to examine a Bronze Age village and a vast, ancient 300m-long stone structure.  [S]",
-         "channelNumber" : "14"
+         "channelNumber" : "14",
+         "ageRating" : 9,
+         "ratingLabel" : "PG,
+         "ratingLabelIcon" : "imagecache/37"
       }, ...
    ]
 }
@@ -103,7 +106,10 @@ The common parameters which apply to other 'load' functions do not work here.
          "eventId" : 262991,
          "start" : 1515005400,
          "stop" : 1515009600,
-         "subtitled" : 1
+         "subtitled" : 1,
+         "ageRating" : 9,
+         "ratingLabel" : "PG,
+         "ratingLabelIcon" : "imagecache/37"
       }
    ],
    "totalCount" : 1

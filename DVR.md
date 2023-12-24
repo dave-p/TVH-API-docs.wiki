@@ -71,6 +71,8 @@ The data is derived from the EPG when the timer was scheduled. From version 4.3.
 
 The values of `start_real` and `stop_real` take into account the recorder padding and warm-up time currently set.
 
+The value of `rating_label_uuid` points to a current parental rating label record.
+
 ```
 {
   "entries": [
@@ -96,11 +98,11 @@ The values of `start_real` and `stop_real` take into account the recorder paddin
       "disp_title": "Inside the Bank of England",
       "disp_subtitle": "",
       "summary": {
-        "eng": "1/2. Filmed with unprecedented access, this episode goes inside the Bank to show how it prints our cash, ensures our money holds its value and sets the UKs interest rate. [S,AD] [HD]"                                                                 
+        "eng": "1/2. Filmed with unprecedented access, this episode goes inside the Bank to show how it prints our cash, ensures our money holds its value and sets the UKs interest rate. [S,AD] [HD]"
       },
       "disp_summary": "1/2. Filmed with unprecedented access, this episode goes inside the Bank to show how it prints our cash, ensures our money holds its value and sets the UKs interest rate. [S,AD] [HD]",
       "description": {
-        "eng": "1/2. Filmed with unprecedented access, this episode goes inside the Bank to show how it prints our cash, ensures our money holds its value and sets the UKs interest rate. [S,AD] [HD]"                                                                 
+        "eng": "1/2. Filmed with unprecedented access, this episode goes inside the Bank to show how it prints our cash, ensures our money holds its value and sets the UKs interest rate. [S,AD] [HD]"
       },
       "disp_description": "1/2. Filmed with unprecedented access, this episode goes inside the Bank to show how it prints our cash, ensures our money holds its value and sets the UKs interest rate. [S,AD] [HD]",
       "disp_extratext": "1/2. Filmed with unprecedented access, this episode goes inside the Bank to show how it prints our cash, ensures our money holds its value and sets the UKs interest rate. [S,AD] [HD]",
@@ -143,7 +145,13 @@ The values of `start_real` and `stop_real` take into account the recorder paddin
       "keyword": [],
       "genre": [
         32
-      ]
+      ],
+      "age_rating": 11,
+      "rating_label_saved": "PG,
+      "rating_icon_saved": "file:///my/file/location/acma-pg.png",
+      "rating_label_uuid": "a82438515ecc857dbf2509517ff3fe40",
+      "rating_icon": "imagecache/37",
+      "rating_label": "PG"
     }, ...
   ],
   "total": 4
@@ -153,6 +161,9 @@ The values of `start_real` and `stop_real` take into account the recorder paddin
 Lists recordings which have completed and which are still in the TVH logs. See [Grid Parameters](Common-Parameters#grid-parameters) for parameter details, and note the default is to return only the first 50 items.
 
 The values of `start_real` and `stop_real` take into account the recorder padding and warm-up time **currently** set - not the values which were set when the recording was made. If this is a segmented recording (a programme split into two or more parts with for example a news bulletin in between) the value of `stop_real` is the end time of the final segment, while `stop` is the end time of he first segment.
+
+Because legislation can change over time, the value of `rating_label_uuid` is blank for finished DVR entries, the 'saved' tags should be used instead.
+
 ```
 {
   "entries": [
@@ -180,7 +191,7 @@ The values of `start_real` and `stop_real` take into account the recorder paddin
       "disp_subtitle": "",
       "disp_summary": "",
       "description": {
-        "eng": "Pyramiden Norway: A town with a supernatural atmosphere, a collection of imposing buildings in southern Australia, and the remains of curious-looking basins emerging from the waves. [AD,S]"                                                              
+        "eng": "Pyramiden Norway: A town with a supernatural atmosphere, a collection of imposing buildings in southern Australia, and the remains of curious-looking basins emerging from the waves. [AD,S]"
       },
       "disp_description": "Pyramiden Norway: A town with a supernatural atmosphere, a collection of imposing buildings in southern Australia, and the remains of curious-looking basins emerging from the waves. [AD,S]",
       "disp_extratext": "Pyramiden Norway: A town with a supernatural atmosphere, a collection of imposing buildings in southern Australia, and the remains of curious-looking basins emerging from the waves. [AD,S]",
@@ -221,7 +232,13 @@ The values of `start_real` and `stop_real` take into account the recorder paddin
       "category": [],
       "credits": {},
       "keyword": [],
-      "genre": []
+      "genre": [],
+      "age_rating": 13,
+      "rating_label_saved": "M",
+      "rating_icon_saved": "file:///my/file/location/acma-m.png",
+      "rating_label_uuid": "",
+      "rating_icon": "imagecache/35",
+      "rating_label": "M"
     }, ...
   "total": 101
 }
@@ -331,18 +348,18 @@ It is also possible using this function to add a file created elsewhere into the
     "stop":  1509003600,
     "channelname": "local file",
     "title": {
-        "eng": "my title" 
+        "eng": "my title"
     },
     "subtitle": {
-        "eng": "filename: my video" 
+        "eng": "filename: my video"
     },
     "description": {
-        "eng": "my description" 
+        "eng": "my description"
     },
     "comment": "added by tvh_addfile.py",
     "files": [
         {
-            "filename": "/full/path/to/videofile.ts" 
+            "filename": "/full/path/to/videofile.ts"
         }
     ]
 }
@@ -353,7 +370,7 @@ Creates a new timer using details from the EPG. Input parameters are:
 - `config_uuid` this is the `uuid` parameter from the output of [dvr/config/grid](Dvr#dvrconfiggrid)
 - `event_id` this is the `eventId` parameter for the event, taken from [epg/events/grid](Epg#epgeventsgrid)
 ## dvr/entry/rerecord/toggle, dvr/entry/rerecord/deny, dvr/entry/rerecord/allow
-These functions provide the same capability as the Re-record button in Digital Video Recorder -> Finished Recordings. "Allow" sets the recording to be re-done, "deny" cancels a scheduled rerecording, "toggle" reverses the rerecord state. 
+These functions provide the same capability as the Re-record button in Digital Video Recorder -> Finished Recordings. "Allow" sets the recording to be re-done, "deny" cancels a scheduled rerecording, "toggle" reverses the rerecord state.
 - `uuid` the `uuid` of the finished or failed recording, or a JSON object containing an array of uuids.
 ## dvr/entry/stop
 Gracefully stops a running recording.
