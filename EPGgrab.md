@@ -218,7 +218,7 @@ List EPG Grabber Modules, as shown in the GUI screen Configuration -> Channel/EP
 ## epggrab/config/load
 Lists the parameters, options, defaults and current settings for the EPG grabber, ie Configuration -> Channel / EPG -> EPG Grabber. See [Load Parameters](common-parameters#load-parameters) for parameter details.
 ## epggrab/config/save
-**Untested** Updates the EPG Grabber configuration from an object in the same format as provided by epggrab/config/load.
+Updates the EPG Grabber configuration from an object in the same format as provided by epggrab/config/load.
 - ```node``` The JSON object.
 ## epggrab/ota/trigger
 Queues a run of the OTA EPG grabber.
