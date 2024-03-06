@@ -30,3 +30,44 @@ The example below creates a WebSocket connection to the Tvheadend server and lis
 Tvheadend transmits messages on the Websocket interface asynchronously, when either a event occurs or in some cases at scheduled intervals. The output format is JSON.
 
 Each message contains a key "messages" whose value is an array of message objects. Each message object contains a key "notificationClass" which specifies the source of the message, and a series of message-specific key-value pairs.
+```
+{
+  "messages": [
+    {
+      "freediskspace": 607828439040,
+      "useddiskspace": 135628398200,
+      "totaldiskspace": 861450428416,
+      "notificationClass": "diskspaceUpdate"
+    },
+    {
+      "notificationClass": "logmessage",
+      "logtxt": "2024-03-06 11:06:14.444 subscription: 00D5: \"HTTP\" subscribing on channel \"DMAX\", weight: 100, adapter: \"DVB-T #0\", network: \"Sandy\", mux: \"690MHz\", service: \"DMAX\", profile=\"pass\", hostname=\"192.168.1.2\", client=\"VLC/3.0.20 LibVLC/3.0.20\""
+    },
+    {
+      "id": 213,
+      "start": 1709723174,
+      "errors": 0,
+      "state": "Running",
+      "hostname": "192.168.1.2",
+      "client": "VLC/3.0.20 LibVLC/3.0.20",
+      "title": "HTTP",
+      "channel": "DMAX",
+      "service": "DVB-T #0/Sandy/690MHz/DMAX",
+      "pids": [
+        1011,
+        2401,
+        2402,
+        2403,
+        2404
+      ],
+      "profile": "pass",
+      "in": 57716,
+      "out": 57716,
+      "total_in": 57716,
+      "total_out": 57716,
+      "updateEntry": 1,
+      "notificationClass": "subscriptions"
+    }
+  ]
+}
+```
