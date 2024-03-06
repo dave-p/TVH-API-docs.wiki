@@ -1,0 +1,1 @@
+Tvheadend has a websocket interface on port 9981. It is used by the UI to provide 'live' updates.
