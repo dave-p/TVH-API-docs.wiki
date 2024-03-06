@@ -27,3 +27,4 @@
   - [**Timeshift**](timeshift)
   - [**Tvhlog**](tvhlog)
 - [**Other Functions**](Other-Functions)
+- [**Websocket**](Websocket)
