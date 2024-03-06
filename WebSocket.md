@@ -28,3 +28,5 @@ The example below creates a WebSocket connection to the Tvheadend server and lis
 ```
 ## Output
 Tvheadend transmits messages on the Websocket interface asynchronously, when either a event occurs or in some cases at scheduled intervals. The output format is JSON.
+
+Each message contains a key "messages" whose value is an array of message objects. Each message object contains a key "notificationClass" which specifies the source of the message, and a series of message-specific key-value pairs.
