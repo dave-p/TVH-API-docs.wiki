@@ -2,6 +2,46 @@ This section describes other functions which can be accessed via HTTP. They are 
 
 Unless otherwise stated no special privilege is needed to use these functions.
 
+## comet/poll
+Returns a JSON object containing data used by the Tvheadend UI, including the disk space utilisation.
+
+The "freediskspace" and "totaldiskspace" figures relate to the disk partition holding the recorder Storage Path, "useddiskspace" is the total size of all files stored below that point. These figures may not give the actual storage situation if there are multiple storage devices and mount points.
+
+```
+curl  "http://192.168.0.1:9981/comet/poll" | jq
+
+{
+  "boxid": "1cee949b52c05872fdb24c8bc2dccc0a41fdb33b",
+  "messages": [
+    {
+      "notificationClass": "accessUpdate",
+      "uilevel": "expert",
+      "theme": "blue",
+      "quicktips": 1,
+      "chname_num": 0,
+      "chname_src": 0,
+      "date_mask": "",
+      "label_formatting": 0,
+      "username": "",
+      "address": "192.168.0.1",
+      "dvr": 1,
+      "admin": 1,
+      "time": 1709799071,
+      "cookie_expires": 2047,
+      "ticket_expires": 300,
+      "info_area": "login,storage,time",
+      "freediskspace": 608234205184,
+      "useddiskspace": 135222628776,
+      "totaldiskspace": 861450428416
+    },
+    {
+      "notificationClass": "setServerIpPort",
+      "ip": "192.168.0.1",
+      "port": 9981
+    }
+  ]
+}
+```
 ## dvrfile
 Downloads a previously-recorded file. Called with the UUID of the recording. Requires appropriate privilege (DVR or streaming).
 ```
