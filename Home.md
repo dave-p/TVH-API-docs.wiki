@@ -1,4 +1,4 @@
-**The current version of this document is now at [https://docs.tvheadend.org/documentation/development/json-api](https://docs.tvheadend.org/documentation/development/json-api)**
+**The current version of this document is now on the Tvheadend website at [https://docs.tvheadend.org/documentation/development/json-api](https://docs.tvheadend.org/documentation/development/json-api)**
 # Introduction
 This wiki provides user-generated information on the HTTP API for TvHeadend. It was written from the source code of the development version 4.3.
 
