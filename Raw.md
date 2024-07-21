@@ -1,3 +1,5 @@
+### The up-to-date version of this documentation is now on the Tvheadend website at https://docs.tvheadend.org/documentation/development/json-api
+
 Although no special privilege is needed to use these functions, access control is applied at the inode database level.
 ## classes
 Returns a list of all data classes together with readable titles. Requires version 4.3-406 or later.
