@@ -1,3 +1,5 @@
+### The up-to-date version of this documentation is now on the Tvheadend website at https://docs.tvheadend.org/documentation/development/json-api
+
 Lists statistics of input sources and connections. ADMIN privilege is required for all these functions.
 ## status/connections
 Lists currently-connected client devices.
