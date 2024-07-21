@@ -1,3 +1,5 @@
+### The up-to-date version of this documentation is now on the Tvheadend website at https://docs.tvheadend.org/documentation/development/json-api
+
 Functions relating to DVB networks, multiplexes and services. Further service functions can be found in the [Service](service) section. ADMIN privilege is required for all these functions.
 ## mpegts/input/network_list
 Lists the network(s) associated with a given input device.
