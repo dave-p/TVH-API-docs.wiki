@@ -1,3 +1,5 @@
+### The up-to-date version of this documentation is now on the Tvheadend website at https://docs.tvheadend.org/documentation/development/json-api
+
 This section describes other functions which can be accessed via HTTP. They are not part of the HTTP API and so are not preceded by 'api'.
 
 Unless otherwise stated no special privilege is needed to use these functions.
