@@ -1,3 +1,5 @@
+### The up-to-date version of this documentation is now on the Tvheadend website at https://docs.tvheadend.org/documentation/development/json-api
+
 API calls related to Conditional Access. ADMIN privilege is necessary for all of these functions.
 ## caclient/builders
 Lists the text strings, options and defaults used when configuring Conditional Access devices within TVH (ie Configuration -> CAs -> Add).
