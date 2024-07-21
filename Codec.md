@@ -1,3 +1,5 @@
+### The up-to-date version of this documentation is now on the Tvheadend website at https://docs.tvheadend.org/documentation/development/json-api
+
 ADMIN privilege is required for all of these functions except codec_profile/list.
 ## codec/list
 Lists available codecs and their properties. This is a very verbose list.
