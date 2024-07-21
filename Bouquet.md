@@ -1,3 +1,5 @@
+### The up-to-date version of this documentation is now on the Tvheadend website at https://docs.tvheadend.org/documentation/development/json-api
+
 ADMIN privilege is required for all of these functions.
 ## bouquet/class
 Lists the text strings, options and defaults used when configuring bouquets within TVH (ie Configuration -> Channel/EPG -> Bouquets).
