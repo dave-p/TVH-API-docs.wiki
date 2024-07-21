@@ -1,3 +1,5 @@
+### The up-to-date version of this documentation is now on the Tvheadend website at https://docs.tvheadend.org/documentation/development/json-api
+
 Functions controlling the configuration of the Image Cache. ADMIN privilege is required for all of these functions.
 
 Before version 4.3.1660, these functions were only available if Image Cache support was included at compile time.
