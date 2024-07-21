@@ -1,3 +1,5 @@
+### The up-to-date version of this documentation is now on the Tvheadend website at https://docs.tvheadend.org/documentation/development/json-api
+
 ## Grid parameters
 API calls which end in `/grid`, with the exception of [epg/events/grid](Epg#epgeventsgrid), have a common set of parameters:
 - `start` First entry to include. Default is the first (0).
