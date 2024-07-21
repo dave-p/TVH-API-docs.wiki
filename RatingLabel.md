@@ -1,3 +1,5 @@
+### The up-to-date version of this documentation is now on the Tvheadend website at https://docs.tvheadend.org/documentation/development/json-api
+
 Functions to query and manipulate the list of parental rating labels ('G', 'M', 'PG', etc).
 
 ## ratinglabel/class
