@@ -1,3 +1,5 @@
+### The up-to-date version of this documentation is now on the Tvheadend website at https://docs.tvheadend.org/documentation/development/json-api
+
 Functions to query the Electronic Program(me) Guide.
 ## epg/events/grid
 Query the EPG and optionally apply filters.
