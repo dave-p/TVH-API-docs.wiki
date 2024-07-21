@@ -1,3 +1,5 @@
+### The up-to-date version of this documentation is now on the Tvheadend website at https://docs.tvheadend.org/documentation/development/json-api
+
 List details of input devices. ADMIN privilege is required for these functions.
 ## hardware/tree
 Lists the parameters, options and settings for input devices.
